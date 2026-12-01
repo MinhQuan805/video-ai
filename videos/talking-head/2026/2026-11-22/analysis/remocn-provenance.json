@@ -1,0 +1,26 @@
+[
+  {
+    "component": "typewriter",
+    "source": "src\\components\\remocn\\typewriter.tsx",
+    "sourceSha256": "5c11da1ce210ac104ce36a2ad3e86945b26c564a2c12690f95850261e76729cd",
+    "adapted": "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\typewriter.tsx"
+  },
+  {
+    "component": "scan-reveal",
+    "source": "src\\components\\remocn\\scan-reveal.tsx",
+    "sourceSha256": "f20c1f21002db048b1a9a5ee896a6c41d61e94f1e0d3150c5723a2f1a2144744",
+    "adapted": "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\scan-reveal.tsx"
+  },
+  {
+    "component": "bracket-focus",
+    "source": "src\\components\\remocn\\bracket-focus.tsx",
+    "sourceSha256": "12be8798ed14165e4406c1e30b5832b05c1d8120ae02b80ed84c518d32e2b233",
+    "adapted": "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\bracket-focus.tsx"
+  },
+  {
+    "component": "three-steps",
+    "source": "src\\components\\remocn\\three-steps.tsx",
+    "sourceSha256": "62e97fa96cb6c38adce36db4e2a8f6374048f95de5c8cd6769f6df34fd5c89e1",
+    "adapted": "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\three-steps.tsx"
+  }
+]

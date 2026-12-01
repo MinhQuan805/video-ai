@@ -1,0 +1,174 @@
+{
+  "sourceHash": "53c9da1687e4493c347154449b49dc902baf5ea484dbfb9772e97488a9560323",
+  "provenance": {
+    "engine": "faster-whisper",
+    "model": "C:\\Users\\MINH QUAN\\.cache\\huggingface\\hub\\models--Systran--faster-whisper-medium\\snapshots\\08e178d48790749d25932bbc082711ddcfdfbc4f",
+    "timing": "ASR-estimate",
+    "localOnly": true
+  },
+  "segments": [
+    {
+      "id": "hook1-s000",
+      "text": "Đây là Lady Bay thông thường, còn đây là Lady Bay Commerce.",
+      "startMs": 0,
+      "endMs": 3680,
+      "words": [
+        {
+          "id": "hook1-s000-w000",
+          "text": "Đây",
+          "startMs": 0,
+          "endMs": 360,
+          "confidence": 0.8769039511680603
+        },
+        {
+          "id": "hook1-s000-w001",
+          "text": "là",
+          "startMs": 360,
+          "endMs": 680,
+          "confidence": 0.9618897438049316
+        },
+        {
+          "id": "hook1-s000-w002",
+          "text": "Lady",
+          "startMs": 680,
+          "endMs": 920,
+          "confidence": 0.7892967462539673
+        },
+        {
+          "id": "hook1-s000-w003",
+          "text": "Bay",
+          "startMs": 920,
+          "endMs": 1100,
+          "confidence": 0.28931742906570435
+        },
+        {
+          "id": "hook1-s000-w004",
+          "text": "thông",
+          "startMs": 1100,
+          "endMs": 1320,
+          "confidence": 0.9042346477508545
+        },
+        {
+          "id": "hook1-s000-w005",
+          "text": "thường,",
+          "startMs": 1320,
+          "endMs": 1720,
+          "confidence": 0.9956401884555817
+        },
+        {
+          "id": "hook1-s000-w006",
+          "text": "còn",
+          "startMs": 1880,
+          "endMs": 1980,
+          "confidence": 0.8621054291725159
+        },
+        {
+          "id": "hook1-s000-w007",
+          "text": "đây",
+          "startMs": 1980,
+          "endMs": 2340,
+          "confidence": 0.9657585620880127
+        },
+        {
+          "id": "hook1-s000-w008",
+          "text": "là",
+          "startMs": 2340,
+          "endMs": 2640,
+          "confidence": 0.9833307862281799
+        },
+        {
+          "id": "hook1-s000-w009",
+          "text": "Lady",
+          "startMs": 2640,
+          "endMs": 2900,
+          "confidence": 0.9871643781661987
+        },
+        {
+          "id": "hook1-s000-w010",
+          "text": "Bay",
+          "startMs": 2900,
+          "endMs": 3100,
+          "confidence": 0.9878877997398376
+        },
+        {
+          "id": "hook1-s000-w011",
+          "text": "Commerce.",
+          "startMs": 3100,
+          "endMs": 3680,
+          "confidence": 0.7911865711212158
+        }
+      ]
+    },
+    {
+      "id": "hook1-s001",
+      "text": "Vậy, 2 lại trang này khác nhau ở đâu?",
+      "startMs": 4120,
+      "endMs": 5620,
+      "words": [
+        {
+          "id": "hook1-s001-w000",
+          "text": "Vậy,",
+          "startMs": 4120,
+          "endMs": 4320,
+          "confidence": 0.9965463876724243
+        },
+        {
+          "id": "hook1-s001-w001",
+          "text": "2",
+          "startMs": 4460,
+          "endMs": 4560,
+          "confidence": 0.3334273099899292
+        },
+        {
+          "id": "hook1-s001-w002",
+          "text": "lại",
+          "startMs": 4560,
+          "endMs": 4740,
+          "confidence": 0.3736150562763214
+        },
+        {
+          "id": "hook1-s001-w003",
+          "text": "trang",
+          "startMs": 4740,
+          "endMs": 4860,
+          "confidence": 0.786206066608429
+        },
+        {
+          "id": "hook1-s001-w004",
+          "text": "này",
+          "startMs": 4860,
+          "endMs": 5020,
+          "confidence": 0.9748572707176208
+        },
+        {
+          "id": "hook1-s001-w005",
+          "text": "khác",
+          "startMs": 5020,
+          "endMs": 5200,
+          "confidence": 0.9572214484214783
+        },
+        {
+          "id": "hook1-s001-w006",
+          "text": "nhau",
+          "startMs": 5200,
+          "endMs": 5380,
+          "confidence": 0.9986699223518372
+        },
+        {
+          "id": "hook1-s001-w007",
+          "text": "ở",
+          "startMs": 5380,
+          "endMs": 5500,
+          "confidence": 0.9857696294784546
+        },
+        {
+          "id": "hook1-s001-w008",
+          "text": "đâu?",
+          "startMs": 5500,
+          "endMs": 5620,
+          "confidence": 0.9990204572677612
+        }
+      ]
+    }
+  ]
+}

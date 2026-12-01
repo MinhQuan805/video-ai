@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "status": "authored",
+  "visualSystem": "paper",
+  "timelineHash": "37ea1e145d268754b0dacce618d5508d025f75c36c6e64acaa7d9dc278a4f855",
+  "fps": 30,
+  "durationMs": 36911,
+  "totalFrames": 1107,
+  "phaseScope": [
+    "scene-01-hook",
+    "scene-02-mistake1",
+    "scene-03-mistake2",
+    "scene-04-mistake3",
+    "scene-05-outro"
+  ],
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "phase": 1,
+      "startMs": 0,
+      "endMs": 5933,
+      "from": 0,
+      "to": 178,
+      "coverage": "graphic",
+      "anchorIds": ["s0000@0"],
+      "primaryAction": "Hook Montserrat lines enter with MicroScaleFade and ScaleDownFade at top and bottom over sharp B-roll (zero motion graphics, zero captions).",
+      "visualRationale": "Clean, crisp Hook typography matching reference screenshot without text-stroke clutter.",
+      "componentPath": "src/scenes/Scene01Hook.tsx",
+      "status": "authored"
+    },
+    {
+      "id": "scene-02-mistake1",
+      "phase": 1,
+      "startMs": 5933,
+      "endMs": 14200,
+      "from": 178,
+      "to": 426,
+      "coverage": "graphic",
+      "anchorIds": ["s0001@0", "s0002@0"],
+      "primaryAction": "3-Act White/Grey/Orange story across 190..424f: Act 1 presses Ctrl+C on AI card, flies code sheet into Editor with Ctrl+V, and blurs unread lines behind EyeSlash; Act 2 triggers Row 2 bug shake + 3 Question badges; Act 3 sends PaperPlane rescue to AI and returns a patch that cascades orange bugs across all 4 rows in an endless Retry loop.",
+      "visualRationale": "Every clause of Mistake 1 ('copy toàn bộ code -> không đọc lại -> bug phát sinh hoàn toàn mù tịt -> cầu cứu AI sửa tiếp trong vô vọng') is visually self-explanatory in clean White/Grey/Orange motion without tiny text.",
+      "componentPath": "src/scenes/Scene02Mistake1.tsx",
+      "status": "authored"
+    },
+    {
+      "id": "scene-03-mistake2",
+      "phase": 2,
+      "startMs": 14200,
+      "endMs": 22200,
+      "from": 426,
+      "to": 666,
+      "coverage": "graphic",
+      "anchorIds": ["s0003@0", "s0004@0"],
+      "primaryAction": "Pure B-roll breath (395..520f), then tangled complex draft inside Paper Blueprint gets wiped clean and rebuilt step-by-step (Navbar -> Hero/Chart -> Action Bar) while a glass Magnifying Loupe checks off each part (520..640f).",
+      "visualRationale": "Replaces generic 3-column icon cards with real miniature UI layers assembling sequentially and verified by a tactile loupe.",
+      "componentPath": "src/scenes/Scene03Mistake2.tsx",
+      "status": "authored"
+    },
+    {
+      "id": "scene-04-mistake3",
+      "phase": 3,
+      "startMs": 22200,
+      "endMs": 30600,
+      "from": 666,
+      "to": 918,
+      "coverage": "graphic",
+      "anchorIds": ["s0005@0", "s0006@0"],
+      "primaryAction": "3-Act White/Grey/Orange sequence across 688..914f: Act 1 swipes away 3 floating Test Shield cards with an orange skip puck; Act 2 AI spark rapidly assembles a multi-widget UI (circular SVG ring + live wave bars) with shimmer; Act 3 cursor clicks unguarded button triggering dual shockwaves, orange lightning crack, and open-space gravity shatter.",
+      "visualRationale": "Rich physical cause-and-effect motion matching every beat of Mistake 3 ('bỏ qua viết test -> nhìn có vẻ chạy đúng -> bấm sai một nút sập ngay') with strict White/Grey/Orange restraint and zero text clutter.",
+      "componentPath": "src/scenes/Scene04Mistake3.tsx",
+      "status": "authored"
+    },
+    {
+      "id": "scene-05-outro",
+      "phase": 4,
+      "startMs": 30600,
+      "endMs": 36911,
+      "from": 918,
+      "to": 1107,
+      "coverage": "graphic",
+      "anchorIds": ["s0007@0", "s0008@0"],
+      "primaryAction": "2-Act White/Grey/Orange Architect System Control sequence across 932..1107f: Act 1 nimble AI gear hub spins up and launches 3 floating modules; Act 2 apex Master Architect compass & 3-slider console descends, draws orange control conduits down through all 3 modules into the AI gear, locking every block straight with verified check badges.",
+      "visualRationale": "Visualizes the final thesis ('AI là lập trình viên phụ việc nhanh nhẹn, còn bạn vẫn phải là người kiến trúc sư kiểm soát toàn bộ hệ thống') in an open-composition White/Grey/Orange hierarchy with zero text clutter.",
+      "componentPath": "src/scenes/Scene05Outro.tsx",
+      "status": "authored"
+    }
+  ]
+}

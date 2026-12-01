@@ -1,0 +1,21 @@
+{
+  "visual_system": "b-roll-dynamic",
+  "derivedFrom": "videos/talking-head/2026/2026-11-25",
+  "totalFrames": 1228,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "brollClips": [
+    { "file": "Working/Drink 1.mp4", "from": 0, "duration": 80 },
+    { "file": "Working/Typing 1.mp4", "from": 80, "duration": 128 },
+    { "file": "Working/Working 3.2.mp4", "from": 208, "duration": 129 },
+    { "file": "Working/Working 1.mp4", "from": 337, "duration": 158 },
+    { "file": "Working/Working 4.1.mp4", "from": 495, "duration": 133 },
+    { "file": "Working/Working 2.mp4", "from": 628, "duration": 131 },
+    { "file": "Working/Normal Working 2.2.mp4", "from": 759, "duration": 107 },
+    { "file": "Working/Working 4.2.mp4", "from": 866, "duration": 106 },
+    { "file": "Working/Working 5.1.mp4", "from": 972, "duration": 110 },
+    { "file": "Working/Chill 2.mp4", "from": 1082, "duration": 74 },
+    { "file": "Working/Drink 2.mp4", "from": 1156, "duration": 72 }
+  ]
+}

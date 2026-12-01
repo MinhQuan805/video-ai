@@ -1,0 +1,1528 @@
+{
+  "schemaVersion": 1,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationMs": 40937,
+  "durationInFrames": 1228,
+  "audioGain": 1.0,
+  "source": {
+    "file": "2026-11-25.mp4",
+    "sha256": "847b27bb72215aaf32189eec77ec064680f11b07ca5445b327f9a3f9ecba0b86"
+  },
+  "scenes": [
+    {
+      "id": "hook-1a",
+      "phase": 1,
+      "kind": "hook-vibe",
+      "startMs": 0,
+      "endMs": 2650,
+      "label": "Phase 1A: Trend Vibe Coding"
+    },
+    {
+      "id": "hook-1b",
+      "phase": 1,
+      "kind": "hook-build-app",
+      "startMs": 2650,
+      "endMs": 6940,
+      "label": "Phase 1B: Build App -> Landing 5 Phút"
+    },
+    {
+      "id": "body-2a",
+      "phase": 2,
+      "kind": "body-small-app",
+      "startMs": 6940,
+      "endMs": 11220,
+      "label": "Phase 2A: Landing Page / App Nhỏ"
+    },
+    {
+      "id": "body-2b",
+      "phase": 2,
+      "kind": "body-crm-complex",
+      "startMs": 11220,
+      "endMs": 16500,
+      "label": "Phase 2B: Hệ Thống Lớn CRM"
+    },
+    {
+      "id": "body-2c",
+      "phase": 2,
+      "kind": "body-saas-stress",
+      "startMs": 16500,
+      "endMs": 20940,
+      "label": "Phase 2C: Phí Thuê Bao Hàng Tháng"
+    },
+    {
+      "id": "body-2d",
+      "phase": 2,
+      "kind": "body-github-folders",
+      "startMs": 20940,
+      "endMs": 25300,
+      "label": "Phase 2D: GitHub Open Source Folders"
+    },
+    {
+      "id": "body-3a",
+      "phase": 3,
+      "kind": "body-odoo-flow",
+      "startMs": 25300,
+      "endMs": 32400,
+      "label": "Phase 3A: Odoo CRM + Code Thêm"
+    },
+    {
+      "id": "body-3b",
+      "phase": 3,
+      "kind": "body-vps-cost",
+      "startMs": 32400,
+      "endMs": 36060,
+      "label": "Phase 3B: Chạy Trên VPS"
+    },
+    {
+      "id": "body-3c",
+      "phase": 3,
+      "kind": "body-bio-cta",
+      "startMs": 36060,
+      "endMs": 40700,
+      "label": "Phase 3C: Link Ở Bio"
+    }
+  ],
+  "captions": [
+    {
+      "id": "s000-c0",
+      "startMs": 0,
+      "endMs": 600,
+      "words": [
+        {
+          "id": "s000-w000",
+          "text": "Mình",
+          "startMs": 0,
+          "endMs": 260
+        },
+        {
+          "id": "s000-w001",
+          "text": "thấy",
+          "startMs": 260,
+          "endMs": 460
+        },
+        {
+          "id": "s000-w002",
+          "text": "dạo",
+          "startMs": 460,
+          "endMs": 600
+        }
+      ]
+    },
+    {
+      "id": "s000-c1",
+      "startMs": 600,
+      "endMs": 1200,
+      "words": [
+        {
+          "id": "s000-w003",
+          "text": "gần",
+          "startMs": 600,
+          "endMs": 760
+        },
+        {
+          "id": "s000-w004",
+          "text": "đây,",
+          "startMs": 760,
+          "endMs": 1020
+        }
+      ]
+    },
+    {
+      "id": "s000-c2",
+      "startMs": 1360,
+      "endMs": 1980,
+      "words": [
+        {
+          "id": "s000-w005",
+          "text": "trend",
+          "startMs": 1360,
+          "endMs": 1480
+        },
+        {
+          "id": "s000-w006",
+          "text": "vibe",
+          "startMs": 1480,
+          "endMs": 1720
+        },
+        {
+          "id": "s000-w007",
+          "text": "coding",
+          "startMs": 1720,
+          "endMs": 1980
+        }
+      ]
+    },
+    {
+      "id": "s000-c3",
+      "startMs": 1980,
+      "endMs": 2860,
+      "words": [
+        {
+          "id": "s000-w008",
+          "text": "rất",
+          "startMs": 1980,
+          "endMs": 2220
+        },
+        {
+          "id": "s000-w009",
+          "text": "hay.",
+          "startMs": 2220,
+          "endMs": 2680
+        }
+      ]
+    },
+    {
+      "id": "s000-c4",
+      "startMs": 2880,
+      "endMs": 3100,
+      "words": [
+        {
+          "id": "s000-w010",
+          "text": "Mọi",
+          "startMs": 2880,
+          "endMs": 2980
+        },
+        {
+          "id": "s000-w011",
+          "text": "người",
+          "startMs": 2980,
+          "endMs": 3100
+        }
+      ]
+    },
+    {
+      "id": "s000-c5",
+      "startMs": 3100,
+      "endMs": 3440,
+      "words": [
+        {
+          "id": "s000-w012",
+          "text": "đang",
+          "startMs": 3100,
+          "endMs": 3340
+        },
+        {
+          "id": "s000-w013",
+          "text": "dành",
+          "startMs": 3340,
+          "endMs": 3440
+        }
+      ]
+    },
+    {
+      "id": "s000-c6",
+      "startMs": 3440,
+      "endMs": 3960,
+      "words": [
+        {
+          "id": "s000-w014",
+          "text": "cả",
+          "startMs": 3440,
+          "endMs": 3680
+        },
+        {
+          "id": "s000-w015",
+          "text": "tháng",
+          "startMs": 3680,
+          "endMs": 3960
+        }
+      ]
+    },
+    {
+      "id": "s000-c7",
+      "startMs": 3960,
+      "endMs": 4720,
+      "words": [
+        {
+          "id": "s000-w016",
+          "text": "để",
+          "startMs": 3960,
+          "endMs": 4200
+        },
+        {
+          "id": "s000-w017",
+          "text": "tự",
+          "startMs": 4200,
+          "endMs": 4460
+        },
+        {
+          "id": "s000-w018",
+          "text": "code",
+          "startMs": 4460,
+          "endMs": 4720
+        }
+      ]
+    },
+    {
+      "id": "s000-c8",
+      "startMs": 4720,
+      "endMs": 5460,
+      "words": [
+        {
+          "id": "s000-w019",
+          "text": "những",
+          "startMs": 4720,
+          "endMs": 5220
+        },
+        {
+          "id": "s000-w020",
+          "text": "thứ",
+          "startMs": 5220,
+          "endMs": 5460
+        }
+      ]
+    },
+    {
+      "id": "s000-c9",
+      "startMs": 5460,
+      "endMs": 5920,
+      "words": [
+        {
+          "id": "s000-w021",
+          "text": "chỉ",
+          "startMs": 5460,
+          "endMs": 5680
+        },
+        {
+          "id": "s000-w022",
+          "text": "mất",
+          "startMs": 5680,
+          "endMs": 5920
+        }
+      ]
+    },
+    {
+      "id": "s000-c10",
+      "startMs": 5920,
+      "endMs": 6380,
+      "words": [
+        {
+          "id": "s000-w023",
+          "text": "5",
+          "startMs": 5920,
+          "endMs": 6180
+        },
+        {
+          "id": "s000-w024",
+          "text": "phút",
+          "startMs": 6180,
+          "endMs": 6380
+        }
+      ]
+    },
+    {
+      "id": "s000-c11",
+      "startMs": 6380,
+      "endMs": 6940,
+      "words": [
+        {
+          "id": "s000-w025",
+          "text": "để",
+          "startMs": 6380,
+          "endMs": 6560
+        },
+        {
+          "id": "s000-w026",
+          "text": "mua.",
+          "startMs": 6560,
+          "endMs": 6940
+        }
+      ]
+    },
+    {
+      "id": "s001-c0",
+      "startMs": 6940,
+      "endMs": 7507,
+      "words": [
+        {
+          "id": "s001-w000",
+          "text": "Nếu",
+          "startMs": 6940,
+          "endMs": 7165
+        },
+        {
+          "id": "s001-w001",
+          "text": "bạn",
+          "startMs": 7167,
+          "endMs": 7391
+        },
+        {
+          "id": "s001-w002",
+          "text": "chỉ",
+          "startMs": 7322,
+          "endMs": 7616
+        }
+      ]
+    },
+    {
+      "id": "s001-c1",
+      "startMs": 7507,
+      "endMs": 8247,
+      "words": [
+        {
+          "id": "s001-w003",
+          "text": "cần",
+          "startMs": 7507,
+          "endMs": 7841
+        },
+        {
+          "id": "s001-w004",
+          "text": "làm",
+          "startMs": 7649,
+          "endMs": 8066
+        },
+        {
+          "id": "s001-w005",
+          "text": "1",
+          "startMs": 7954,
+          "endMs": 8292
+        }
+      ]
+    },
+    {
+      "id": "s001-c2",
+      "startMs": 8247,
+      "endMs": 8876,
+      "words": [
+        {
+          "id": "s001-w006",
+          "text": "landing",
+          "startMs": 8247,
+          "endMs": 8517
+        },
+        {
+          "id": "s001-w007",
+          "text": "page",
+          "startMs": 8572,
+          "endMs": 8742
+        }
+      ]
+    },
+    {
+      "id": "s001-c3",
+      "startMs": 8876,
+      "endMs": 9307,
+      "words": [
+        {
+          "id": "s001-w008",
+          "text": "hay",
+          "startMs": 8876,
+          "endMs": 8967
+        },
+        {
+          "id": "s001-w009",
+          "text": "1",
+          "startMs": 9100,
+          "endMs": 9193
+        }
+      ]
+    },
+    {
+      "id": "s001-c4",
+      "startMs": 9307,
+      "endMs": 9832,
+      "words": [
+        {
+          "id": "s001-w010",
+          "text": "app",
+          "startMs": 9307,
+          "endMs": 9418
+        },
+        {
+          "id": "s001-w011",
+          "text": "nhỏ",
+          "startMs": 9572,
+          "endMs": 9652
+        }
+      ]
+    },
+    {
+      "id": "s001-c5",
+      "startMs": 9867,
+      "endMs": 10403,
+      "words": [
+        {
+          "id": "s001-w012",
+          "text": "thì",
+          "startMs": 9867,
+          "endMs": 9947
+        },
+        {
+          "id": "s001-w013",
+          "text": "chuyện",
+          "startMs": 10090,
+          "endMs": 10170
+        },
+        {
+          "id": "s001-w014",
+          "text": "đó",
+          "startMs": 10247,
+          "endMs": 10327
+        }
+      ]
+    },
+    {
+      "id": "s001-c6",
+      "startMs": 10403,
+      "endMs": 11220,
+      "words": [
+        {
+          "id": "s001-w015",
+          "text": "hoàn",
+          "startMs": 10403,
+          "endMs": 10544
+        },
+        {
+          "id": "s001-w016",
+          "text": "toàn",
+          "startMs": 10722,
+          "endMs": 10802
+        },
+        {
+          "id": "s001-w017",
+          "text": "khả",
+          "startMs": 10750,
+          "endMs": 10995
+        },
+        {
+          "id": "s001-w018",
+          "text": "thi.",
+          "startMs": 10920,
+          "endMs": 11220
+        }
+      ]
+    },
+    {
+      "id": "s002-c0",
+      "startMs": 11220,
+      "endMs": 11846,
+      "words": [
+        {
+          "id": "s002-w000",
+          "text": "Còn",
+          "startMs": 11220,
+          "endMs": 11460
+        },
+        {
+          "id": "s002-w001",
+          "text": "với",
+          "startMs": 11489,
+          "endMs": 11700
+        },
+        {
+          "id": "s002-w002",
+          "text": "những",
+          "startMs": 11675,
+          "endMs": 11940
+        }
+      ]
+    },
+    {
+      "id": "s002-c1",
+      "startMs": 11846,
+      "endMs": 12457,
+      "words": [
+        {
+          "id": "s002-w003",
+          "text": "hệ",
+          "startMs": 11846,
+          "endMs": 12180
+        },
+        {
+          "id": "s002-w004",
+          "text": "thống",
+          "startMs": 12015,
+          "endMs": 12420
+        },
+        {
+          "id": "s002-w005",
+          "text": "lớn",
+          "startMs": 12156,
+          "endMs": 12660
+        }
+      ]
+    },
+    {
+      "id": "s002-c2",
+      "startMs": 12457,
+      "endMs": 13320,
+      "words": [
+        {
+          "id": "s002-w006",
+          "text": "như",
+          "startMs": 12457,
+          "endMs": 12900
+        },
+        {
+          "id": "s002-w007",
+          "text": "CRM,",
+          "startMs": 12913,
+          "endMs": 13140
+        }
+      ]
+    },
+    {
+      "id": "s002-c3",
+      "startMs": 13563,
+      "endMs": 13994,
+      "words": [
+        {
+          "id": "s002-w008",
+          "text": "việc",
+          "startMs": 13563,
+          "endMs": 13643
+        },
+        {
+          "id": "s002-w009",
+          "text": "làm",
+          "startMs": 13660,
+          "endMs": 13740
+        },
+        {
+          "id": "s002-w010",
+          "text": "lại",
+          "startMs": 13816,
+          "endMs": 13896
+        }
+      ]
+    },
+    {
+      "id": "s002-c4",
+      "startMs": 13994,
+      "endMs": 14344,
+      "words": [
+        {
+          "id": "s002-w011",
+          "text": "từ",
+          "startMs": 13994,
+          "endMs": 14100
+        },
+        {
+          "id": "s002-w012",
+          "text": "đầu",
+          "startMs": 14160,
+          "endMs": 14340
+        }
+      ]
+    },
+    {
+      "id": "s002-c5",
+      "startMs": 14344,
+      "endMs": 15000,
+      "words": [
+        {
+          "id": "s002-w013",
+          "text": "rất",
+          "startMs": 14344,
+          "endMs": 14580
+        },
+        {
+          "id": "s002-w014",
+          "text": "khó,",
+          "startMs": 14713,
+          "endMs": 14820
+        }
+      ]
+    },
+    {
+      "id": "s002-c6",
+      "startMs": 15017,
+      "endMs": 15517,
+      "words": [
+        {
+          "id": "s002-w015",
+          "text": "kể",
+          "startMs": 15017,
+          "endMs": 15097
+        },
+        {
+          "id": "s002-w016",
+          "text": "cả",
+          "startMs": 15217,
+          "endMs": 15300
+        },
+        {
+          "id": "s002-w017",
+          "text": "bạn",
+          "startMs": 15357,
+          "endMs": 15540
+        }
+      ]
+    },
+    {
+      "id": "s002-c7",
+      "startMs": 15517,
+      "endMs": 16500,
+      "words": [
+        {
+          "id": "s002-w018",
+          "text": "có",
+          "startMs": 15517,
+          "endMs": 15780
+        },
+        {
+          "id": "s002-w019",
+          "text": "team",
+          "startMs": 15793,
+          "endMs": 16020
+        },
+        {
+          "id": "s002-w020",
+          "text": "dev",
+          "startMs": 15915,
+          "endMs": 16260
+        },
+        {
+          "id": "s002-w021",
+          "text": "xịn.",
+          "startMs": 16140,
+          "endMs": 16500
+        }
+      ]
+    },
+    {
+      "id": "s003-c0",
+      "startMs": 16500,
+      "endMs": 17045,
+      "words": [
+        {
+          "id": "s003-w000",
+          "text": "Mà",
+          "startMs": 16500,
+          "endMs": 16747
+        },
+        {
+          "id": "s003-w001",
+          "text": "dùng",
+          "startMs": 16692,
+          "endMs": 16993
+        },
+        {
+          "id": "s003-w002",
+          "text": "phần",
+          "startMs": 16822,
+          "endMs": 17240
+        }
+      ]
+    },
+    {
+      "id": "s003-c1",
+      "startMs": 17045,
+      "endMs": 17747,
+      "words": [
+        {
+          "id": "s003-w003",
+          "text": "mềm",
+          "startMs": 17045,
+          "endMs": 17487
+        },
+        {
+          "id": "s003-w004",
+          "text": "có",
+          "startMs": 17275,
+          "endMs": 17733
+        },
+        {
+          "id": "s003-w005",
+          "text": "sẵn",
+          "startMs": 17513,
+          "endMs": 17980
+        }
+      ]
+    },
+    {
+      "id": "s003-c2",
+      "startMs": 17747,
+      "endMs": 18334,
+      "words": [
+        {
+          "id": "s003-w006",
+          "text": "thì",
+          "startMs": 17747,
+          "endMs": 18227
+        },
+        {
+          "id": "s003-w007",
+          "text": "phí",
+          "startMs": 17965,
+          "endMs": 18473
+        },
+        {
+          "id": "s003-w008",
+          "text": "thuê",
+          "startMs": 18169,
+          "endMs": 18720
+        }
+      ]
+    },
+    {
+      "id": "s003-c3",
+      "startMs": 18334,
+      "endMs": 19022,
+      "words": [
+        {
+          "id": "s003-w009",
+          "text": "bao",
+          "startMs": 18334,
+          "endMs": 18967
+        },
+        {
+          "id": "s003-w010",
+          "text": "mỗi",
+          "startMs": 18588,
+          "endMs": 19213
+        },
+        {
+          "id": "s003-w011",
+          "text": "tháng",
+          "startMs": 18785,
+          "endMs": 19460
+        }
+      ]
+    },
+    {
+      "id": "s003-c4",
+      "startMs": 19022,
+      "endMs": 20080,
+      "words": [
+        {
+          "id": "s003-w012",
+          "text": "cũng",
+          "startMs": 19022,
+          "endMs": 19707
+        },
+        {
+          "id": "s003-w013",
+          "text": "có",
+          "startMs": 19394,
+          "endMs": 19953
+        },
+        {
+          "id": "s003-w014",
+          "text": "thể",
+          "startMs": 19749,
+          "endMs": 20200
+        }
+      ]
+    },
+    {
+      "id": "s003-c5",
+      "startMs": 20080,
+      "endMs": 20940,
+      "words": [
+        {
+          "id": "s003-w015",
+          "text": "khiến",
+          "startMs": 20080,
+          "endMs": 20447
+        },
+        {
+          "id": "s003-w016",
+          "text": "bạn",
+          "startMs": 20389,
+          "endMs": 20693
+        },
+        {
+          "id": "s003-w017",
+          "text": "stress.",
+          "startMs": 20740,
+          "endMs": 20940
+        }
+      ]
+    },
+    {
+      "id": "s004-c0",
+      "startMs": 20940,
+      "endMs": 21400,
+      "words": [
+        {
+          "id": "s004-w000",
+          "text": "Nhiều",
+          "startMs": 20940,
+          "endMs": 21160
+        },
+        {
+          "id": "s004-w001",
+          "text": "công",
+          "startMs": 21160,
+          "endMs": 21340
+        },
+        {
+          "id": "s004-w002",
+          "text": "cụ",
+          "startMs": 21340,
+          "endMs": 21400
+        }
+      ]
+    },
+    {
+      "id": "s004-c1",
+      "startMs": 21400,
+      "endMs": 22560,
+      "words": [
+        {
+          "id": "s004-w003",
+          "text": "bạn",
+          "startMs": 21400,
+          "endMs": 21600
+        },
+        {
+          "id": "s004-w004",
+          "text": "thấy",
+          "startMs": 21600,
+          "endMs": 21800
+        },
+        {
+          "id": "s004-w005",
+          "text": "trên",
+          "startMs": 21800,
+          "endMs": 22140
+        },
+        {
+          "id": "s004-w006",
+          "text": "mạng",
+          "startMs": 22140,
+          "endMs": 22560
+        }
+      ]
+    },
+    {
+      "id": "s004-c2",
+      "startMs": 22560,
+      "endMs": 23120,
+      "words": [
+        {
+          "id": "s004-w007",
+          "text": "có",
+          "startMs": 22560,
+          "endMs": 22780
+        },
+        {
+          "id": "s004-w008",
+          "text": "lựa",
+          "startMs": 22780,
+          "endMs": 23120
+        },
+        {
+          "id": "s004-w009",
+          "text": "chọn",
+          "startMs": 23120,
+          "endMs": 23120
+        }
+      ]
+    },
+    {
+      "id": "s004-c3",
+      "startMs": 23120,
+      "endMs": 23760,
+      "words": [
+        {
+          "id": "s004-w010",
+          "text": "open",
+          "startMs": 23120,
+          "endMs": 23480
+        },
+        {
+          "id": "s004-w011",
+          "text": "source,",
+          "startMs": 23480,
+          "endMs": 23760
+        }
+      ]
+    },
+    {
+      "id": "s004-c4",
+      "startMs": 23760,
+      "endMs": 24480,
+      "words": [
+        {
+          "id": "s004-w012",
+          "text": "và",
+          "startMs": 23760,
+          "endMs": 23960
+        },
+        {
+          "id": "s004-w013",
+          "text": "đó",
+          "startMs": 23960,
+          "endMs": 24200
+        },
+        {
+          "id": "s004-w014",
+          "text": "là",
+          "startMs": 24200,
+          "endMs": 24480
+        }
+      ]
+    },
+    {
+      "id": "s004-c5",
+      "startMs": 24480,
+      "endMs": 25300,
+      "words": [
+        {
+          "id": "s004-w015",
+          "text": "thứ",
+          "startMs": 24480,
+          "endMs": 24640
+        },
+        {
+          "id": "s004-w016",
+          "text": "mình",
+          "startMs": 24640,
+          "endMs": 24800
+        },
+        {
+          "id": "s004-w017",
+          "text": "hướng",
+          "startMs": 24800,
+          "endMs": 25080
+        },
+        {
+          "id": "s004-w018",
+          "text": "đến.",
+          "startMs": 25080,
+          "endMs": 25300
+        }
+      ]
+    },
+    {
+      "id": "s005-c0",
+      "startMs": 25300,
+      "endMs": 26407,
+      "words": [
+        {
+          "id": "s005-w000",
+          "text": "Ví",
+          "startMs": 25300,
+          "endMs": 25551
+        },
+        {
+          "id": "s005-w001",
+          "text": "dụ,",
+          "startMs": 25629,
+          "endMs": 25801
+        },
+        {
+          "id": "s005-w002",
+          "text": "mình",
+          "startMs": 26136,
+          "endMs": 26216
+        },
+        {
+          "id": "s005-w003",
+          "text": "sẽ",
+          "startMs": 26280,
+          "endMs": 26360
+        }
+      ]
+    },
+    {
+      "id": "s005-c1",
+      "startMs": 26407,
+      "endMs": 27062,
+      "words": [
+        {
+          "id": "s005-w004",
+          "text": "lấy",
+          "startMs": 26407,
+          "endMs": 26553
+        },
+        {
+          "id": "s005-w005",
+          "text": "một",
+          "startMs": 26583,
+          "endMs": 26803
+        },
+        {
+          "id": "s005-w006",
+          "text": "CRM",
+          "startMs": 26867,
+          "endMs": 27054
+        }
+      ]
+    },
+    {
+      "id": "s005-c2",
+      "startMs": 27062,
+      "endMs": 27735,
+      "words": [
+        {
+          "id": "s005-w007",
+          "text": "open",
+          "startMs": 27062,
+          "endMs": 27304
+        },
+        {
+          "id": "s005-w008",
+          "text": "source,",
+          "startMs": 27293,
+          "endMs": 27555
+        }
+      ]
+    },
+    {
+      "id": "s005-c3",
+      "startMs": 27770,
+      "endMs": 28553,
+      "words": [
+        {
+          "id": "s005-w009",
+          "text": "thử",
+          "startMs": 27770,
+          "endMs": 27850
+        },
+        {
+          "id": "s005-w010",
+          "text": "chạy",
+          "startMs": 28147,
+          "endMs": 28227
+        },
+        {
+          "id": "s005-w011",
+          "text": "quy",
+          "startMs": 28334,
+          "endMs": 28414
+        }
+      ]
+    },
+    {
+      "id": "s005-c4",
+      "startMs": 28553,
+      "endMs": 29210,
+      "words": [
+        {
+          "id": "s005-w012",
+          "text": "trình",
+          "startMs": 28553,
+          "endMs": 28633
+        },
+        {
+          "id": "s005-w013",
+          "text": "bán",
+          "startMs": 28764,
+          "endMs": 28844
+        },
+        {
+          "id": "s005-w014",
+          "text": "hàng",
+          "startMs": 29007,
+          "endMs": 29087
+        }
+      ]
+    },
+    {
+      "id": "s005-c5",
+      "startMs": 29210,
+      "endMs": 30060,
+      "words": [
+        {
+          "id": "s005-w015",
+          "text": "của",
+          "startMs": 29210,
+          "endMs": 29308
+        },
+        {
+          "id": "s005-w016",
+          "text": "mình",
+          "startMs": 29382,
+          "endMs": 29559
+        },
+        {
+          "id": "s005-w017",
+          "text": "trên",
+          "startMs": 29532,
+          "endMs": 29809
+        },
+        {
+          "id": "s005-w018",
+          "text": "đó,",
+          "startMs": 29700,
+          "endMs": 30060
+        }
+      ]
+    },
+    {
+      "id": "s006-c0",
+      "startMs": 30060,
+      "endMs": 31260,
+      "words": [
+        {
+          "id": "s006-w000",
+          "text": "rồi",
+          "startMs": 30060,
+          "endMs": 30460
+        },
+        {
+          "id": "s006-w001",
+          "text": "chỉ",
+          "startMs": 30460,
+          "endMs": 30660
+        },
+        {
+          "id": "s006-w002",
+          "text": "code",
+          "startMs": 30660,
+          "endMs": 30920
+        },
+        {
+          "id": "s006-w003",
+          "text": "thêm",
+          "startMs": 30920,
+          "endMs": 31260
+        }
+      ]
+    },
+    {
+      "id": "s006-c1",
+      "startMs": 31260,
+      "endMs": 32440,
+      "words": [
+        {
+          "id": "s006-w004",
+          "text": "chỗ",
+          "startMs": 31260,
+          "endMs": 31420
+        },
+        {
+          "id": "s006-w005",
+          "text": "nào",
+          "startMs": 31420,
+          "endMs": 31640
+        },
+        {
+          "id": "s006-w006",
+          "text": "còn",
+          "startMs": 31640,
+          "endMs": 31840
+        },
+        {
+          "id": "s006-w007",
+          "text": "thiếu,",
+          "startMs": 31840,
+          "endMs": 32300
+        }
+      ]
+    },
+    {
+      "id": "s006-c2",
+      "startMs": 32440,
+      "endMs": 33100,
+      "words": [
+        {
+          "id": "s006-w008",
+          "text": "sau",
+          "startMs": 32440,
+          "endMs": 32480
+        },
+        {
+          "id": "s006-w009",
+          "text": "đó",
+          "startMs": 32480,
+          "endMs": 32820
+        },
+        {
+          "id": "s006-w010",
+          "text": "mình",
+          "startMs": 32820,
+          "endMs": 33100
+        }
+      ]
+    },
+    {
+      "id": "s006-c3",
+      "startMs": 33100,
+      "endMs": 33660,
+      "words": [
+        {
+          "id": "s006-w011",
+          "text": "sẽ",
+          "startMs": 33100,
+          "endMs": 33300
+        },
+        {
+          "id": "s006-w012",
+          "text": "thử",
+          "startMs": 33300,
+          "endMs": 33480
+        },
+        {
+          "id": "s006-w013",
+          "text": "chạy",
+          "startMs": 33480,
+          "endMs": 33660
+        }
+      ]
+    },
+    {
+      "id": "s006-c4",
+      "startMs": 33660,
+      "endMs": 34340,
+      "words": [
+        {
+          "id": "s006-w014",
+          "text": "nó",
+          "startMs": 33660,
+          "endMs": 33800
+        },
+        {
+          "id": "s006-w015",
+          "text": "trên",
+          "startMs": 33800,
+          "endMs": 33980
+        },
+        {
+          "id": "s006-w016",
+          "text": "VPS",
+          "startMs": 33980,
+          "endMs": 34340
+        }
+      ]
+    },
+    {
+      "id": "s006-c5",
+      "startMs": 34340,
+      "endMs": 35100,
+      "words": [
+        {
+          "id": "s006-w017",
+          "text": "xem",
+          "startMs": 34340,
+          "endMs": 34600
+        },
+        {
+          "id": "s006-w018",
+          "text": "có",
+          "startMs": 34600,
+          "endMs": 34740
+        },
+        {
+          "id": "s006-w019",
+          "text": "đỡ",
+          "startMs": 34740,
+          "endMs": 34940
+        },
+        {
+          "id": "s006-w020",
+          "text": "tốn",
+          "startMs": 34940,
+          "endMs": 35100
+        }
+      ]
+    },
+    {
+      "id": "s006-c6",
+      "startMs": 35100,
+      "endMs": 36060,
+      "words": [
+        {
+          "id": "s006-w021",
+          "text": "chi",
+          "startMs": 35100,
+          "endMs": 35280
+        },
+        {
+          "id": "s006-w022",
+          "text": "phí",
+          "startMs": 35280,
+          "endMs": 35480
+        },
+        {
+          "id": "s006-w023",
+          "text": "hơn",
+          "startMs": 35480,
+          "endMs": 35680
+        },
+        {
+          "id": "s006-w024",
+          "text": "không.",
+          "startMs": 35680,
+          "endMs": 36060
+        }
+      ]
+    },
+    {
+      "id": "s007-c0",
+      "startMs": 36060,
+      "endMs": 36840,
+      "words": [
+        {
+          "id": "s007-w000",
+          "text": "Nếu",
+          "startMs": 36060,
+          "endMs": 36360
+        },
+        {
+          "id": "s007-w001",
+          "text": "bạn",
+          "startMs": 36360,
+          "endMs": 36520
+        },
+        {
+          "id": "s007-w002",
+          "text": "muốn",
+          "startMs": 36520,
+          "endMs": 36660
+        },
+        {
+          "id": "s007-w003",
+          "text": "thử",
+          "startMs": 36660,
+          "endMs": 36840
+        }
+      ]
+    },
+    {
+      "id": "s007-c1",
+      "startMs": 36840,
+      "endMs": 37340,
+      "words": [
+        {
+          "id": "s007-w004",
+          "text": "mấy",
+          "startMs": 36840,
+          "endMs": 37060
+        },
+        {
+          "id": "s007-w005",
+          "text": "công",
+          "startMs": 37060,
+          "endMs": 37180
+        },
+        {
+          "id": "s007-w006",
+          "text": "cụ",
+          "startMs": 37180,
+          "endMs": 37340
+        }
+      ]
+    },
+    {
+      "id": "s007-c2",
+      "startMs": 37340,
+      "endMs": 37820,
+      "words": [
+        {
+          "id": "s007-w007",
+          "text": "open",
+          "startMs": 37340,
+          "endMs": 37620
+        },
+        {
+          "id": "s007-w008",
+          "text": "source",
+          "startMs": 37620,
+          "endMs": 37820
+        }
+      ]
+    },
+    {
+      "id": "s007-c3",
+      "startMs": 37820,
+      "endMs": 38540,
+      "words": [
+        {
+          "id": "s007-w009",
+          "text": "mình",
+          "startMs": 37820,
+          "endMs": 37980
+        },
+        {
+          "id": "s007-w010",
+          "text": "dùng,",
+          "startMs": 37980,
+          "endMs": 38360
+        }
+      ]
+    },
+    {
+      "id": "s007-c4",
+      "startMs": 38580,
+      "endMs": 39120,
+      "words": [
+        {
+          "id": "s007-w011",
+          "text": "mình",
+          "startMs": 38580,
+          "endMs": 38620
+        },
+        {
+          "id": "s007-w012",
+          "text": "có",
+          "startMs": 38620,
+          "endMs": 38780
+        },
+        {
+          "id": "s007-w013",
+          "text": "tổng",
+          "startMs": 38780,
+          "endMs": 38960
+        },
+        {
+          "id": "s007-w014",
+          "text": "hợp",
+          "startMs": 38960,
+          "endMs": 39120
+        }
+      ]
+    },
+    {
+      "id": "s007-c5",
+      "startMs": 39120,
+      "endMs": 39900,
+      "words": [
+        {
+          "id": "s007-w015",
+          "text": "trên",
+          "startMs": 39120,
+          "endMs": 39240
+        },
+        {
+          "id": "s007-w016",
+          "text": "web",
+          "startMs": 39240,
+          "endMs": 39400
+        },
+        {
+          "id": "s007-w017",
+          "text": "rồi,",
+          "startMs": 39400,
+          "endMs": 39720
+        }
+      ]
+    },
+    {
+      "id": "s007-c6",
+      "startMs": 39920,
+      "endMs": 40880,
+      "words": [
+        {
+          "id": "s007-w018",
+          "text": "link",
+          "startMs": 39920,
+          "endMs": 40000
+        },
+        {
+          "id": "s007-w019",
+          "text": "ở",
+          "startMs": 40000,
+          "endMs": 40180
+        },
+        {
+          "id": "s007-w020",
+          "text": "bio",
+          "startMs": 40180,
+          "endMs": 40460
+        },
+        {
+          "id": "s007-w021",
+          "text": "nha.",
+          "startMs": 40460,
+          "endMs": 40700
+        }
+      ]
+    }
+  ]
+}

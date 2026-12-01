@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "method": "Executed actual TypeScript motion module; monotonicity, endpoint velocity, clock anchor accuracy and one-sided speed continuity",
+  "samples": 3620,
+  "continuousClock": true,
+  "roundedFrameHolds": 0,
+  "maxFrameAdvance": 3.089922993372795,
+  "joins": [
+    {
+      "anchor": 30,
+      "before": 1.199235311872826,
+      "after": 1.1992239867453236,
+      "speedJump": 0.000011325127502459509
+    },
+    {
+      "anchor": 80,
+      "before": 0.8414885236618375,
+      "after": 0.841488623279929,
+      "speedJump": 9.961809155356605e-8
+    },
+    {
+      "anchor": 120,
+      "before": 0.9939750174225992,
+      "after": 0.9939761415012072,
+      "speedJump": 0.0000011240786079724785
+    },
+    {
+      "anchor": 160,
+      "before": 1.6668549830001211,
+      "after": 1.6668732052949053,
+      "speedJump": 0.000018222294784209225
+    }
+  ],
+  "renderStarted": false,
+  "pending": [
+    "visual playback",
+    "composition pixels"
+  ]
+}

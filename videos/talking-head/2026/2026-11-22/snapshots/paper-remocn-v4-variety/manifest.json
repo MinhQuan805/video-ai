@@ -1,0 +1,142 @@
+{
+  "project": "talking-head/2026/2026-11-22",
+  "version": "paper-remocn-v4-variety",
+  "status": "READY_FOR_REVIEW",
+  "createdAt": "2026-11-22T16:05:13.475570+00:00",
+  "sourcePermission": {
+    "localProcessing": true,
+    "basis": "User explicitly requested editing both hooks and shared body in the named project folder.",
+    "externalUpload": false
+  },
+  "sources": {
+    "hook1": {
+      "file": "Hook 1.mp4",
+      "sha256": "e52e04a10232d863f0e3a8477079db9fffdc27e03af5c5df792fdec9b9e966fa",
+      "frames": 175
+    },
+    "hook2": {
+      "file": "Hook 2.mp4",
+      "sha256": "d9120c6cfeccbbe998c75aa6606013ba74fdf28b1c262683d2d6f88f3a92d42b",
+      "frames": 133
+    },
+    "body": {
+      "file": "Body.mp4",
+      "sha256": "8e35c3c1f77b78e28f2eef5c597a64fdca3850579c2258fc2b4aa5b23815ea64",
+      "frames": 1160
+    }
+  },
+  "variants": {
+    "hook1": {
+      "hook": "hook1",
+      "durationInFrames": 1335,
+      "durationMs": 44500.0,
+      "spans": [
+        {
+          "sourceId": "hook1",
+          "sourceStartMs": 0,
+          "sourceEndMs": 5833.333333333333,
+          "editStartMs": 0,
+          "editEndMs": 5833.333333333333,
+          "playbackRate": 1
+        },
+        {
+          "sourceId": "body",
+          "sourceStartMs": 0,
+          "sourceEndMs": 38666.666666666664,
+          "editStartMs": 5833.333333333333,
+          "editEndMs": 44500.0,
+          "playbackRate": 1
+        }
+      ]
+    },
+    "hook2": {
+      "hook": "hook2",
+      "durationInFrames": 1293,
+      "durationMs": 43100.0,
+      "spans": [
+        {
+          "sourceId": "hook2",
+          "sourceStartMs": 0,
+          "sourceEndMs": 4433.333333333333,
+          "editStartMs": 0,
+          "editEndMs": 4433.333333333333,
+          "playbackRate": 1
+        },
+        {
+          "sourceId": "body",
+          "sourceStartMs": 0,
+          "sourceEndMs": 38666.666666666664,
+          "editStartMs": 4433.333333333333,
+          "editEndMs": 43100.0,
+          "playbackRate": 1
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "videos\\talking-head\\2026\\2026-11-22\\src\\entry.tsx": "4f30eb24d74a7071fb63be1cdd7242686569ecad79f360e68b0567b191000b92",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\index.ts": "110b0114da59550c7792307ddbc4cb5269849721b013bbf8530dd7fb0fb6120c",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\bracket-focus.tsx": "def7d62eb9c1c6adc4c356f0524571af81023549564db626b5356016b005d4c2",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\scan-reveal.tsx": "5721b9778fcd2e6292a865a39cf2da8a2cf428e757ccc2f7c28007a03a974854",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\three-steps.tsx": "cb463515add872d86e5673039c1945c0d8ad0b941e83156a98e8725d3f37d4e1",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn\\typewriter.tsx": "34fc1245cf36232e63b3db843120962e5e08094cd972c7a9a89d6ed018ba3291",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\ai-answer-sources.tsx": "7d555db4c7238b22604df3acd96a4dc6acee9eed7670a3084421c9ee23396062",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\answer-first.tsx": "d5d5bc102a7745dbe8795f8c26047c8cff2b782af69d07569a661193da36ff5c",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\bento-build.tsx": "3eade0b6321dbbf535cf6dc742189440657ca1ad666276bc949125558bbc3493",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\browser-extension.tsx": "fd148524a1d0b2af305d4a2b47b87138b6b559490bb291cf09f4c7b72bbf606f",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\chat-gpt.tsx": "b625c18e89698e6c2bbf4a347506df437fa03abcd219edbe61aa19c18d7ae70a",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\column-reflow.tsx": "1f2a4b776ef1df5dafe98d6156eb1e5acd6ca3afcf0e4998ef0e99c3b57f2b34",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\index-list.tsx": "6903d5d24697c8fcbd2b5c6eaa891994eae58d87e199f486bd9c4087483327a3",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\live-dashboard.tsx": "d2c4fad0dc3ffdd08867b1b15c577cd8f236f6308ef0b3ef4887f21d4781298e",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\rank-climb.tsx": "2a198bdcab370142444a5695438fdf86feab17a1a5326af627008b0586f834d3",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\table-filter.tsx": "8e08a49c8438a34cbe9336e4cb2cf7da979e2c6f96ec72141ee9d6bd4637320d",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\remocn-products\\wireframe-to-final.tsx": "a063315f7782435620e8199c6f4467d5af1f1d210918c9ff8d643884e1fea9df",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\scenes\\AiScenes.tsx": "2ae0ca294144a0dc0086f7d2be58e8f6b285f180f25865c3ea00a4c8f064b618",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\scenes\\common.tsx": "9ff83fe162dcf1169109465f3cc6dc05d6392a7e6f03a589cfbe47ee4f4bee5a",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\scenes\\Hooks.tsx": "a6e5a2ce7e0cae16ffdeb7b99df634b1402ffc7094a7bf4ef134085d811a2547",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\scenes\\PaperProductScenes.tsx": "b27a01c85810cfb1cfa5eb409e2a412249856adab48190be56fe3dc24c551904",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\scenes\\SearchJourney.tsx": "5c739496aa05539950865c713e7ddcb94acd3734234027ee995402c789b469f9",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\scenes\\SeoObjects.tsx": "fe4bb6402afcc08db28357d1337528ff08bbeb874861fa9774513dfb245e7e60",
+    "videos\\talking-head\\2026\\2026-11-22\\src\\TalkingHeadVideo.tsx": "b80fabaae6b6f39554209065f546b298419ff3f787b394e968c43fcf818c56b4",
+    "videos\\talking-head\\2026\\2026-11-22\\edit\\timeline.json": "39aef1967c255f3f6606d5d91fdf338d1194434d7188e368cd56e74382c64355",
+    "fonts\\Inter.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "fonts\\PlayfairDisplay.ttf": "c40f2293766a503bc70cce9e512ef844a4ccb7cbcde792fe2ea31d191917d8d6",
+    "videos\\talking-head\\2026\\2026-11-22\\render-assets\\paper-website.svg": "e7246cac3ca097ea9179ba6377a27d68e6bd98b144089a3f452d468f22f0a4e7"
+  },
+  "qa": {
+    "typeScript": "pass",
+    "lint": "pass: authored composition and scene modules",
+    "timelineFontGeometryAudio": "pass: source and measured-input checks",
+    "bundle": "Studio hot rebuild completed; no renderer",
+    "pixels": "pending",
+    "playback": "pending",
+    "listening": "pending"
+  },
+  "renderApproval": {
+    "approved": false,
+    "renderStarted": false,
+    "required": "Explicit approval of the current project/version"
+  },
+  "plannedExports": [
+    "output/2026-11/2026-11-22-hook1.mp4",
+    "output/2026-11/2026-11-22-hook2.mp4"
+  ],
+  "reviewUrl": "http://localhost:3100",
+  "localProcessingOnly": true,
+  "updatedAt": "2026-11-22T16:47:27.193580+00:00",
+  "feedback": [
+    "Graphic còn sơ sài, chưa diễn đạt rõ ý",
+    "2 màu là màu trắng và màu cam",
+    "Giữ phong cách và màu paper; dùng các scene remocn hoàn chỉnh thay vì chủ yếu primitive/icon.",
+    "Hai screenshot là catalog Product Scenes, nhấn mạnh nhiều loại thiết kế sẵn.",
+    "Bỏ lớp nền giấy; footage gốc phủ kín khung, giữ paper styling trong component.",
+    "Nhiều motion graphic bị lặp: giữ mỗi cơ chế scene chính một lần trong từng bản."
+  ],
+  "creativeBrief": "edit/creative-brief-v4.md",
+  "palette": {
+    "paper": "#F4EFE6",
+    "ink": "#1A1816",
+    "accent": "#C6532A"
+  },
+  "background": "transparent"
+}

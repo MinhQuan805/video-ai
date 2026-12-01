@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "sourceHash": "aa418b8aa2b353c9d098e5b3276921ee4a5bd8cf1844d2f7584b7c6dc4526741",
+  "timelineHash": "37ea1e145d268754b0dacce618d5508d025f75c36c6e64acaa7d9dc278a4f855",
+  "clock": "edit",
+  "method": "ffmpeg-loudnorm-measurement-no-output-media",
+  "measurements": {
+    "input_i": "-15.31",
+    "input_tp": "-0.11",
+    "input_lra": "3.90",
+    "input_thresh": "-25.39",
+    "output_i": "-16.51",
+    "output_tp": "-1.50",
+    "output_lra": "2.60",
+    "output_thresh": "-26.58",
+    "normalization_type": "dynamic",
+    "target_offset": "0.51"
+  },
+  "warnings": [],
+  "listening": "pending",
+  "normalizationApplied": false
+}

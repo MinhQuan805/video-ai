@@ -1,0 +1,47 @@
+{
+  "version": "paper-remocn-v5-hook1",
+  "method": "local font metrics and conservative authored-layout envelope; no rendered composition inspected",
+  "status": "pass",
+  "labels": [
+    {
+      "text": "Website",
+      "widthPx": 87.0,
+      "availablePx": 208,
+      "passWidth": true
+    },
+    {
+      "text": "Nội dung",
+      "widthPx": 129.0,
+      "availablePx": 201,
+      "passWidth": true
+    },
+    {
+      "text": "Thương hiệu",
+      "widthPx": 149.0,
+      "availablePx": 196,
+      "passWidth": true
+    },
+    {
+      "text": "AI đề xuất",
+      "widthPx": 250.0,
+      "availablePx": 950,
+      "passWidth": true
+    },
+    {
+      "text": "Lên top",
+      "widthPx": 192.0,
+      "availablePx": 950,
+      "passWidth": true
+    }
+  ],
+  "nativeContentEnvelope": {
+    "left": 20,
+    "top": 125,
+    "right": 1255,
+    "bottom": 640
+  },
+  "stageScale": 0.65625,
+  "estimatedContentBottomPx": 580.0,
+  "compositionPixelQA": "pending",
+  "renderStarted": false
+}

@@ -1,0 +1,32 @@
+{
+  "version": "paper-remocn-v5-hook1",
+  "method": "active primary component inventory; custom hook has two related conceptual flows, not reused full product scenes",
+  "counts": {
+    "hook1": {
+      "PaperSeoHook": 1,
+      "IndexList": 1,
+      "SearchReveal": 1,
+      "WireframeToFinal": 1,
+      "ColumnReflow": 1,
+      "AiAnswerSources": 1,
+      "BrowserExtension": 1,
+      "LiveDashboard": 1,
+      "TableFilter": 1,
+      "BentoBuild": 1
+    },
+    "hook2": {
+      "ChatGpt": 1,
+      "IndexList": 1,
+      "SearchReveal": 1,
+      "WireframeToFinal": 1,
+      "ColumnReflow": 1,
+      "AiAnswerSources": 1,
+      "BrowserExtension": 1,
+      "LiveDashboard": 1,
+      "TableFilter": 1,
+      "BentoBuild": 1
+    }
+  },
+  "status": "pass",
+  "pixelReview": "pending"
+}

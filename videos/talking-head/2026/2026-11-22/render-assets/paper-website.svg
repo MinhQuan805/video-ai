@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#FAF8F5"/>
+  <path d="M0 90H1600" stroke="#1A1816" stroke-opacity=".16"/>
+  <text x="85" y="60" font-family="Georgia,serif" font-size="36" fill="#1A1816">Website</text>
+  <rect x="1280" y="27" width="225" height="43" rx="21" fill="#C6532A"/>
+  <g fill="#1A1816" opacity=".15"><rect x="720" y="40" width="125" height="12" rx="6"/><rect x="890" y="40" width="125" height="12" rx="6"/><rect x="1060" y="40" width="125" height="12" rx="6"/></g>
+  <text x="90" y="295" font-family="Georgia,serif" font-size="109" fill="#1A1816">Thương hiệu</text>
+  <path d="M95 325H755" stroke="#C6532A" stroke-width="8"/>
+  <g fill="#1A1816" opacity=".17"><rect x="95" y="385" width="660" height="17" rx="8"/><rect x="95" y="425" width="555" height="17" rx="8"/><rect x="95" y="465" width="600" height="17" rx="8"/></g>
+  <rect x="95" y="530" width="260" height="70" rx="16" fill="#C6532A"/>
+  <rect x="930" y="180" width="555" height="455" rx="20" fill="#ECE5D8" stroke="#1A1816" stroke-opacity=".12"/>
+  <circle cx="1205" cy="380" r="115" fill="none" stroke="#C6532A" stroke-width="4"/>
+  <path d="M1080 490L1205 280L1330 490Z" fill="#C6532A" opacity=".16"/>
+  <path d="M90 730H1510" stroke="#1A1816" stroke-opacity=".15"/>
+  <g fill="#1A1816" opacity=".1"><rect x="95" y="790" width="380" height="100" rx="14"/><rect x="610" y="790" width="380" height="100" rx="14"/><rect x="1125" y="790" width="380" height="100" rx="14"/></g>
+</svg>

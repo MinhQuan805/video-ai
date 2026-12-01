@@ -1,0 +1,166 @@
+{
+  "sourceHash": "e52e04a10232d863f0e3a8477079db9fffdc27e03af5c5df792fdec9b9e966fa",
+  "provenance": {
+    "engine": "faster-whisper",
+    "model": "C:\\Users\\MINH QUAN\\.cache\\huggingface\\hub\\models--Systran--faster-whisper-medium\\snapshots\\08e178d48790749d25932bbc082711ddcfdfbc4f",
+    "timing": "ASR-estimate",
+    "localOnly": true
+  },
+  "segments": [
+    {
+      "id": "hook1-s000",
+      "text": "Đây là SEO để được linh tóc, còn đây là SEO để được AI đề xuất, khác biệt nằm ở đâu.",
+      "startMs": 0,
+      "endMs": 5580,
+      "words": [
+        {
+          "id": "hook1-s000-w000",
+          "text": "Đây",
+          "startMs": 0,
+          "endMs": 700,
+          "confidence": 0.9388307929039001
+        },
+        {
+          "id": "hook1-s000-w001",
+          "text": "là",
+          "startMs": 700,
+          "endMs": 1040,
+          "confidence": 0.9866546392440796
+        },
+        {
+          "id": "hook1-s000-w002",
+          "text": "SEO",
+          "startMs": 1040,
+          "endMs": 1300,
+          "confidence": 0.7478405237197876
+        },
+        {
+          "id": "hook1-s000-w003",
+          "text": "để",
+          "startMs": 1300,
+          "endMs": 1500,
+          "confidence": 0.9144823551177979
+        },
+        {
+          "id": "hook1-s000-w004",
+          "text": "được",
+          "startMs": 1500,
+          "endMs": 1680,
+          "confidence": 0.955960214138031
+        },
+        {
+          "id": "hook1-s000-w005",
+          "text": "linh",
+          "startMs": 1680,
+          "endMs": 1920,
+          "confidence": 0.6313708424568176
+        },
+        {
+          "id": "hook1-s000-w006",
+          "text": "tóc,",
+          "startMs": 1920,
+          "endMs": 2260,
+          "confidence": 0.9036212265491486
+        },
+        {
+          "id": "hook1-s000-w007",
+          "text": "còn",
+          "startMs": 2420,
+          "endMs": 2560,
+          "confidence": 0.9122014045715332
+        },
+        {
+          "id": "hook1-s000-w008",
+          "text": "đây",
+          "startMs": 2560,
+          "endMs": 2920,
+          "confidence": 0.9674486517906189
+        },
+        {
+          "id": "hook1-s000-w009",
+          "text": "là",
+          "startMs": 2920,
+          "endMs": 3220,
+          "confidence": 0.9922429919242859
+        },
+        {
+          "id": "hook1-s000-w010",
+          "text": "SEO",
+          "startMs": 3220,
+          "endMs": 3560,
+          "confidence": 0.9938981533050537
+        },
+        {
+          "id": "hook1-s000-w011",
+          "text": "để",
+          "startMs": 3560,
+          "endMs": 3720,
+          "confidence": 0.9975231289863586
+        },
+        {
+          "id": "hook1-s000-w012",
+          "text": "được",
+          "startMs": 3720,
+          "endMs": 3900,
+          "confidence": 0.9885305762290955
+        },
+        {
+          "id": "hook1-s000-w013",
+          "text": "AI",
+          "startMs": 3900,
+          "endMs": 4140,
+          "confidence": 0.9614499807357788
+        },
+        {
+          "id": "hook1-s000-w014",
+          "text": "đề",
+          "startMs": 4140,
+          "endMs": 4320,
+          "confidence": 0.7773139178752899
+        },
+        {
+          "id": "hook1-s000-w015",
+          "text": "xuất,",
+          "startMs": 4320,
+          "endMs": 4720,
+          "confidence": 0.9408565163612366
+        },
+        {
+          "id": "hook1-s000-w016",
+          "text": "khác",
+          "startMs": 4900,
+          "endMs": 5000,
+          "confidence": 0.8225933313369751
+        },
+        {
+          "id": "hook1-s000-w017",
+          "text": "biệt",
+          "startMs": 5000,
+          "endMs": 5180,
+          "confidence": 0.9875282049179077
+        },
+        {
+          "id": "hook1-s000-w018",
+          "text": "nằm",
+          "startMs": 5180,
+          "endMs": 5340,
+          "confidence": 0.6215215375026067
+        },
+        {
+          "id": "hook1-s000-w019",
+          "text": "ở",
+          "startMs": 5340,
+          "endMs": 5460,
+          "confidence": 0.9852104783058167
+        },
+        {
+          "id": "hook1-s000-w020",
+          "text": "đâu.",
+          "startMs": 5460,
+          "endMs": 5580,
+          "confidence": 0.999255359172821
+        }
+      ]
+    }
+  ]
+}

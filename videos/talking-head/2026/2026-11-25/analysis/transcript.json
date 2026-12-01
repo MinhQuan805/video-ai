@@ -1,0 +1,1287 @@
+{
+  "sourceHash": "847b27bb72215aaf32189eec77ec064680f11b07ca5445b327f9a3f9ecba0b86",
+  "segments": [
+    {
+      "id": "s000",
+      "text": "Mình thấy dạo gần đây, change file coding rất hay, mọi người đang dành gài tháng để tự code những thứ chỉ mất 5 phút để mua",
+      "startMs": 0,
+      "endMs": 6940,
+      "words": [
+        {
+          "id": "s000-w000",
+          "text": "Mình",
+          "startMs": 0,
+          "endMs": 260,
+          "confidence": 0.6717199981212616
+        },
+        {
+          "id": "s000-w001",
+          "text": "thấy",
+          "startMs": 260,
+          "endMs": 460,
+          "confidence": 0.9484778046607971
+        },
+        {
+          "id": "s000-w002",
+          "text": "dạo",
+          "startMs": 460,
+          "endMs": 600,
+          "confidence": 0.560866117477417
+        },
+        {
+          "id": "s000-w003",
+          "text": "gần",
+          "startMs": 600,
+          "endMs": 760,
+          "confidence": 0.9855265021324158
+        },
+        {
+          "id": "s000-w004",
+          "text": "đây,",
+          "startMs": 760,
+          "endMs": 1020,
+          "confidence": 0.9941951632499695
+        },
+        {
+          "id": "s000-w005",
+          "text": "change",
+          "startMs": 1360,
+          "endMs": 1480,
+          "confidence": 0.05682915449142456
+        },
+        {
+          "id": "s000-w006",
+          "text": "file",
+          "startMs": 1480,
+          "endMs": 1720,
+          "confidence": 0.8056028485298157
+        },
+        {
+          "id": "s000-w007",
+          "text": "coding",
+          "startMs": 1720,
+          "endMs": 1980,
+          "confidence": 0.6458616256713867
+        },
+        {
+          "id": "s000-w008",
+          "text": "rất",
+          "startMs": 1980,
+          "endMs": 2220,
+          "confidence": 0.9540154337882996
+        },
+        {
+          "id": "s000-w009",
+          "text": "hay,",
+          "startMs": 2220,
+          "endMs": 2680,
+          "confidence": 0.9904139637947083
+        },
+        {
+          "id": "s000-w010",
+          "text": "mọi",
+          "startMs": 2880,
+          "endMs": 2980,
+          "confidence": 0.983319491147995
+        },
+        {
+          "id": "s000-w011",
+          "text": "người",
+          "startMs": 2980,
+          "endMs": 3100,
+          "confidence": 0.9947526454925537
+        },
+        {
+          "id": "s000-w012",
+          "text": "đang",
+          "startMs": 3100,
+          "endMs": 3340,
+          "confidence": 0.9592538475990295
+        },
+        {
+          "id": "s000-w013",
+          "text": "dành",
+          "startMs": 3340,
+          "endMs": 3440,
+          "confidence": 0.9781395196914673
+        },
+        {
+          "id": "s000-w014",
+          "text": "gài",
+          "startMs": 3440,
+          "endMs": 3680,
+          "confidence": 0.31186405569314957
+        },
+        {
+          "id": "s000-w015",
+          "text": "tháng",
+          "startMs": 3680,
+          "endMs": 3960,
+          "confidence": 0.9953719079494476
+        },
+        {
+          "id": "s000-w016",
+          "text": "để",
+          "startMs": 3960,
+          "endMs": 4200,
+          "confidence": 0.935358464717865
+        },
+        {
+          "id": "s000-w017",
+          "text": "tự",
+          "startMs": 4200,
+          "endMs": 4460,
+          "confidence": 0.815028578042984
+        },
+        {
+          "id": "s000-w018",
+          "text": "code",
+          "startMs": 4460,
+          "endMs": 4720,
+          "confidence": 0.7687569260597229
+        },
+        {
+          "id": "s000-w019",
+          "text": "những",
+          "startMs": 4720,
+          "endMs": 5220,
+          "confidence": 0.9082874059677124
+        },
+        {
+          "id": "s000-w020",
+          "text": "thứ",
+          "startMs": 5220,
+          "endMs": 5460,
+          "confidence": 0.9093269109725952
+        },
+        {
+          "id": "s000-w021",
+          "text": "chỉ",
+          "startMs": 5460,
+          "endMs": 5680,
+          "confidence": 0.8474213480949402
+        },
+        {
+          "id": "s000-w022",
+          "text": "mất",
+          "startMs": 5680,
+          "endMs": 5920,
+          "confidence": 0.9854888021945953
+        },
+        {
+          "id": "s000-w023",
+          "text": "5",
+          "startMs": 5920,
+          "endMs": 6180,
+          "confidence": 0.9430387616157532
+        },
+        {
+          "id": "s000-w024",
+          "text": "phút",
+          "startMs": 6180,
+          "endMs": 6380,
+          "confidence": 0.9848785698413849
+        },
+        {
+          "id": "s000-w025",
+          "text": "để",
+          "startMs": 6380,
+          "endMs": 6560,
+          "confidence": 0.959791898727417
+        },
+        {
+          "id": "s000-w026",
+          "text": "mua",
+          "startMs": 6560,
+          "endMs": 6940,
+          "confidence": 0.9961078763008118
+        }
+      ]
+    },
+    {
+      "id": "s001",
+      "text": "Nếu bạn chỉ cần 1 landing page hay 1 app nhỏ thì chuyện đó hoàn toàn khả thi",
+      "startMs": 6940,
+      "endMs": 11220,
+      "words": [
+        {
+          "id": "s001-w000",
+          "text": "Nếu",
+          "startMs": 6940,
+          "endMs": 7180,
+          "confidence": 0.6635729819536209
+        },
+        {
+          "id": "s001-w001",
+          "text": "bạn",
+          "startMs": 7180,
+          "endMs": 7340,
+          "confidence": 0.9801339507102966
+        },
+        {
+          "id": "s001-w002",
+          "text": "chỉ",
+          "startMs": 7340,
+          "endMs": 7540,
+          "confidence": 0.9936827421188354
+        },
+        {
+          "id": "s001-w003",
+          "text": "cần",
+          "startMs": 7540,
+          "endMs": 7680,
+          "confidence": 0.9941114783287048
+        },
+        {
+          "id": "s001-w004",
+          "text": "1",
+          "startMs": 7680,
+          "endMs": 8060,
+          "confidence": 0.6313828229904175
+        },
+        {
+          "id": "s001-w005",
+          "text": "landing",
+          "startMs": 8060,
+          "endMs": 8340,
+          "confidence": 0.9019414186477661
+        },
+        {
+          "id": "s001-w006",
+          "text": "page",
+          "startMs": 8340,
+          "endMs": 8720,
+          "confidence": 0.7855316996574402
+        },
+        {
+          "id": "s001-w007",
+          "text": "hay",
+          "startMs": 8720,
+          "endMs": 9000,
+          "confidence": 0.8741521835327148
+        },
+        {
+          "id": "s001-w008",
+          "text": "1",
+          "startMs": 9000,
+          "endMs": 9200,
+          "confidence": 0.9132092595100403
+        },
+        {
+          "id": "s001-w009",
+          "text": "app",
+          "startMs": 9200,
+          "endMs": 9440,
+          "confidence": 0.9768175482749939
+        },
+        {
+          "id": "s001-w010",
+          "text": "nhỏ",
+          "startMs": 9440,
+          "endMs": 9780,
+          "confidence": 0.9924769103527069
+        },
+        {
+          "id": "s001-w011",
+          "text": "thì",
+          "startMs": 9780,
+          "endMs": 10040,
+          "confidence": 0.9048662781715393
+        },
+        {
+          "id": "s001-w012",
+          "text": "chuyện",
+          "startMs": 10040,
+          "endMs": 10220,
+          "confidence": 0.9766025245189667
+        },
+        {
+          "id": "s001-w013",
+          "text": "đó",
+          "startMs": 10220,
+          "endMs": 10340,
+          "confidence": 0.9972392320632935
+        },
+        {
+          "id": "s001-w014",
+          "text": "hoàn",
+          "startMs": 10340,
+          "endMs": 10720,
+          "confidence": 0.9401627480983734
+        },
+        {
+          "id": "s001-w015",
+          "text": "toàn",
+          "startMs": 10720,
+          "endMs": 10740,
+          "confidence": 0.9936995208263397
+        },
+        {
+          "id": "s001-w016",
+          "text": "khả",
+          "startMs": 10740,
+          "endMs": 10920,
+          "confidence": 0.9780495464801788
+        },
+        {
+          "id": "s001-w017",
+          "text": "thi",
+          "startMs": 10920,
+          "endMs": 11220,
+          "confidence": 0.9790079593658447
+        }
+      ]
+    },
+    {
+      "id": "s002",
+      "text": "Còn với những hệ thống lớn như CMO, việc làm lại từ đầu rất khó kể cả bạn có một tiên đép xịn",
+      "startMs": 11220,
+      "endMs": 16500,
+      "words": [
+        {
+          "id": "s002-w000",
+          "text": "Còn",
+          "startMs": 11220,
+          "endMs": 11480,
+          "confidence": 0.8584699928760529
+        },
+        {
+          "id": "s002-w001",
+          "text": "với",
+          "startMs": 11480,
+          "endMs": 11660,
+          "confidence": 0.932992160320282
+        },
+        {
+          "id": "s002-w002",
+          "text": "những",
+          "startMs": 11660,
+          "endMs": 11820,
+          "confidence": 0.9851388335227966
+        },
+        {
+          "id": "s002-w003",
+          "text": "hệ",
+          "startMs": 11820,
+          "endMs": 12000,
+          "confidence": 0.9942698776721954
+        },
+        {
+          "id": "s002-w004",
+          "text": "thống",
+          "startMs": 12000,
+          "endMs": 12080,
+          "confidence": 0.9958918392658234
+        },
+        {
+          "id": "s002-w005",
+          "text": "lớn",
+          "startMs": 12080,
+          "endMs": 12400,
+          "confidence": 0.9950513541698456
+        },
+        {
+          "id": "s002-w006",
+          "text": "như",
+          "startMs": 12400,
+          "endMs": 12600,
+          "confidence": 0.9195056557655334
+        },
+        {
+          "id": "s002-w007",
+          "text": "CMO,",
+          "startMs": 12600,
+          "endMs": 13280,
+          "confidence": 0.28713176771998405
+        },
+        {
+          "id": "s002-w008",
+          "text": "việc",
+          "startMs": 13540,
+          "endMs": 13600,
+          "confidence": 0.9967395663261414
+        },
+        {
+          "id": "s002-w009",
+          "text": "làm",
+          "startMs": 13600,
+          "endMs": 13740,
+          "confidence": 0.997319757938385
+        },
+        {
+          "id": "s002-w010",
+          "text": "lại",
+          "startMs": 13740,
+          "endMs": 13900,
+          "confidence": 0.9815940856933594
+        },
+        {
+          "id": "s002-w011",
+          "text": "từ",
+          "startMs": 13900,
+          "endMs": 14080,
+          "confidence": 0.9822684526443481
+        },
+        {
+          "id": "s002-w012",
+          "text": "đầu",
+          "startMs": 14080,
+          "endMs": 14220,
+          "confidence": 0.7687995433807373
+        },
+        {
+          "id": "s002-w013",
+          "text": "rất",
+          "startMs": 14220,
+          "endMs": 14420,
+          "confidence": 0.9284305572509766
+        },
+        {
+          "id": "s002-w014",
+          "text": "khó",
+          "startMs": 14420,
+          "endMs": 14860,
+          "confidence": 0.9975800812244415
+        },
+        {
+          "id": "s002-w015",
+          "text": "kể",
+          "startMs": 14860,
+          "endMs": 15080,
+          "confidence": 0.7196134328842163
+        },
+        {
+          "id": "s002-w016",
+          "text": "cả",
+          "startMs": 15080,
+          "endMs": 15260,
+          "confidence": 0.9817627668380737
+        },
+        {
+          "id": "s002-w017",
+          "text": "bạn",
+          "startMs": 15260,
+          "endMs": 15380,
+          "confidence": 0.9473382234573364
+        },
+        {
+          "id": "s002-w018",
+          "text": "có",
+          "startMs": 15380,
+          "endMs": 15540,
+          "confidence": 0.987718939781189
+        },
+        {
+          "id": "s002-w019",
+          "text": "một",
+          "startMs": 15540,
+          "endMs": 15820,
+          "confidence": 0.41648373007774353
+        },
+        {
+          "id": "s002-w020",
+          "text": "tiên",
+          "startMs": 15820,
+          "endMs": 15920,
+          "confidence": 0.38221652805805206
+        },
+        {
+          "id": "s002-w021",
+          "text": "đép",
+          "startMs": 15920,
+          "endMs": 16140,
+          "confidence": 0.5423401594161987
+        },
+        {
+          "id": "s002-w022",
+          "text": "xịn",
+          "startMs": 16140,
+          "endMs": 16500,
+          "confidence": 0.9306565523147583
+        }
+      ]
+    },
+    {
+      "id": "s003",
+      "text": "Mặc dù phần mêm có sẵn thì phí tươi bao mỗi tháng cũng có thể khiến bạn bị xịt chết",
+      "startMs": 16500,
+      "endMs": 20940,
+      "words": [
+        {
+          "id": "s003-w000",
+          "text": "Mặc",
+          "startMs": 16500,
+          "endMs": 16680,
+          "confidence": 0.3976961374282837
+        },
+        {
+          "id": "s003-w001",
+          "text": "dù",
+          "startMs": 16680,
+          "endMs": 16780,
+          "confidence": 0.9977273941040039
+        },
+        {
+          "id": "s003-w002",
+          "text": "phần",
+          "startMs": 16780,
+          "endMs": 16960,
+          "confidence": 0.9633508324623108
+        },
+        {
+          "id": "s003-w003",
+          "text": "mêm",
+          "startMs": 16960,
+          "endMs": 17200,
+          "confidence": 0.4221796790758769
+        },
+        {
+          "id": "s003-w004",
+          "text": "có",
+          "startMs": 17200,
+          "endMs": 17360,
+          "confidence": 0.9648252129554749
+        },
+        {
+          "id": "s003-w005",
+          "text": "sẵn",
+          "startMs": 17360,
+          "endMs": 17620,
+          "confidence": 0.9934586882591248
+        },
+        {
+          "id": "s003-w006",
+          "text": "thì",
+          "startMs": 17620,
+          "endMs": 17800,
+          "confidence": 0.8488689661026001
+        },
+        {
+          "id": "s003-w007",
+          "text": "phí",
+          "startMs": 17800,
+          "endMs": 18000,
+          "confidence": 0.7978980541229248
+        },
+        {
+          "id": "s003-w008",
+          "text": "tươi",
+          "startMs": 18000,
+          "endMs": 18180,
+          "confidence": 0.6183323462804159
+        },
+        {
+          "id": "s003-w009",
+          "text": "bao",
+          "startMs": 18180,
+          "endMs": 18320,
+          "confidence": 0.4622265100479126
+        },
+        {
+          "id": "s003-w010",
+          "text": "mỗi",
+          "startMs": 18320,
+          "endMs": 18560,
+          "confidence": 0.6425152122974396
+        },
+        {
+          "id": "s003-w011",
+          "text": "tháng",
+          "startMs": 18560,
+          "endMs": 18720,
+          "confidence": 0.9939058125019073
+        },
+        {
+          "id": "s003-w012",
+          "text": "cũng",
+          "startMs": 18720,
+          "endMs": 18940,
+          "confidence": 0.9526962637901306
+        },
+        {
+          "id": "s003-w013",
+          "text": "có",
+          "startMs": 18940,
+          "endMs": 19140,
+          "confidence": 0.8976193070411682
+        },
+        {
+          "id": "s003-w014",
+          "text": "thể",
+          "startMs": 19140,
+          "endMs": 19620,
+          "confidence": 0.9822835326194763
+        },
+        {
+          "id": "s003-w015",
+          "text": "khiến",
+          "startMs": 19620,
+          "endMs": 19820,
+          "confidence": 0.960795521736145
+        },
+        {
+          "id": "s003-w016",
+          "text": "bạn",
+          "startMs": 19820,
+          "endMs": 20160,
+          "confidence": 0.9924423694610596
+        },
+        {
+          "id": "s003-w017",
+          "text": "bị",
+          "startMs": 20160,
+          "endMs": 20420,
+          "confidence": 0.9659326076507568
+        },
+        {
+          "id": "s003-w018",
+          "text": "xịt",
+          "startMs": 20420,
+          "endMs": 20740,
+          "confidence": 0.4327649896343549
+        },
+        {
+          "id": "s003-w019",
+          "text": "chết",
+          "startMs": 20740,
+          "endMs": 20940,
+          "confidence": 0.9334355294704437
+        }
+      ]
+    },
+    {
+      "id": "s004",
+      "text": "Nhiều cung cụ bạn thấy trên mạng có lựa chọn open source và đó là thứ mình hướng đến",
+      "startMs": 20940,
+      "endMs": 25300,
+      "words": [
+        {
+          "id": "s004-w000",
+          "text": "Nhiều",
+          "startMs": 20940,
+          "endMs": 21160,
+          "confidence": 0.8534079194068909
+        },
+        {
+          "id": "s004-w001",
+          "text": "cung",
+          "startMs": 21160,
+          "endMs": 21340,
+          "confidence": 0.4876403659582138
+        },
+        {
+          "id": "s004-w002",
+          "text": "cụ",
+          "startMs": 21340,
+          "endMs": 21400,
+          "confidence": 0.9229962825775146
+        },
+        {
+          "id": "s004-w003",
+          "text": "bạn",
+          "startMs": 21400,
+          "endMs": 21600,
+          "confidence": 0.938755989074707
+        },
+        {
+          "id": "s004-w004",
+          "text": "thấy",
+          "startMs": 21600,
+          "endMs": 21800,
+          "confidence": 0.9557552337646484
+        },
+        {
+          "id": "s004-w005",
+          "text": "trên",
+          "startMs": 21800,
+          "endMs": 22140,
+          "confidence": 0.9928812980651855
+        },
+        {
+          "id": "s004-w006",
+          "text": "mạng",
+          "startMs": 22140,
+          "endMs": 22560,
+          "confidence": 0.9862194856007894
+        },
+        {
+          "id": "s004-w007",
+          "text": "có",
+          "startMs": 22560,
+          "endMs": 22780,
+          "confidence": 0.9150167107582092
+        },
+        {
+          "id": "s004-w008",
+          "text": "lựa",
+          "startMs": 22780,
+          "endMs": 23120,
+          "confidence": 0.9889703392982483
+        },
+        {
+          "id": "s004-w009",
+          "text": "chọn",
+          "startMs": 23120,
+          "endMs": 23120,
+          "confidence": 0.989380955696106
+        },
+        {
+          "id": "s004-w010",
+          "text": "open",
+          "startMs": 23120,
+          "endMs": 23480,
+          "confidence": 0.5663998126983643
+        },
+        {
+          "id": "s004-w011",
+          "text": "source",
+          "startMs": 23480,
+          "endMs": 23760,
+          "confidence": 0.8184812664985657
+        },
+        {
+          "id": "s004-w012",
+          "text": "và",
+          "startMs": 23760,
+          "endMs": 23960,
+          "confidence": 0.8157463669776917
+        },
+        {
+          "id": "s004-w013",
+          "text": "đó",
+          "startMs": 23960,
+          "endMs": 24200,
+          "confidence": 0.9925284385681152
+        },
+        {
+          "id": "s004-w014",
+          "text": "là",
+          "startMs": 24200,
+          "endMs": 24480,
+          "confidence": 0.9894339442253113
+        },
+        {
+          "id": "s004-w015",
+          "text": "thứ",
+          "startMs": 24480,
+          "endMs": 24640,
+          "confidence": 0.9554732441902161
+        },
+        {
+          "id": "s004-w016",
+          "text": "mình",
+          "startMs": 24640,
+          "endMs": 24800,
+          "confidence": 0.9653818011283875
+        },
+        {
+          "id": "s004-w017",
+          "text": "hướng",
+          "startMs": 24800,
+          "endMs": 25080,
+          "confidence": 0.9878146251042684
+        },
+        {
+          "id": "s004-w018",
+          "text": "đến",
+          "startMs": 25080,
+          "endMs": 25300,
+          "confidence": 0.996584415435791
+        }
+      ]
+    },
+    {
+      "id": "s005",
+      "text": "Ví dụ, mình sẽ lấy một share more open source, thử chạy quy trình mạng hàng của mình trên đó",
+      "startMs": 25300,
+      "endMs": 30060,
+      "words": [
+        {
+          "id": "s005-w000",
+          "text": "Ví",
+          "startMs": 25300,
+          "endMs": 25600,
+          "confidence": 0.9353229701519012
+        },
+        {
+          "id": "s005-w001",
+          "text": "dụ,",
+          "startMs": 25600,
+          "endMs": 25940,
+          "confidence": 0.997589111328125
+        },
+        {
+          "id": "s005-w002",
+          "text": "mình",
+          "startMs": 26120,
+          "endMs": 26260,
+          "confidence": 0.985275149345398
+        },
+        {
+          "id": "s005-w003",
+          "text": "sẽ",
+          "startMs": 26260,
+          "endMs": 26380,
+          "confidence": 0.9814561605453491
+        },
+        {
+          "id": "s005-w004",
+          "text": "lấy",
+          "startMs": 26380,
+          "endMs": 26500,
+          "confidence": 0.9902624189853668
+        },
+        {
+          "id": "s005-w005",
+          "text": "một",
+          "startMs": 26500,
+          "endMs": 26800,
+          "confidence": 0.4962552785873413
+        },
+        {
+          "id": "s005-w006",
+          "text": "share",
+          "startMs": 26800,
+          "endMs": 27000,
+          "confidence": 0.043956443667411804
+        },
+        {
+          "id": "s005-w007",
+          "text": "more",
+          "startMs": 27000,
+          "endMs": 27160,
+          "confidence": 0.6875606775283813
+        },
+        {
+          "id": "s005-w008",
+          "text": "open",
+          "startMs": 27160,
+          "endMs": 27460,
+          "confidence": 0.6369510293006897
+        },
+        {
+          "id": "s005-w009",
+          "text": "source,",
+          "startMs": 27460,
+          "endMs": 27720,
+          "confidence": 0.7002694010734558
+        },
+        {
+          "id": "s005-w010",
+          "text": "thử",
+          "startMs": 28080,
+          "endMs": 28200,
+          "confidence": 0.9917964339256287
+        },
+        {
+          "id": "s005-w011",
+          "text": "chạy",
+          "startMs": 28200,
+          "endMs": 28420,
+          "confidence": 0.9930193424224854
+        },
+        {
+          "id": "s005-w012",
+          "text": "quy",
+          "startMs": 28420,
+          "endMs": 28620,
+          "confidence": 0.8714629411697388
+        },
+        {
+          "id": "s005-w013",
+          "text": "trình",
+          "startMs": 28620,
+          "endMs": 28820,
+          "confidence": 0.9715553224086761
+        },
+        {
+          "id": "s005-w014",
+          "text": "mạng",
+          "startMs": 28820,
+          "endMs": 29060,
+          "confidence": 0.3827719235171874
+        },
+        {
+          "id": "s005-w015",
+          "text": "hàng",
+          "startMs": 29060,
+          "endMs": 29240,
+          "confidence": 0.9956637024879456
+        },
+        {
+          "id": "s005-w016",
+          "text": "của",
+          "startMs": 29240,
+          "endMs": 29400,
+          "confidence": 0.9275276064872742
+        },
+        {
+          "id": "s005-w017",
+          "text": "mình",
+          "startMs": 29400,
+          "endMs": 29540,
+          "confidence": 0.9975641965866089
+        },
+        {
+          "id": "s005-w018",
+          "text": "trên",
+          "startMs": 29540,
+          "endMs": 29700,
+          "confidence": 0.9950351715087891
+        },
+        {
+          "id": "s005-w019",
+          "text": "đó",
+          "startMs": 29700,
+          "endMs": 30060,
+          "confidence": 0.9951995611190796
+        }
+      ]
+    },
+    {
+      "id": "s006",
+      "text": "Rồi chỉ code thêm chỗ nào còn thiếu, sau đó mình sẽ thử chạy nó trên vbs xem có đỡ tốn chi phí hơn không",
+      "startMs": 30060,
+      "endMs": 36060,
+      "words": [
+        {
+          "id": "s006-w000",
+          "text": "Rồi",
+          "startMs": 30060,
+          "endMs": 30460,
+          "confidence": 0.5373209491372108
+        },
+        {
+          "id": "s006-w001",
+          "text": "chỉ",
+          "startMs": 30460,
+          "endMs": 30660,
+          "confidence": 0.9574390649795532
+        },
+        {
+          "id": "s006-w002",
+          "text": "code",
+          "startMs": 30660,
+          "endMs": 30920,
+          "confidence": 0.5098863840103149
+        },
+        {
+          "id": "s006-w003",
+          "text": "thêm",
+          "startMs": 30920,
+          "endMs": 31260,
+          "confidence": 0.9518683552742004
+        },
+        {
+          "id": "s006-w004",
+          "text": "chỗ",
+          "startMs": 31260,
+          "endMs": 31420,
+          "confidence": 0.9654595255851746
+        },
+        {
+          "id": "s006-w005",
+          "text": "nào",
+          "startMs": 31420,
+          "endMs": 31640,
+          "confidence": 0.9962030053138733
+        },
+        {
+          "id": "s006-w006",
+          "text": "còn",
+          "startMs": 31640,
+          "endMs": 31840,
+          "confidence": 0.9750414490699768
+        },
+        {
+          "id": "s006-w007",
+          "text": "thiếu,",
+          "startMs": 31840,
+          "endMs": 32300,
+          "confidence": 0.9919782280921936
+        },
+        {
+          "id": "s006-w008",
+          "text": "sau",
+          "startMs": 32440,
+          "endMs": 32480,
+          "confidence": 0.9642466306686401
+        },
+        {
+          "id": "s006-w009",
+          "text": "đó",
+          "startMs": 32480,
+          "endMs": 32820,
+          "confidence": 0.9988166093826294
+        },
+        {
+          "id": "s006-w010",
+          "text": "mình",
+          "startMs": 32820,
+          "endMs": 33100,
+          "confidence": 0.944059431552887
+        },
+        {
+          "id": "s006-w011",
+          "text": "sẽ",
+          "startMs": 33100,
+          "endMs": 33300,
+          "confidence": 0.988243043422699
+        },
+        {
+          "id": "s006-w012",
+          "text": "thử",
+          "startMs": 33300,
+          "endMs": 33480,
+          "confidence": 0.9947142601013184
+        },
+        {
+          "id": "s006-w013",
+          "text": "chạy",
+          "startMs": 33480,
+          "endMs": 33660,
+          "confidence": 0.9970851143201193
+        },
+        {
+          "id": "s006-w014",
+          "text": "nó",
+          "startMs": 33660,
+          "endMs": 33800,
+          "confidence": 0.982404887676239
+        },
+        {
+          "id": "s006-w015",
+          "text": "trên",
+          "startMs": 33800,
+          "endMs": 33980,
+          "confidence": 0.9917339086532593
+        },
+        {
+          "id": "s006-w016",
+          "text": "vbs",
+          "startMs": 33980,
+          "endMs": 34340,
+          "confidence": 0.5436893254518509
+        },
+        {
+          "id": "s006-w017",
+          "text": "xem",
+          "startMs": 34340,
+          "endMs": 34600,
+          "confidence": 0.9679617285728455
+        },
+        {
+          "id": "s006-w018",
+          "text": "có",
+          "startMs": 34600,
+          "endMs": 34740,
+          "confidence": 0.9727236032485962
+        },
+        {
+          "id": "s006-w019",
+          "text": "đỡ",
+          "startMs": 34740,
+          "endMs": 34940,
+          "confidence": 0.8564609487851461
+        },
+        {
+          "id": "s006-w020",
+          "text": "tốn",
+          "startMs": 34940,
+          "endMs": 35100,
+          "confidence": 0.8163899779319763
+        },
+        {
+          "id": "s006-w021",
+          "text": "chi",
+          "startMs": 35100,
+          "endMs": 35280,
+          "confidence": 0.9862624406814575
+        },
+        {
+          "id": "s006-w022",
+          "text": "phí",
+          "startMs": 35280,
+          "endMs": 35480,
+          "confidence": 0.9981395304203033
+        },
+        {
+          "id": "s006-w023",
+          "text": "hơn",
+          "startMs": 35480,
+          "endMs": 35680,
+          "confidence": 0.9708734750747681
+        },
+        {
+          "id": "s006-w024",
+          "text": "không",
+          "startMs": 35680,
+          "endMs": 36060,
+          "confidence": 0.9773809909820557
+        }
+      ]
+    },
+    {
+      "id": "s007",
+      "text": "Nếu bạn muốn thử máy cung cụ open source mình dùng, mình có tổng hợp trên web rồi, link ở bio nha",
+      "startMs": 36060,
+      "endMs": 40700,
+      "words": [
+        {
+          "id": "s007-w000",
+          "text": "Nếu",
+          "startMs": 36060,
+          "endMs": 36360,
+          "confidence": 0.9049966633319855
+        },
+        {
+          "id": "s007-w001",
+          "text": "bạn",
+          "startMs": 36360,
+          "endMs": 36520,
+          "confidence": 0.9818275570869446
+        },
+        {
+          "id": "s007-w002",
+          "text": "muốn",
+          "startMs": 36520,
+          "endMs": 36660,
+          "confidence": 0.9944154024124146
+        },
+        {
+          "id": "s007-w003",
+          "text": "thử",
+          "startMs": 36660,
+          "endMs": 36840,
+          "confidence": 0.9949191510677338
+        },
+        {
+          "id": "s007-w004",
+          "text": "máy",
+          "startMs": 36840,
+          "endMs": 37060,
+          "confidence": 0.8289096653461456
+        },
+        {
+          "id": "s007-w005",
+          "text": "cung",
+          "startMs": 37060,
+          "endMs": 37180,
+          "confidence": 0.6811874508857727
+        },
+        {
+          "id": "s007-w006",
+          "text": "cụ",
+          "startMs": 37180,
+          "endMs": 37340,
+          "confidence": 0.6621585488319397
+        },
+        {
+          "id": "s007-w007",
+          "text": "open",
+          "startMs": 37340,
+          "endMs": 37620,
+          "confidence": 0.7170937657356262
+        },
+        {
+          "id": "s007-w008",
+          "text": "source",
+          "startMs": 37620,
+          "endMs": 37820,
+          "confidence": 0.9872488379478455
+        },
+        {
+          "id": "s007-w009",
+          "text": "mình",
+          "startMs": 37820,
+          "endMs": 37980,
+          "confidence": 0.9918749928474426
+        },
+        {
+          "id": "s007-w010",
+          "text": "dùng,",
+          "startMs": 37980,
+          "endMs": 38360,
+          "confidence": 0.9949690401554108
+        },
+        {
+          "id": "s007-w011",
+          "text": "mình",
+          "startMs": 38580,
+          "endMs": 38620,
+          "confidence": 0.9846566319465637
+        },
+        {
+          "id": "s007-w012",
+          "text": "có",
+          "startMs": 38620,
+          "endMs": 38780,
+          "confidence": 0.9655817151069641
+        },
+        {
+          "id": "s007-w013",
+          "text": "tổng",
+          "startMs": 38780,
+          "endMs": 38960,
+          "confidence": 0.9796384572982788
+        },
+        {
+          "id": "s007-w014",
+          "text": "hợp",
+          "startMs": 38960,
+          "endMs": 39120,
+          "confidence": 0.9965620835622152
+        },
+        {
+          "id": "s007-w015",
+          "text": "trên",
+          "startMs": 39120,
+          "endMs": 39240,
+          "confidence": 0.9880480766296387
+        },
+        {
+          "id": "s007-w016",
+          "text": "web",
+          "startMs": 39240,
+          "endMs": 39400,
+          "confidence": 0.9099763631820679
+        },
+        {
+          "id": "s007-w017",
+          "text": "rồi,",
+          "startMs": 39400,
+          "endMs": 39720,
+          "confidence": 0.9486264586448669
+        },
+        {
+          "id": "s007-w018",
+          "text": "link",
+          "startMs": 39920,
+          "endMs": 40000,
+          "confidence": 0.8869906663894653
+        },
+        {
+          "id": "s007-w019",
+          "text": "ở",
+          "startMs": 40000,
+          "endMs": 40180,
+          "confidence": 0.9657073020935059
+        },
+        {
+          "id": "s007-w020",
+          "text": "bio",
+          "startMs": 40180,
+          "endMs": 40460,
+          "confidence": 0.910616934299469
+        },
+        {
+          "id": "s007-w021",
+          "text": "nha",
+          "startMs": 40460,
+          "endMs": 40700,
+          "confidence": 0.9558372795581818
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "sourceHash": "e2315fb0e968d2bc2d77e7e1eec9d1803b3f1578b6e09e388a1ad434341b07b0",
+  "provenance": {
+    "engine": "faster-whisper",
+    "model": "C:\\Users\\MINH QUAN\\.cache\\huggingface\\hub\\models--Systran--faster-whisper-medium\\snapshots\\08e178d48790749d25932bbc082711ddcfdfbc4f",
+    "timing": "ASR-estimate",
+    "localOnly": true
+  },
+  "segments": [
+    {
+      "id": "hook2-s000",
+      "text": "Khách, bóp quán cáo rồi vẫn không mua, lộn có thời nằm ở chính landing page của bạn",
+      "startMs": 240,
+      "endMs": 3940,
+      "words": [
+        {
+          "id": "hook2-s000-w000",
+          "text": "Khách,",
+          "startMs": 240,
+          "endMs": 600,
+          "confidence": 0.5175240784883499
+        },
+        {
+          "id": "hook2-s000-w001",
+          "text": "bóp",
+          "startMs": 720,
+          "endMs": 780,
+          "confidence": 0.7478202283382416
+        },
+        {
+          "id": "hook2-s000-w002",
+          "text": "quán",
+          "startMs": 780,
+          "endMs": 960,
+          "confidence": 0.5022813081741333
+        },
+        {
+          "id": "hook2-s000-w003",
+          "text": "cáo",
+          "startMs": 960,
+          "endMs": 1180,
+          "confidence": 0.9482329785823822
+        },
+        {
+          "id": "hook2-s000-w004",
+          "text": "rồi",
+          "startMs": 1180,
+          "endMs": 1260,
+          "confidence": 0.9118862152099609
+        },
+        {
+          "id": "hook2-s000-w005",
+          "text": "vẫn",
+          "startMs": 1260,
+          "endMs": 1420,
+          "confidence": 0.7921425104141235
+        },
+        {
+          "id": "hook2-s000-w006",
+          "text": "không",
+          "startMs": 1420,
+          "endMs": 1620,
+          "confidence": 0.9911198019981384
+        },
+        {
+          "id": "hook2-s000-w007",
+          "text": "mua,",
+          "startMs": 1620,
+          "endMs": 2140,
+          "confidence": 0.9980650246143341
+        },
+        {
+          "id": "hook2-s000-w008",
+          "text": "lộn",
+          "startMs": 2200,
+          "endMs": 2420,
+          "confidence": 0.9377371072769165
+        },
+        {
+          "id": "hook2-s000-w009",
+          "text": "có",
+          "startMs": 2420,
+          "endMs": 2460,
+          "confidence": 0.7330623865127563
+        },
+        {
+          "id": "hook2-s000-w010",
+          "text": "thời",
+          "startMs": 2460,
+          "endMs": 2580,
+          "confidence": 0.7997663617134094
+        },
+        {
+          "id": "hook2-s000-w011",
+          "text": "nằm",
+          "startMs": 2580,
+          "endMs": 2800,
+          "confidence": 0.611644059419632
+        },
+        {
+          "id": "hook2-s000-w012",
+          "text": "ở",
+          "startMs": 2800,
+          "endMs": 2920,
+          "confidence": 0.904330313205719
+        },
+        {
+          "id": "hook2-s000-w013",
+          "text": "chính",
+          "startMs": 2920,
+          "endMs": 3100,
+          "confidence": 0.7790994048118591
+        },
+        {
+          "id": "hook2-s000-w014",
+          "text": "landing",
+          "startMs": 3100,
+          "endMs": 3320,
+          "confidence": 0.44715169072151184
+        },
+        {
+          "id": "hook2-s000-w015",
+          "text": "page",
+          "startMs": 3320,
+          "endMs": 3520,
+          "confidence": 0.8830558061599731
+        },
+        {
+          "id": "hook2-s000-w016",
+          "text": "của",
+          "startMs": 3520,
+          "endMs": 3760,
+          "confidence": 0.9923610091209412
+        },
+        {
+          "id": "hook2-s000-w017",
+          "text": "bạn",
+          "startMs": 3760,
+          "endMs": 3940,
+          "confidence": 0.9904744029045105
+        }
+      ]
+    }
+  ]
+}

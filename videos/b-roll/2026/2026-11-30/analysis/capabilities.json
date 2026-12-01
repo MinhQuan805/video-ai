@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "ffprobe": "C:\\ProgramData\\chocolatey\\bin\\ffprobe.EXE",
+  "ffmpeg": "C:\\ProgramData\\chocolatey\\bin\\ffmpeg.EXE",
+  "node": "C:\\nvm4w\\nodejs\\node.EXE",
+  "npm": "C:\\nvm4w\\nodejs\\npm.cmd",
+  "fasterWhisper": true,
+  "localModel": "C:\\Users\\MINH QUAN\\.cache\\huggingface\\hub\\models--Systran--faster-whisper-medium\\snapshots\\08e178d48790749d25932bbc082711ddcfdfbc4f",
+  "motionValidator": true,
+  "rendererInvokedByPrepare": false
+}

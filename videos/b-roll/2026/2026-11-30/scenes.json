@@ -1,0 +1,27 @@
+{
+  "visual_system": "paper",
+  "fps": 30,
+  "durationMs": 36911,
+  "totalFrames": 1107,
+  "brollClips": [
+    { "name": "Hook 1A · Park Bench Laptop", "file": "Working/Working 2.mp4", "from": 0, "duration": 96 },
+    { "name": "Hook 1B · Thinking Pause", "file": "Working/Normal Working 2.1.mp4", "from": 96, "duration": 82 },
+    { "name": "Mistake 1A · Macro Typing", "file": "Working/Typing 1.mp4", "from": 178, "duration": 107 },
+    { "name": "Mistake 1B · Reading Code", "file": "Working/Working 4.2.mp4", "from": 285, "duration": 110 },
+    { "name": "Mistake 2A · Water Break", "file": "Working/Drink 1.mp4", "from": 395, "duration": 65 },
+    { "name": "Mistake 2B · Office Desk", "file": "Working/Working 3.2.mp4", "from": 460, "duration": 60 },
+    { "name": "Mistake 2C · Coding Lab", "file": "Working/Working 1.mp4", "from": 520, "duration": 120 },
+    { "name": "Mistake 3A · Outdoor Trees", "file": "Working/Working 5.1.mp4", "from": 640, "duration": 115 },
+    { "name": "Mistake 3B · Lab Monitor", "file": "Working/Working 4.1.mp4", "from": 755, "duration": 120 },
+    { "name": "Outro A · Screen Focus", "file": "Working/Normal Working 2.2.mp4", "from": 875, "duration": 58 },
+    { "name": "Outro B · Trees Focus", "file": "Working/Working 5.2.mp4", "from": 933, "duration": 57 },
+    { "name": "Outro C · Balcony Horizon", "file": "Working/Chill 2.mp4", "from": 990, "duration": 117 }
+  ],
+  "scenes": [
+    { "id": "scene-01-hook", "from": 0, "to": 178, "startMs": 0, "endMs": 5933 },
+    { "id": "scene-02-mistake1", "from": 178, "to": 426, "startMs": 5933, "endMs": 14200 },
+    { "id": "scene-03-mistake2", "from": 426, "to": 666, "startMs": 14200, "endMs": 22200 },
+    { "id": "scene-04-mistake3", "from": 666, "to": 918, "startMs": 22200, "endMs": 30600 },
+    { "id": "scene-05-outro", "from": 918, "to": 1107, "startMs": 30600, "endMs": 36911 }
+  ]
+}

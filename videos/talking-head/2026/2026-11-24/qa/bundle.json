@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "method": "Remotion bundler compilation; no browser or renderer",
+  "entryPoint": "src/entry.tsx",
+  "bundle": "D:\\Work\\Project Work\\video-ai\\temp\\2026-11-24\\talking-head-1124\\bundle",
+  "publicDir": "D:\\Work\\Project Work\\video-ai\\temp\\2026-11-24\\talking-head-1124\\public",
+  "elapsedMs": 42297
+}

@@ -1,0 +1,18 @@
+{
+  "sourceHash": "e2315fb0e968d2bc2d77e7e1eec9d1803b3f1578b6e09e388a1ad434341b07b0",
+  "method": "ffmpeg loudnorm measurement; no output media",
+  "measurements": {
+    "input_i": "-14.39",
+    "input_tp": "-0.21",
+    "input_lra": "1.90",
+    "input_thresh": "-24.77",
+    "output_i": "-15.99",
+    "output_tp": "-2.29",
+    "output_lra": "0.00",
+    "output_thresh": "-26.31",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.01"
+  },
+  "listening": "pending",
+  "normalizationApplied": false
+}

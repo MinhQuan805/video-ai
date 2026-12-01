@@ -1,0 +1,213 @@
+{
+  "generatedFrom": "edit/timeline.json",
+  "version": "paper-system-design-v9",
+  "visual_system": "paper-system-design",
+  "hooks": {
+    "hook1": [
+      {
+        "id": "hook1-compare",
+        "kind": "compare",
+        "startMs": 0,
+        "endMs": 5833.333333333333,
+        "label": "Lên top / AI đề xuất",
+        "primaryAction": "Custom paper search diagram: lens → results → podium; then lens → content → AI processor → starred brand recommendation. One persistent search anchor, two sequential horizontal flows based on the supplied references.",
+        "components": [
+          "PaperSeoHook"
+        ],
+        "safeBounds": {
+          "x": 80,
+          "y": 160,
+          "width": 840,
+          "height": 473
+        },
+        "timing": "ASR-estimate",
+        "settledHold": true,
+        "reviewVersion": "paper-remocn-v5-hook1"
+      }
+    ],
+    "hook2": [
+      {
+        "id": "hook2-question",
+        "kind": "question",
+        "startMs": 0,
+        "endMs": 4433.333333333333,
+        "label": "Thương hiệu?",
+        "primaryAction": "Complete ChatGpt scene types the field query; a short paper-serif question marks brand uncertainty.",
+        "components": [
+          "ChatGpt"
+        ],
+        "safeBounds": {
+          "x": 80,
+          "y": 160,
+          "width": 840,
+          "height": 473
+        },
+        "timing": "ASR-estimate",
+        "settledHold": true,
+        "reviewVersion": "paper-remocn-v4-variety"
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "body-rank",
+      "kind": "ranking",
+      "startMs": 0,
+      "endMs": 4400,
+      "label": "Vị trí tìm kiếm",
+      "primaryAction": "Google Search Pill types a query, result list reorders and the website rises into the first slot.",
+      "components": [
+        "GoogleSearchPillBar + SearchPillRank"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    },
+    {
+      "id": "body-search",
+      "kind": "search",
+      "startMs": 4400,
+      "endMs": 9860,
+      "label": "Tìm → bấm → đọc",
+      "primaryAction": "Search pill leads into a contact click; the website opens as a paper page.",
+      "components": [
+        "GoogleSearchPillBar + SearchPillRead"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    },
+    {
+      "id": "body-shift",
+      "kind": "shift",
+      "startMs": 9860,
+      "endMs": 12200,
+      "label": "Hành vi dịch chuyển",
+      "primaryAction": "Result strips gather behind a direct AI answer glyph.",
+      "components": [
+        "SearchToAnswer"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    },
+    {
+      "id": "body-synthesis",
+      "kind": "synthesis",
+      "startMs": 12200,
+      "endMs": 18240,
+      "label": "Câu trả lời tổng hợp",
+      "primaryAction": "Existing source synthesis retained.",
+      "components": [
+        "AiAnswerSources"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    },
+    {
+      "id": "body-mentions",
+      "kind": "mentions",
+      "startMs": 18240,
+      "endMs": 24560,
+      "label": "Nhắc tên · Trích dẫn · Gợi ý",
+      "primaryAction": "Brand phrase reveals an attached citation and sends a line toward its source.",
+      "components": [
+        "BrandSourceMap"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    },
+    {
+      "id": "body-measure",
+      "kind": "measurement",
+      "startMs": 24560,
+      "endMs": 28020,
+      "label": "Thứ hạng",
+      "primaryAction": "Illustrative ordinal ranking path drawn using RemotionUI; AI mention represented as a separate question.",
+      "components": [
+        "LineChartDraw + RankAndPresence"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    },
+    {
+      "id": "body-audit",
+      "kind": "audit",
+      "startMs": 28020,
+      "endMs": 33420,
+      "label": "Thương hiệu có xuất hiện?",
+      "primaryAction": "Lens scans answer lines, locates brand, then reveals a check.",
+      "components": [
+        "AnswerLens"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    },
+    {
+      "id": "body-outro",
+      "kind": "outro",
+      "startMs": 33420,
+      "endMs": 38666.666666666664,
+      "label": "Lên top + Đề xuất",
+      "primaryAction": "Search and AI signals pop in separately and connect.",
+      "components": [
+        "SearchAndAI"
+      ],
+      "safeBounds": {
+        "x": 80,
+        "y": 160,
+        "width": 840,
+        "height": 473
+      },
+      "timing": "ASR-estimate",
+      "settledHold": true,
+      "reviewVersion": "paper-motion-v8-diverse"
+    }
+  ]
+}

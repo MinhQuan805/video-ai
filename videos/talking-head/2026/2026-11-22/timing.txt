@@ -1,0 +1,65 @@
+# Generated from edit/timeline.json @30fps; source clock per clip; no speech speed change.
+
+[hook1] 175 frames
+0 Đây là SEO để
+45 được lên top,
+72 còn đây là SEO
+106 để được AI đề
+129 xuất,
+147 khác biệt nằm ở
+163 đâu.
+
+[hook2] 133 frames
+0 Nếu khách hỏi ChatGPT
+39 thay vì tìm Google,
+78 liệu thương hiệu của
+97 bạn có được nhắc
+114 đến không?
+
+[body] 1160 frames
+0 Trước đây,
+33 làm SEO tập trung
+60 đưa website lên vị
+90 trí cao trên bảng
+112 tìm kiếm,
+141 người dùng gõ từ
+164 khóa,
+183 nhìn danh sách kết
+203 quả,
+219 rồi bấm vào trang
+240 web để tự tìm
+264 câu trả lời.
+295 Nhưng,
+312 hành vi tra cứu
+332 đang dịch chuyển,
+366 người dùng hỏi thẳng
+394 ChatGPT,
+426 Gemini,
+449 Google AI Overview và
+505 nhận ngay câu trả
+528 lời tổng hợp.
+547 Lúc này,
+568 doanh nghiệp không chỉ
+588 cạnh tranh lượt hiển
+612 thị trên danh sách
+629 tìm kiếm mà cần
+663 được AI nhắc đến,
+699 trích dẫn và gợi
+726 ý.
+736 Vì vậy,
+760 làm SEO hiện nay
+789 không chỉ đo thứ
+813 hạng từ khóa,
+840 mà phải kiểm tra
+858 xem khi khách hỏi
+889 AI về lĩnh vực
+912 của bạn,
+933 thương hiệu và nội
+951 dung của bạn có
+973 xuất hiện không.
+1002 SEO lên top vẫn
+1036 quan trọng,
+1054 nhưng thời đại này
+1083 được AI hiểu và
+1117 đề xuất mới là
+1137 yếu tố quyết định.

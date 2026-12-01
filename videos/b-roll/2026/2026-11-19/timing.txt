@@ -1,0 +1,68 @@
+0000-0034: Chưa biết code,
+0037-0054: bạn vẫn có thể
+0052-0070: làm được app
+0068-0088: đầu tiên, chỉ
+0086-0099: với 5
+0097-0116: bước này.
+0127-0153: Một, chọn một
+0151-0169: vấn đề hoặc
+0167-0186: một việc bạn
+0184-0210: muốn giải quyết.
+0213-0228: Bắt đầu với
+0226-0244: một việc đủ
+0242-0259: nhỏ để bạn
+0257-0273: có thể làm
+0271-0289: ra bản đầu
+0287-0306: tiên rồi dùng
+0304-0330: thử ngay.
+0334-0360: Hai, tham khảo
+0358-0379: các sản phẩm
+0377-0394: đã có trên
+0392-0420: thị trường. Xem
+0418-0433: họ giải quyết
+0431-0448: vấn đề đó
+0446-0470: như thế nào,
+0472-0490: rồi chọn những
+0488-0505: phần bạn muốn
+0503-0520: đưa vào app
+0518-0535: của mình.
+0581-0618: Ba, tải Codex
+0616-0649: hoặc Claude Code rồi
+0647-0677: nhập yêu cầu.
+0675-0698: Nói rõ app
+0696-0715: cần làm gì
+0713-0732: và bạn muốn
+0730-0745: sử dụng nó
+0743-0762: như thế nào.
+0779-0813: Bốn, tự dùng
+0811-0832: thử và sửa
+0830-0863: từng lỗi. Khi
+0861-0885: gặp lỗi, hãy
+0883-0900: nói cho AI
+0898-0918: biết bạn vừa
+0916-0942: làm gì, chuyện
+0940-0957: gì xảy ra
+0955-0970: và bạn mong
+0968-0985: nó hoạt động
+0983-1000: ra sao.
+1015-1043: Năm, nâng cấp
+1041-1077: app cùng AI,
+1083-1098: mỗi lần một
+1096-1132: tính năng. Thử
+1130-1156: cho ổn tính
+1154-1179: năng vừa thêm
+1177-1194: rồi mới yêu
+1192-1204: cầu phần
+1202-1222: tiếp theo.
+1226-1242: Cứ làm vậy,
+1244-1260: bạn sẽ quen
+1258-1273: với cách chia
+1271-1290: nhỏ ý tưởng
+1288-1311: khi vibe code.
+1321-1338: Nếu bạn đang có
+1336-1355: một ý tưởng
+1353-1383: nhỏ, lưu video
+1381-1405: này lại để
+1403-1420: lúc bắt đầu
+1418-1435: có 5 bước
+1433-1453: làm theo nha.

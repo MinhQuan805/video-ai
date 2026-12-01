@@ -1,0 +1,145 @@
+{
+  "sourceHash": "d9120c6cfeccbbe998c75aa6606013ba74fdf28b1c262683d2d6f88f3a92d42b",
+  "provenance": {
+    "engine": "faster-whisper",
+    "model": "C:\\Users\\MINH QUAN\\.cache\\huggingface\\hub\\models--Systran--faster-whisper-medium\\snapshots\\08e178d48790749d25932bbc082711ddcfdfbc4f",
+    "timing": "ASR-estimate",
+    "localOnly": true
+  },
+  "segments": [
+    {
+      "id": "hook2-s000",
+      "text": "Nếu khách hỏi ChatGPT thay vì tìm Google, liệu thương hiệu của bạn có được nhắc đến không?",
+      "startMs": 0,
+      "endMs": 4180,
+      "words": [
+        {
+          "id": "hook2-s000-w000",
+          "text": "Nếu",
+          "startMs": 0,
+          "endMs": 340,
+          "confidence": 0.9351667761802673
+        },
+        {
+          "id": "hook2-s000-w001",
+          "text": "khách",
+          "startMs": 340,
+          "endMs": 460,
+          "confidence": 0.9896378219127655
+        },
+        {
+          "id": "hook2-s000-w002",
+          "text": "hỏi",
+          "startMs": 460,
+          "endMs": 720,
+          "confidence": 0.9793984889984131
+        },
+        {
+          "id": "hook2-s000-w003",
+          "text": "ChatGPT",
+          "startMs": 720,
+          "endMs": 1300,
+          "confidence": 0.3703888817108236
+        },
+        {
+          "id": "hook2-s000-w004",
+          "text": "thay",
+          "startMs": 1300,
+          "endMs": 1460,
+          "confidence": 0.9746066033840179
+        },
+        {
+          "id": "hook2-s000-w005",
+          "text": "vì",
+          "startMs": 1460,
+          "endMs": 1640,
+          "confidence": 0.8879168629646301
+        },
+        {
+          "id": "hook2-s000-w006",
+          "text": "tìm",
+          "startMs": 1640,
+          "endMs": 1800,
+          "confidence": 0.9824007153511047
+        },
+        {
+          "id": "hook2-s000-w007",
+          "text": "Google,",
+          "startMs": 1800,
+          "endMs": 2240,
+          "confidence": 0.9284812211990356
+        },
+        {
+          "id": "hook2-s000-w008",
+          "text": "liệu",
+          "startMs": 2600,
+          "endMs": 2800,
+          "confidence": 0.7385571151971817
+        },
+        {
+          "id": "hook2-s000-w009",
+          "text": "thương",
+          "startMs": 2800,
+          "endMs": 2960,
+          "confidence": 0.41610371321439743
+        },
+        {
+          "id": "hook2-s000-w010",
+          "text": "hiệu",
+          "startMs": 2960,
+          "endMs": 3100,
+          "confidence": 0.8810408115386963
+        },
+        {
+          "id": "hook2-s000-w011",
+          "text": "của",
+          "startMs": 3100,
+          "endMs": 3260,
+          "confidence": 0.9664190411567688
+        },
+        {
+          "id": "hook2-s000-w012",
+          "text": "bạn",
+          "startMs": 3260,
+          "endMs": 3360,
+          "confidence": 0.8163763284683228
+        },
+        {
+          "id": "hook2-s000-w013",
+          "text": "có",
+          "startMs": 3360,
+          "endMs": 3540,
+          "confidence": 0.9739691019058228
+        },
+        {
+          "id": "hook2-s000-w014",
+          "text": "được",
+          "startMs": 3540,
+          "endMs": 3660,
+          "confidence": 0.990931510925293
+        },
+        {
+          "id": "hook2-s000-w015",
+          "text": "nhắc",
+          "startMs": 3660,
+          "endMs": 3800,
+          "confidence": 0.9972059428691864
+        },
+        {
+          "id": "hook2-s000-w016",
+          "text": "đến",
+          "startMs": 3800,
+          "endMs": 3980,
+          "confidence": 0.9732912182807922
+        },
+        {
+          "id": "hook2-s000-w017",
+          "text": "không?",
+          "startMs": 3980,
+          "endMs": 4180,
+          "confidence": 0.9869037866592407
+        }
+      ]
+    }
+  ]
+}

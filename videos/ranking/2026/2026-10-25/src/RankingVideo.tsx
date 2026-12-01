@@ -36,7 +36,11 @@ export const CrmRankingVideo: React.FC = () => {
     <Sequence name="Bình luận · Hạng S của bạn" from={828} durationInFrames={79} premountFor={fps}><OutroScene /></Sequence>
     <EpisodeCaptions />
     <div style={{position: 'absolute', top: 1100, left: 160, width: 760, height: 580, borderRadius: 32, overflow: 'hidden', border: '3px solid white', boxShadow: '0 18px 48px rgba(23,35,51,0.10)', background: '#EBEDE7'}}>
-      <OffthreadVideo src={staticFile('videos/ranking/10-25-26/assets/24-10-26_intra.mp4')} style={{position: 'absolute', width: 1080, height: 1920, left: -160, top: -710, transform: 'scale(0.71)', transformOrigin: '540px 1000px'}} />
+      <OffthreadVideo
+        src={staticFile('videos/ranking/10-25-26/assets/24-10-26_intra.mp4')}
+        onError={(err) => console.warn('Video playback warning:', err)}
+        style={{position: 'absolute', width: 1080, height: 1920, left: -160, top: -710, transform: 'scale(0.71)', transformOrigin: '540px 1000px'}}
+      />
     </div>
   </AbsoluteFill>;
 };

@@ -1,0 +1,68 @@
+{
+  "visual_system": "broll-curated",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_frames": 1906,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "name": "Scene 1: Hook 5 Lời Khuyên 18 Tuổi",
+      "from": 0,
+      "to": 175,
+      "durationInFrames": 175,
+      "headline": "5 LỜI KHUYÊN LẬP TRÌNH",
+      "broll_source": "daydreaming.mp4 + working-1.mp4"
+    },
+    {
+      "id": "scene-02",
+      "name": "Scene 2: Lời Khuyên 1 - Code Cùng AI",
+      "from": 175,
+      "to": 405,
+      "durationInFrames": 230,
+      "step": "01",
+      "headline": "CODE CÙNG AI",
+      "broll_source": "working-1.mp4"
+    },
+    {
+      "id": "scene-03",
+      "name": "Scene 3: Lời Khuyên 2 - Đọc Hiểu Mã Nguồn",
+      "from": 405,
+      "to": 735,
+      "durationInFrames": 330,
+      "step": "02",
+      "headline": "ĐỌC HIỂU MÃ NGUỒN",
+      "broll_source": "daydreaming-work.mp4 + working-2.mp4"
+    },
+    {
+      "id": "scene-04",
+      "name": "Scene 4: Lời Khuyên 3 - Hạ Tầng Hệ Thống",
+      "from": 735,
+      "to": 1180,
+      "durationInFrames": 445,
+      "step": "03",
+      "headline": "HẠ TẦNG HỆ THỐNG",
+      "broll_source": "working-2.mp4 + working-1.mp4"
+    },
+    {
+      "id": "scene-05",
+      "name": "Scene 5: Lời Khuyên 4 - Tự Tay Xây Dựng",
+      "from": 1180,
+      "to": 1460,
+      "durationInFrames": 280,
+      "step": "04",
+      "headline": "TỰ TAY XÂY DỰNG",
+      "broll_source": "sad.mp4 + working-2.mp4"
+    },
+    {
+      "id": "scene-06",
+      "name": "Scene 6: Lời Khuyên 5 - Săn Kỳ Thực Tập",
+      "from": 1460,
+      "to": 1906,
+      "durationInFrames": 446,
+      "step": "05",
+      "headline": "SĂN KỲ THỰC TẬP",
+      "broll_source": "walking.mp4 + running.mp4"
+    }
+  ]
+}

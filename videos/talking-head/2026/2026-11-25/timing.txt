@@ -1,0 +1,9 @@
+=== 2026-11-25.mp4 (40.94s / 1228f) ===
+[    0ms -  6940ms | f   0-f208 ] Mình thấy dạo gần đây, change file coding rất hay, mọi người đang dành gài tháng để tự code những thứ chỉ mất 5 phút để mua
+[ 6940ms - 11220ms | f 208-f337 ] Nếu bạn chỉ cần 1 landing page hay 1 app nhỏ thì chuyện đó hoàn toàn khả thi
+[11220ms - 16500ms | f 337-f495 ] Còn với những hệ thống lớn như CMO, việc làm lại từ đầu rất khó kể cả bạn có một tiên đép xịn
+[16500ms - 20940ms | f 495-f628 ] Mặc dù phần mêm có sẵn thì phí tươi bao mỗi tháng cũng có thể khiến bạn bị xịt chết
+[20940ms - 25300ms | f 628-f759 ] Nhiều cung cụ bạn thấy trên mạng có lựa chọn open source và đó là thứ mình hướng đến
+[25300ms - 30060ms | f 759-f902 ] Ví dụ, mình sẽ lấy một share more open source, thử chạy quy trình mạng hàng của mình trên đó
+[30060ms - 36060ms | f 902-f1082] Rồi chỉ code thêm chỗ nào còn thiếu, sau đó mình sẽ thử chạy nó trên vbs xem có đỡ tốn chi phí hơn không
+[36060ms - 40700ms | f1082-f1221] Nếu bạn muốn thử máy cung cụ open source mình dùng, mình có tổng hợp trên web rồi, link ở bio nha

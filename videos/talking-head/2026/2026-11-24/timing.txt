@@ -1,0 +1,19 @@
+=== hook1 (6.04s / 181f) ===
+[    0ms -  3680ms | f   0-f110 ] Đây là Lady Bay thông thường, còn đây là Lady Bay Commerce.
+[ 4120ms -  5620ms | f 124-f169 ] Vậy, 2 lại trang này khác nhau ở đâu?
+
+=== hook2 (4.41s / 132f) ===
+[  240ms -  3940ms | f   7-f118 ] Khách, bóp quán cáo rồi vẫn không mua, lộn có thời nằm ở chính landing page của bạn
+
+=== body (47.55s / 1427f) ===
+[    0ms -  5640ms | f   0-f169 ] Ledin Bay thông thường phục vụ một mục tiêu cụ thể như giới thiệu dịch vụ, thu lýt hoặc đăng ký tư vấn.
+[ 5700ms - 10800ms | f 171-f324 ] Nó cắt bỏ toàn bộ điều hướng thư thải để người mua tập trung vào sản phẩm và hành động thanh toán.
+[10960ms - 14960ms | f 329-f449 ] Thay vì lướt say trang khác, hình ảnh và thông điệp trên trang cũng khớp hoàn toàn với hoàn cáo
+[14960ms - 17840ms | f 449-f535 ] để xóa bỏ rào cảnh tâm lý ngay trong 3 giây đầu tiên.
+[17920ms - 21260ms | f 538-f638 ] Các nghiên cứu chỉ ra mô hình này giúp tăng 10% tỷ lệ chuyển nội,
+[21440ms - 25640ms | f 643-f769 ] giảm 72% tỷ lệ thoát và tăng 10% danh thu trên mỗi khách truy cập.
+[25640ms - 31700ms | f 769-f951 ] Nó rất hợp với hàng tiêu dùng mua thường xuyên như sức khỏe làm đẹp hoặc sản phẩm trực quan như thời trang phụ kiện.
+[31820ms - 35500ms | f 955-f1065] Còn với dịch vụ giá trị cao cần nhiều bối cảnh trước khi quyết định thì không nên áp dụng.
+[35560ms - 38080ms | f1067-f1142] Nói gòn lại, trang thông thường phục vụ nhiều kỳ chuyển đổi.
+[38320ms - 43260ms | f1150-f1298] Còn Ledin Bay Commerce rút ngắn tối đa hành trình từ lúc thấy hoàn cáo đến lúc mua hàng.
+[43380ms - 47420ms | f1301-f1423] Còn Ledin Bay Commerce rút ngắn tối đa hành trình từ lúc thấy hoàn cáo đến lúc mua hàng.

@@ -1,0 +1,89 @@
+0017-0037: Đây là
+0037-0049: 5 lời
+0049-0067: khuyên lập trình
+0067-0084: mà mình ước
+0084-0101: mình biết từ
+0101-0142: năm 18 tuổi.
+0142-0169: Một, học cách
+0169-0201: code cùng AI.
+0201-0212: Hãy tận dụng
+0212-0232: công cụ như
+0232-0254: Claude Code hay
+0254-0273: Codex để làm
+0273-0296: việc nhanh hơn,
+0304-0321: nhưng đừng để
+0321-0341: bản thân phụ
+0341-0370: thuộc vào nó.
+0370-0398: Hai, bạn vẫn
+0398-0413: phải biết đọc
+0413-0442: hiểu mã nguồn.
+0442-0460: Tự gõ code
+0460-0476: không còn quá
+0476-0493: quan trọng khi
+0493-0521: đã có AI,
+0521-0534: nhưng khả
+0534-0543: năng nhảy
+0543-0560: vào một dự
+0560-0577: án mới và
+0577-0595: hiểu nhanh cách
+0595-0610: mọi thứ vận
+0610-0628: hành ngầm bên
+0628-0644: dưới mới là
+0644-0657: kỹ năng đắt
+0657-0673: giá nhất của
+0673-0718: lập trình viên.
+0718-0730: Ba, tập
+0730-0746: trung vào hạ
+0746-0777: tầng hệ thống.
+0777-0788: Khi AI
+0788-0802: giúp viết
+0802-0838: code dễ hơn,
+0838-0844: kiến thức
+0844-0905: về AWS, Docker,
+0905-0917: cơ sở dữ
+0917-0936: liệu và thiết
+0936-0947: kế hệ thống
+0947-0961: sẽ quyết định
+0961-0977: sản phẩm của
+0977-0990: bạn có thể
+0990-1008: mở rộng và
+1008-1027: bảo trì lâu
+1027-1056: dài hay không.
+1067-1088: Bốn, cách
+1088-1099: duy nhất
+1099-1113: để học lập
+1113-1129: trình là tự
+1129-1144: tay xây dựng
+1144-1169: thứ gì đó.
+1169-1180: Đừng kẹt
+1180-1195: mãi ở việc
+1195-1217: xem hướng dẫn,
+1217-1228: hãy chọn
+1228-1241: một vấn
+1241-1256: đề thực tế
+1256-1270: của chính bạn
+1270-1287: và tự làm
+1287-1304: một giải pháp
+1304-1321: hoàn chỉnh từ
+1321-1341: con số không.
+1351-1376: Năm, làm
+1376-1384: mọi cách
+1384-1399: để có một
+1399-1428: kỳ thực tập.
+1428-1435: Hãy tham
+1435-1465: gia hackathon,
+1465-1474: hội chợ
+1474-1496: việc làm,
+1496-1506: mở rộng
+1506-1523: mối quan hệ
+1523-1539: và nhắn tin
+1539-1558: thẳng cho các
+1558-1585: nhà sáng lập.
+1585-1600: Một kỳ thực
+1600-1615: tập tốt chính
+1615-1628: là con đường
+1628-1644: ngắn nhất để
+1644-1659: có việc làm
+1659-1676: chính thức trong
+1676-1694: thị trường khắc
+1694-1720: nghiệt hiện nay.

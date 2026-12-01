@@ -1,0 +1,142 @@
+{
+  "totalFrames": 1451,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "5 Bước Tự Làm App Cùng AI",
+      "startFrame": 0,
+      "endFrame": 127,
+      "broll": [
+        {
+          "src": "videos/b-roll/2026-11-19/drink-1.mp4",
+          "from": 0,
+          "duration": 127,
+          "name": "drink-1"
+        }
+      ]
+    },
+    {
+      "id": "step1",
+      "title": "1. Chọn vấn đề đủ nhỏ",
+      "startFrame": 127,
+      "endFrame": 334,
+      "broll": [
+        {
+          "src": "videos/b-roll/2026-11-19/daydreaming-work.mp4",
+          "from": 127,
+          "duration": 105,
+          "name": "daydreaming-work"
+        },
+        {
+          "src": "videos/b-roll/2026-11-19/working-3-2.mp4",
+          "from": 232,
+          "duration": 102,
+          "name": "working-3-2"
+        }
+      ]
+    },
+    {
+      "id": "step2",
+      "title": "2. Tham khảo sản phẩm có sẵn",
+      "startFrame": 334,
+      "endFrame": 580,
+      "broll": [
+        {
+          "src": "videos/b-roll/2026-11-19/normal-working-2-2.mp4",
+          "from": 334,
+          "duration": 110,
+          "name": "normal-working-2-2"
+        },
+        {
+          "src": "videos/b-roll/2026-11-19/working-2.mp4",
+          "from": 444,
+          "duration": 136,
+          "name": "working-2"
+        }
+      ]
+    },
+    {
+      "id": "step3",
+      "title": "3. Nhập yêu cầu cho AI",
+      "startFrame": 580,
+      "endFrame": 779,
+      "broll": [
+        {
+          "src": "videos/b-roll/2026-11-19/typing-1.mp4",
+          "from": 580,
+          "duration": 110,
+          "name": "typing-1"
+        },
+        {
+          "src": "videos/b-roll/2026-11-19/working-5-2.mp4",
+          "from": 690,
+          "duration": 89,
+          "name": "working-5-2"
+        }
+      ]
+    },
+    {
+      "id": "step4",
+      "title": "4. Dùng thử và sửa từng lỗi",
+      "startFrame": 779,
+      "endFrame": 1014,
+      "broll": [
+        {
+          "src": "videos/b-roll/2026-11-19/working-5-1.mp4",
+          "from": 779,
+          "duration": 118,
+          "name": "working-5-1"
+        },
+        {
+          "src": "videos/b-roll/2026-11-19/working-1.mp4",
+          "from": 897,
+          "duration": 117,
+          "name": "working-1"
+        }
+      ]
+    },
+    {
+      "id": "step5",
+      "title": "5. Nâng cấp mỗi lần một tính năng",
+      "startFrame": 1014,
+      "endFrame": 1225,
+      "broll": [
+        {
+          "src": "videos/b-roll/2026-11-19/working-4-2.mp4",
+          "from": 1014,
+          "duration": 105,
+          "name": "working-4-2"
+        },
+        {
+          "src": "videos/b-roll/2026-11-19/working-4-1.mp4",
+          "from": 1119,
+          "duration": 106,
+          "name": "working-4-1"
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "title": "Lưu lại video để bắt đầu",
+      "startFrame": 1225,
+      "endFrame": 1451,
+      "broll": [
+        {
+          "src": "videos/b-roll/2026-11-19/chill-2.mp4",
+          "from": 1225,
+          "duration": 110,
+          "name": "chill-2"
+        },
+        {
+          "src": "videos/b-roll/2026-11-19/drink-2.mp4",
+          "from": 1335,
+          "duration": 116,
+          "name": "drink-2"
+        }
+      ]
+    }
+  ]
+}

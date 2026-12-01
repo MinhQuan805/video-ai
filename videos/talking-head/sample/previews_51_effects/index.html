@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>51 Claude Video Effects Gallery - Talking Head Sample</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0D1117;
+      color: #E6EDF3;
+      padding: 30px;
+    }
+    header {
+      max-width: 1400px;
+      margin: 0 auto 30px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    h1 { font-size: 28px; font-weight: 800; color: #58A6FF; margin-bottom: 8px; }
+    p.meta { color: #8B949E; font-size: 15px; }
+    .badge {
+      background: #238636;
+      color: #FFF;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-left: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #161B22;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.4);
+      border-color: #58A6FF;
+    }
+    .thumb {
+      width: 100%;
+      aspect-ratio: 9/16;
+      background: #000;
+      overflow: hidden;
+    }
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .info {
+      padding: 16px;
+    }
+    .tag {
+      display: inline-block;
+      font-family: monospace;
+      font-size: 11px;
+      background: rgba(56, 189, 248, 0.15);
+      color: #38BDF8;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .name {
+      font-size: 17px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+    .desc {
+      font-size: 13px;
+      color: #8B949E;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bộ sưu tập 51 Hiệu ứng Video Talking Head <span class="badge">ĐỦ 51/51 HIỆU ỨNG</span></h1>
+    <p class="meta">Nguồn video: <code>D:\Work\Project Work\video-ai\videos\talking-head\sample\sample.mp4</code> | Trích xuất từ <code>claude-video-effects</code> & <code>facecammaxxing</code></p>
+  </header>
+  <div class="grid">
+    <div class="card">
+      <div class="thumb">
+        <a href="01_noise.png" target="_blank">
+          <img src="01_noise.png" alt="noise" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#01</span>
+        <div class="name">noise</div>
+        <div class="desc">reels pile up behind your head, one every quarter second</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="02_lineup.png" target="_blank">
+          <img src="02_lineup.png" alt="lineup" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#02</span>
+        <div class="name">lineup</div>
+        <div class="desc">numbered tiles fan out in an arc above your head</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="03_locked-on.png" target="_blank">
+          <img src="03_locked-on.png" alt="locked-on" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#03</span>
+        <div class="name">locked-on</div>
+        <div class="desc">corner brackets snap onto your face and the camera follows you</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="04_orbit.png" target="_blank">
+          <img src="04_orbit.png" alt="orbit" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#04</span>
+        <div class="name">orbit</div>
+        <div class="desc">your reels circle your head: in front at the bottom, behind you at the top</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="05_lean-in.png" target="_blank">
+          <img src="05_lean-in.png" alt="lean-in" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#05</span>
+        <div class="name">lean-in</div>
+        <div class="desc">a fast punch-in on one word</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="06_backdrop-word.png" target="_blank">
+          <img src="06_backdrop-word.png" alt="backdrop-word" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#06</span>
+        <div class="name">backdrop-word</div>
+        <div class="desc">a giant word drops in behind you</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="07_spotlight.png" target="_blank">
+          <img src="07_spotlight.png" alt="spotlight" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#07</span>
+        <div class="name">spotlight</div>
+        <div class="desc">kill the lights, keep you lit</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="08_the-bill.png" target="_blank">
+          <img src="08_the-bill.png" alt="the-bill" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#08</span>
+        <div class="name">the-bill</div>
+        <div class="desc">prints every instruction like a ticket, into the wall above your head</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="09_moody.png" target="_blank">
+          <img src="09_moody.png" alt="moody" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#09</span>
+        <div class="name">moody</div>
+        <div class="desc">a moody colour grade: darker, softer, teal shadows</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="10_swipe.png" target="_blank">
+          <img src="10_swipe.png" alt="swipe" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#10</span>
+        <div class="name">swipe</div>
+        <div class="desc">a before and after slider that sweeps across you</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="11_todo.png" target="_blank">
+          <img src="11_todo.png" alt="todo" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#11</span>
+        <div class="name">todo</div>
+        <div class="desc">a checklist card beside your head that ticks off as you talk</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="12_tap.png" target="_blank">
+          <img src="12_tap.png" alt="tap" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#12</span>
+        <div class="name">tap</div>
+        <div class="desc">a Follow button pops up and flips to Following</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="13_pause-point.png" target="_blank">
+          <img src="13_pause-point.png" alt="pause-point" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#13</span>
+        <div class="name">pause-point</div>
+        <div class="desc">freeze the frame and point at something with a hand-drawn arrow</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="14_uninstall.png" target="_blank">
+          <img src="14_uninstall.png" alt="uninstall" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#14</span>
+        <div class="name">uninstall</div>
+        <div class="desc">a glitchy uninstall bar that breaks the frame apart</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="15_reel-frame.png" target="_blank">
+          <img src="15_reel-frame.png" alt="reel-frame" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#15</span>
+        <div class="name">reel-frame</div>
+        <div class="desc">your video shrinks into an Instagram reel card</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="16_shortcut-rain.png" target="_blank">
+          <img src="16_shortcut-rain.png" alt="shortcut-rain" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#16</span>
+        <div class="name">shortcut-rain</div>
+        <div class="desc">keyboard keys rain down behind you</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="17_reject-stamp.png" target="_blank">
+          <img src="17_reject-stamp.png" alt="reject-stamp" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#17</span>
+        <div class="name">reject-stamp</div>
+        <div class="desc">a big red stamp slams onto the screen</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="18_countdown-flip.png" target="_blank">
+          <img src="18_countdown-flip.png" alt="countdown-flip" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#18</span>
+        <div class="name">countdown-flip</div>
+        <div class="desc">a 3, 2, 1 flip clock above your head</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="19_rabbit-hole.png" target="_blank">
+          <img src="19_rabbit-hole.png" alt="rabbit-hole" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#19</span>
+        <div class="name">rabbit-hole</div>
+        <div class="desc">the frame tunnels into itself, spinning</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="20_cover-star.png" target="_blank">
+          <img src="20_cover-star.png" alt="cover-star" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#20</span>
+        <div class="name">cover-star</div>
+        <div class="desc">you become a magazine cover, with the title behind your head</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="21_scribble.png" target="_blank">
+          <img src="21_scribble.png" alt="scribble" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#21</span>
+        <div class="name">scribble</div>
+        <div class="desc">marker doodles draw themselves around you</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="22_red-collage.png" target="_blank">
+          <img src="22_red-collage.png" alt="red-collage" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#22</span>
+        <div class="name">red-collage</div>
+        <div class="desc">black and white you, a giant red word behind, kinetic type stacked beside you</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="23_split-headline.png" target="_blank">
+          <img src="23_split-headline.png" alt="split-headline" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#23</span>
+        <div class="name">split-headline</div>
+        <div class="desc">a clean headline card slides down and pushes you into the bottom of the frame</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="24_pastel-word.png" target="_blank">
+          <img src="24_pastel-word.png" alt="pastel-word" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#24</span>
+        <div class="name">pastel-word</div>
+        <div class="desc">a soft lavender backdrop, a giant word behind you and a profile card that gets followed</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="25_check-pills.png" target="_blank">
+          <img src="25_check-pills.png" alt="check-pills" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#25</span>
+        <div class="name">check-pills</div>
+        <div class="desc">grid-paper room, your reels pinned behind you and blue pills that get clicked</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="26_headline-box.png" target="_blank">
+          <img src="26_headline-box.png" alt="headline-box" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#26</span>
+        <div class="name">headline-box</div>
+        <div class="desc">a punch-in with a clean two-line headline, the second line in a white box</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="27_profile-wall.png" target="_blank">
+          <img src="27_profile-wall.png" alt="profile-wall" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#27</span>
+        <div class="name">profile-wall</div>
+        <div class="desc">your profile grid fills the wall behind you while a counter ticks up</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="28_tier-list.png" target="_blank">
+          <img src="28_tier-list.png" alt="tier-list" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#28</span>
+        <div class="name">tier-list</div>
+        <div class="desc">a tier list drops in front of you and Claude flies into S tier</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="29_broll-split.png" target="_blank">
+          <img src="29_broll-split.png" alt="broll-split" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#29</span>
+        <div class="name">broll-split</div>
+        <div class="desc">split screen: b-roll on top with a price-tag sticker, you on the bottom</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="30_phone-fan.png" target="_blank">
+          <img src="30_phone-fan.png" alt="phone-fan" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#30</span>
+        <div class="name">phone-fan</div>
+        <div class="desc">your reels fan out like a hand of phones in front of you, under a two-line headline</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="31_dot-reveal.png" target="_blank">
+          <img src="31_dot-reveal.png" alt="dot-reveal" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#31</span>
+        <div class="name">dot-reveal</div>
+        <div class="desc">your shot builds itself out of glowing dots, then snaps into the full picture</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="32_headline-wall.png" target="_blank">
+          <img src="32_headline-wall.png" alt="headline-wall" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#32</span>
+        <div class="name">headline-wall</div>
+        <div class="desc">a wall of your own reel headlines piles up behind your head, then your total views pop in front</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="33_checklist.png" target="_blank">
+          <img src="33_checklist.png" alt="checklist" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#33</span>
+        <div class="name">checklist</div>
+        <div class="desc">a Claude task list builds under your chin: each step spins, then ticks green</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="34_glass-widgets.png" target="_blank">
+          <img src="34_glass-widgets.png" alt="glass-widgets" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#34</span>
+        <div class="name">glass-widgets</div>
+        <div class="desc">frosted glass phone widgets and mini artifacts float around your head, with an Edited by Claude pill</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="35_timeline.png" target="_blank">
+          <img src="35_timeline.png" alt="timeline" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#35</span>
+        <div class="name">timeline</div>
+        <div class="desc">a dark red cinematic grade with an editing timeline, a REC timecode and a glowing playhead</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="36_comment-box.png" target="_blank">
+          <img src="36_comment-box.png" alt="comment-box" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#36</span>
+        <div class="name">comment-box</div>
+        <div class="desc">an Instagram comments sheet above your head types your word, posts it, gets a heart and your reply</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="37_liquid-glass-graph.png" target="_blank">
+          <img src="37_liquid-glass-graph.png" alt="liquid-glass-graph" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#37</span>
+        <div class="name">liquid-glass-graph</div>
+        <div class="desc">a liquid glass card floats under your chin while a graph climbs and the number counts up</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="38_carousel-spin.png" target="_blank">
+          <img src="38_carousel-spin.png" alt="carousel-spin" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#38</span>
+        <div class="name">carousel-spin</div>
+        <div class="desc">your reels spin around you in a 3D carousel, then slow to a stop</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="39_match-cut.png" target="_blank">
+          <img src="39_match-cut.png" alt="match-cut" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#39</span>
+        <div class="name">match-cut</div>
+        <div class="desc">news pages cut on one word, locked in place behind your head</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="40_apple-toggles.png" target="_blank">
+          <img src="40_apple-toggles.png" alt="apple-toggles" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#40</span>
+        <div class="name">apple-toggles</div>
+        <div class="desc">an iPhone settings card under your chin flips its switches on, one line at a time</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="41_led-sign.png" target="_blank">
+          <img src="41_led-sign.png" alt="led-sign" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#41</span>
+        <div class="name">led-sign</div>
+        <div class="desc">the lights drop and a glowing LED sign types itself out behind you</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="42_slow-push.png" target="_blank">
+          <img src="42_slow-push.png" alt="slow-push" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#42</span>
+        <div class="name">slow-push</div>
+        <div class="desc">a slow cinematic push-in from the wide shot to your face, the room melting out of focus</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="43_over-the-shoulder-zoom.png" target="_blank">
+          <img src="43_over-the-shoulder-zoom.png" alt="over-the-shoulder-zoom" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#43</span>
+        <div class="name">over-the-shoulder-zoom</div>
+        <div class="desc">the camera pushes into one top corner, a liquid glass graph pops beside your head, then the other corner with a second graph</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="44_messages.png" target="_blank">
+          <img src="44_messages.png" alt="messages" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#44</span>
+        <div class="name">messages</div>
+        <div class="desc">iMessage notifications pop in one after another, creamy glass with a soft glow, stacking up above the bottom of the frame</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="45_place-in-grid.png" target="_blank">
+          <img src="45_place-in-grid.png" alt="place-in-grid" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#45</span>
+        <div class="name">place-in-grid</div>
+        <div class="desc">you shrink into the centre tile of your 3x3 profile grid on frosted glass, then 8 of your reels pop in around you, one per frame, view counts on every tile</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="46_tape-label.png" target="_blank">
+          <img src="46_tape-label.png" alt="tape-label" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#46</span>
+        <div class="name">tape-label</div>
+        <div class="desc">a strip of yellow tape with your line lands on your chest</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="47_select-resize.png" target="_blank">
+          <img src="47_select-resize.png" alt="select-resize" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#47</span>
+        <div class="name">select-resize</div>
+        <div class="desc">a blue selection box grabs your number and a cursor drags it bigger</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="48_wave-trim.png" target="_blank">
+          <img src="48_wave-trim.png" alt="wave-trim" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#48</span>
+        <div class="name">wave-trim</div>
+        <div class="desc">the silent parts of your voice are trimmed away on screen until only your words are left</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="49_huge-strike.png" target="_blank">
+          <img src="49_huge-strike.png" alt="huge-strike" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#49</span>
+        <div class="name">huge-strike</div>
+        <div class="desc">one huge serif word fills the wall behind you, then a red line crosses it out</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="50_crayon-write.png" target="_blank">
+          <img src="50_crayon-write.png" alt="crayon-write" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#50</span>
+        <div class="name">crayon-write</div>
+        <div class="desc">a red crayon writes your word behind your head, then underlines it</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="thumb">
+        <a href="51_fan-build.png" target="_blank">
+          <img src="51_fan-build.png" alt="fan-build" loading="lazy">
+        </a>
+      </div>
+      <div class="info">
+        <span class="tag">#51</span>
+        <div class="name">fan-build</div>
+        <div class="desc">your reel covers deal into a fan behind your head, one card at a time</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

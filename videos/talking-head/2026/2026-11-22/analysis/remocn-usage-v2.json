@@ -1,0 +1,52 @@
+[
+  {
+    "component": "message-bubble",
+    "path": "src/components/remocn/message-bubble.tsx",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "use-message-bubble-transition",
+    "path": "src/components/remocn/use-message-bubble-transition.ts",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "popover",
+    "path": "src/components/remocn/popover.tsx",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "input",
+    "path": "src/components/remocn/input.tsx",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "use-input-transition",
+    "path": "src/components/remocn/use-input-transition.ts",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "search-reveal",
+    "path": "src/components/remocn/search-reveal.tsx",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "simulated-cursor",
+    "path": "src/components/remocn/simulated-cursor.tsx",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "skeleton-block",
+    "path": "src/components/remocn/skeleton-block.tsx",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "progress",
+    "path": "src/components/remocn/progress.tsx",
+    "role": "direct installed-source import"
+  },
+  {
+    "component": "use-progress-transition",
+    "path": "src/components/remocn/use-progress-transition.ts",
+    "role": "direct installed-source import"
+  }
+]

@@ -1,0 +1,1541 @@
+{
+  "sourceHash": "160dabe8808db0572fccc18e89dd34cde3c08303645022891904f6392e0bfbdb",
+  "provenance": {
+    "engine": "faster-whisper",
+    "model": "C:\\Users\\MINH QUAN\\.cache\\huggingface\\hub\\models--Systran--faster-whisper-medium\\snapshots\\08e178d48790749d25932bbc082711ddcfdfbc4f",
+    "timing": "ASR-estimate",
+    "localOnly": true
+  },
+  "segments": [
+    {
+      "id": "body-s000",
+      "text": "Ledin Bay thông thường phục vụ một mục tiêu cụ thể như giới thiệu dịch vụ, thu lýt hoặc đăng ký tư vấn.",
+      "startMs": 0,
+      "endMs": 5640,
+      "words": [
+        {
+          "id": "body-s000-w000",
+          "text": "Ledin",
+          "startMs": 0,
+          "endMs": 640,
+          "confidence": 0.446399699896574
+        },
+        {
+          "id": "body-s000-w001",
+          "text": "Bay",
+          "startMs": 640,
+          "endMs": 720,
+          "confidence": 0.2075694054365158
+        },
+        {
+          "id": "body-s000-w002",
+          "text": "thông",
+          "startMs": 720,
+          "endMs": 960,
+          "confidence": 0.8398654460906982
+        },
+        {
+          "id": "body-s000-w003",
+          "text": "thường",
+          "startMs": 960,
+          "endMs": 1040,
+          "confidence": 0.9964084327220917
+        },
+        {
+          "id": "body-s000-w004",
+          "text": "phục",
+          "startMs": 1040,
+          "endMs": 1300,
+          "confidence": 0.9782557487487793
+        },
+        {
+          "id": "body-s000-w005",
+          "text": "vụ",
+          "startMs": 1300,
+          "endMs": 1400,
+          "confidence": 0.9995677471160889
+        },
+        {
+          "id": "body-s000-w006",
+          "text": "một",
+          "startMs": 1400,
+          "endMs": 1580,
+          "confidence": 0.6955479979515076
+        },
+        {
+          "id": "body-s000-w007",
+          "text": "mục",
+          "startMs": 1580,
+          "endMs": 1800,
+          "confidence": 0.9922070801258087
+        },
+        {
+          "id": "body-s000-w008",
+          "text": "tiêu",
+          "startMs": 1800,
+          "endMs": 1880,
+          "confidence": 0.998147577047348
+        },
+        {
+          "id": "body-s000-w009",
+          "text": "cụ",
+          "startMs": 1880,
+          "endMs": 2160,
+          "confidence": 0.9743851721286774
+        },
+        {
+          "id": "body-s000-w010",
+          "text": "thể",
+          "startMs": 2160,
+          "endMs": 2480,
+          "confidence": 0.992917537689209
+        },
+        {
+          "id": "body-s000-w011",
+          "text": "như",
+          "startMs": 2480,
+          "endMs": 2780,
+          "confidence": 0.7500455975532532
+        },
+        {
+          "id": "body-s000-w012",
+          "text": "giới",
+          "startMs": 2780,
+          "endMs": 2960,
+          "confidence": 0.9947347640991211
+        },
+        {
+          "id": "body-s000-w013",
+          "text": "thiệu",
+          "startMs": 2960,
+          "endMs": 3120,
+          "confidence": 0.9846952259540558
+        },
+        {
+          "id": "body-s000-w014",
+          "text": "dịch",
+          "startMs": 3120,
+          "endMs": 3440,
+          "confidence": 0.9324384927749634
+        },
+        {
+          "id": "body-s000-w015",
+          "text": "vụ,",
+          "startMs": 3440,
+          "endMs": 3740,
+          "confidence": 0.973201334476471
+        },
+        {
+          "id": "body-s000-w016",
+          "text": "thu",
+          "startMs": 3920,
+          "endMs": 3980,
+          "confidence": 0.26975810155272484
+        },
+        {
+          "id": "body-s000-w017",
+          "text": "lýt",
+          "startMs": 3980,
+          "endMs": 4380,
+          "confidence": 0.6136203606923422
+        },
+        {
+          "id": "body-s000-w018",
+          "text": "hoặc",
+          "startMs": 4380,
+          "endMs": 4680,
+          "confidence": 0.7501930594444275
+        },
+        {
+          "id": "body-s000-w019",
+          "text": "đăng",
+          "startMs": 4680,
+          "endMs": 4920,
+          "confidence": 0.9837919473648071
+        },
+        {
+          "id": "body-s000-w020",
+          "text": "ký",
+          "startMs": 4920,
+          "endMs": 5080,
+          "confidence": 0.9206568002700806
+        },
+        {
+          "id": "body-s000-w021",
+          "text": "tư",
+          "startMs": 5080,
+          "endMs": 5320,
+          "confidence": 0.992592990398407
+        },
+        {
+          "id": "body-s000-w022",
+          "text": "vấn.",
+          "startMs": 5320,
+          "endMs": 5640,
+          "confidence": 0.9959841370582581
+        }
+      ]
+    },
+    {
+      "id": "body-s001",
+      "text": "Nó cắt bỏ toàn bộ điều hướng thư thải để người mua tập trung vào sản phẩm và hành động thanh toán.",
+      "startMs": 5700,
+      "endMs": 10800,
+      "words": [
+        {
+          "id": "body-s001-w000",
+          "text": "Nó",
+          "startMs": 5700,
+          "endMs": 5920,
+          "confidence": 0.9769702851772308
+        },
+        {
+          "id": "body-s001-w001",
+          "text": "cắt",
+          "startMs": 5920,
+          "endMs": 6120,
+          "confidence": 0.9052187204360962
+        },
+        {
+          "id": "body-s001-w002",
+          "text": "bỏ",
+          "startMs": 6120,
+          "endMs": 6340,
+          "confidence": 0.996469259262085
+        },
+        {
+          "id": "body-s001-w003",
+          "text": "toàn",
+          "startMs": 6340,
+          "endMs": 6560,
+          "confidence": 0.9837082028388977
+        },
+        {
+          "id": "body-s001-w004",
+          "text": "bộ",
+          "startMs": 6560,
+          "endMs": 6740,
+          "confidence": 0.9892846047878265
+        },
+        {
+          "id": "body-s001-w005",
+          "text": "điều",
+          "startMs": 6740,
+          "endMs": 6960,
+          "confidence": 0.9698534607887268
+        },
+        {
+          "id": "body-s001-w006",
+          "text": "hướng",
+          "startMs": 6960,
+          "endMs": 7120,
+          "confidence": 0.9578774770100912
+        },
+        {
+          "id": "body-s001-w007",
+          "text": "thư",
+          "startMs": 7120,
+          "endMs": 7360,
+          "confidence": 0.706784263253212
+        },
+        {
+          "id": "body-s001-w008",
+          "text": "thải",
+          "startMs": 7360,
+          "endMs": 7700,
+          "confidence": 0.902590274810791
+        },
+        {
+          "id": "body-s001-w009",
+          "text": "để",
+          "startMs": 7700,
+          "endMs": 7980,
+          "confidence": 0.8936569690704346
+        },
+        {
+          "id": "body-s001-w010",
+          "text": "người",
+          "startMs": 7980,
+          "endMs": 8180,
+          "confidence": 0.9575179815292358
+        },
+        {
+          "id": "body-s001-w011",
+          "text": "mua",
+          "startMs": 8180,
+          "endMs": 8400,
+          "confidence": 0.9926774203777313
+        },
+        {
+          "id": "body-s001-w012",
+          "text": "tập",
+          "startMs": 8400,
+          "endMs": 8660,
+          "confidence": 0.9944462776184082
+        },
+        {
+          "id": "body-s001-w013",
+          "text": "trung",
+          "startMs": 8660,
+          "endMs": 8800,
+          "confidence": 0.9948318302631378
+        },
+        {
+          "id": "body-s001-w014",
+          "text": "vào",
+          "startMs": 8800,
+          "endMs": 9020,
+          "confidence": 0.9840577244758606
+        },
+        {
+          "id": "body-s001-w015",
+          "text": "sản",
+          "startMs": 9020,
+          "endMs": 9300,
+          "confidence": 0.9880262315273285
+        },
+        {
+          "id": "body-s001-w016",
+          "text": "phẩm",
+          "startMs": 9300,
+          "endMs": 9480,
+          "confidence": 0.996697743733724
+        },
+        {
+          "id": "body-s001-w017",
+          "text": "và",
+          "startMs": 9480,
+          "endMs": 9700,
+          "confidence": 0.9882063269615173
+        },
+        {
+          "id": "body-s001-w018",
+          "text": "hành",
+          "startMs": 9700,
+          "endMs": 9920,
+          "confidence": 0.9892937242984772
+        },
+        {
+          "id": "body-s001-w019",
+          "text": "động",
+          "startMs": 9920,
+          "endMs": 10060,
+          "confidence": 0.9993283748626709
+        },
+        {
+          "id": "body-s001-w020",
+          "text": "thanh",
+          "startMs": 10060,
+          "endMs": 10320,
+          "confidence": 0.7999992668628693
+        },
+        {
+          "id": "body-s001-w021",
+          "text": "toán.",
+          "startMs": 10320,
+          "endMs": 10800,
+          "confidence": 0.9915834963321686
+        }
+      ]
+    },
+    {
+      "id": "body-s002",
+      "text": "Thay vì lướt say trang khác, hình ảnh và thông điệp trên trang cũng khớp hoàn toàn với hoàn cáo",
+      "startMs": 10960,
+      "endMs": 14960,
+      "words": [
+        {
+          "id": "body-s002-w000",
+          "text": "Thay",
+          "startMs": 10960,
+          "endMs": 11060,
+          "confidence": 0.9706758856773376
+        },
+        {
+          "id": "body-s002-w001",
+          "text": "vì",
+          "startMs": 11060,
+          "endMs": 11200,
+          "confidence": 0.99623042345047
+        },
+        {
+          "id": "body-s002-w002",
+          "text": "lướt",
+          "startMs": 11200,
+          "endMs": 11420,
+          "confidence": 0.6287736793359121
+        },
+        {
+          "id": "body-s002-w003",
+          "text": "say",
+          "startMs": 11420,
+          "endMs": 11520,
+          "confidence": 0.8380353450775146
+        },
+        {
+          "id": "body-s002-w004",
+          "text": "trang",
+          "startMs": 11520,
+          "endMs": 11700,
+          "confidence": 0.7121421694755554
+        },
+        {
+          "id": "body-s002-w005",
+          "text": "khác,",
+          "startMs": 11700,
+          "endMs": 12000,
+          "confidence": 0.9032225608825684
+        },
+        {
+          "id": "body-s002-w006",
+          "text": "hình",
+          "startMs": 12080,
+          "endMs": 12260,
+          "confidence": 0.9969663619995117
+        },
+        {
+          "id": "body-s002-w007",
+          "text": "ảnh",
+          "startMs": 12260,
+          "endMs": 12480,
+          "confidence": 0.9994501272837321
+        },
+        {
+          "id": "body-s002-w008",
+          "text": "và",
+          "startMs": 12480,
+          "endMs": 12660,
+          "confidence": 0.9919227957725525
+        },
+        {
+          "id": "body-s002-w009",
+          "text": "thông",
+          "startMs": 12660,
+          "endMs": 12840,
+          "confidence": 0.9962561130523682
+        },
+        {
+          "id": "body-s002-w010",
+          "text": "điệp",
+          "startMs": 12840,
+          "endMs": 12960,
+          "confidence": 0.9756334821383158
+        },
+        {
+          "id": "body-s002-w011",
+          "text": "trên",
+          "startMs": 12960,
+          "endMs": 13220,
+          "confidence": 0.9966959953308105
+        },
+        {
+          "id": "body-s002-w012",
+          "text": "trang",
+          "startMs": 13220,
+          "endMs": 13400,
+          "confidence": 0.9901585876941681
+        },
+        {
+          "id": "body-s002-w013",
+          "text": "cũng",
+          "startMs": 13400,
+          "endMs": 13600,
+          "confidence": 0.9316728115081787
+        },
+        {
+          "id": "body-s002-w014",
+          "text": "khớp",
+          "startMs": 13600,
+          "endMs": 13860,
+          "confidence": 0.9188727537790934
+        },
+        {
+          "id": "body-s002-w015",
+          "text": "hoàn",
+          "startMs": 13860,
+          "endMs": 14140,
+          "confidence": 0.994810163974762
+        },
+        {
+          "id": "body-s002-w016",
+          "text": "toàn",
+          "startMs": 14140,
+          "endMs": 14220,
+          "confidence": 0.9977663457393646
+        },
+        {
+          "id": "body-s002-w017",
+          "text": "với",
+          "startMs": 14220,
+          "endMs": 14340,
+          "confidence": 0.9130774736404419
+        },
+        {
+          "id": "body-s002-w018",
+          "text": "hoàn",
+          "startMs": 14340,
+          "endMs": 14600,
+          "confidence": 0.7940898537635803
+        },
+        {
+          "id": "body-s002-w019",
+          "text": "cáo",
+          "startMs": 14600,
+          "endMs": 14960,
+          "confidence": 0.9723648428916931
+        }
+      ]
+    },
+    {
+      "id": "body-s003",
+      "text": "để xóa bỏ rào cảnh tâm lý ngay trong 3 giây đầu tiên.",
+      "startMs": 14960,
+      "endMs": 17840,
+      "words": [
+        {
+          "id": "body-s003-w000",
+          "text": "để",
+          "startMs": 14960,
+          "endMs": 15180,
+          "confidence": 0.8797634840011597
+        },
+        {
+          "id": "body-s003-w001",
+          "text": "xóa",
+          "startMs": 15180,
+          "endMs": 15380,
+          "confidence": 0.9329316218694051
+        },
+        {
+          "id": "body-s003-w002",
+          "text": "bỏ",
+          "startMs": 15380,
+          "endMs": 15560,
+          "confidence": 0.9958973228931427
+        },
+        {
+          "id": "body-s003-w003",
+          "text": "rào",
+          "startMs": 15560,
+          "endMs": 15740,
+          "confidence": 0.6899418234825134
+        },
+        {
+          "id": "body-s003-w004",
+          "text": "cảnh",
+          "startMs": 15740,
+          "endMs": 15940,
+          "confidence": 0.5997563898563385
+        },
+        {
+          "id": "body-s003-w005",
+          "text": "tâm",
+          "startMs": 15940,
+          "endMs": 16160,
+          "confidence": 0.994083821773529
+        },
+        {
+          "id": "body-s003-w006",
+          "text": "lý",
+          "startMs": 16160,
+          "endMs": 16360,
+          "confidence": 0.9873459339141846
+        },
+        {
+          "id": "body-s003-w007",
+          "text": "ngay",
+          "startMs": 16360,
+          "endMs": 16600,
+          "confidence": 0.9297458827495575
+        },
+        {
+          "id": "body-s003-w008",
+          "text": "trong",
+          "startMs": 16600,
+          "endMs": 16800,
+          "confidence": 0.9908308982849121
+        },
+        {
+          "id": "body-s003-w009",
+          "text": "3",
+          "startMs": 16800,
+          "endMs": 17020,
+          "confidence": 0.6135408282279968
+        },
+        {
+          "id": "body-s003-w010",
+          "text": "giây",
+          "startMs": 17020,
+          "endMs": 17100,
+          "confidence": 0.7941382229328156
+        },
+        {
+          "id": "body-s003-w011",
+          "text": "đầu",
+          "startMs": 17100,
+          "endMs": 17440,
+          "confidence": 0.9975304007530212
+        },
+        {
+          "id": "body-s003-w012",
+          "text": "tiên.",
+          "startMs": 17440,
+          "endMs": 17840,
+          "confidence": 0.9961211681365967
+        }
+      ]
+    },
+    {
+      "id": "body-s004",
+      "text": "Các nghiên cứu chỉ ra mô hình này giúp tăng 10% tỷ lệ chuyển nội,",
+      "startMs": 17920,
+      "endMs": 21260,
+      "words": [
+        {
+          "id": "body-s004-w000",
+          "text": "Các",
+          "startMs": 17920,
+          "endMs": 18120,
+          "confidence": 0.9853576421737671
+        },
+        {
+          "id": "body-s004-w001",
+          "text": "nghiên",
+          "startMs": 18120,
+          "endMs": 18420,
+          "confidence": 0.9958591461181641
+        },
+        {
+          "id": "body-s004-w002",
+          "text": "cứu",
+          "startMs": 18420,
+          "endMs": 18600,
+          "confidence": 0.9996540546417236
+        },
+        {
+          "id": "body-s004-w003",
+          "text": "chỉ",
+          "startMs": 18600,
+          "endMs": 18760,
+          "confidence": 0.8531306982040405
+        },
+        {
+          "id": "body-s004-w004",
+          "text": "ra",
+          "startMs": 18760,
+          "endMs": 18940,
+          "confidence": 0.9883963465690613
+        },
+        {
+          "id": "body-s004-w005",
+          "text": "mô",
+          "startMs": 18940,
+          "endMs": 19120,
+          "confidence": 0.9077911376953125
+        },
+        {
+          "id": "body-s004-w006",
+          "text": "hình",
+          "startMs": 19120,
+          "endMs": 19240,
+          "confidence": 0.9990364015102386
+        },
+        {
+          "id": "body-s004-w007",
+          "text": "này",
+          "startMs": 19240,
+          "endMs": 19460,
+          "confidence": 0.9849368929862976
+        },
+        {
+          "id": "body-s004-w008",
+          "text": "giúp",
+          "startMs": 19460,
+          "endMs": 19640,
+          "confidence": 0.9877409040927887
+        },
+        {
+          "id": "body-s004-w009",
+          "text": "tăng",
+          "startMs": 19640,
+          "endMs": 19860,
+          "confidence": 0.9943794012069702
+        },
+        {
+          "id": "body-s004-w010",
+          "text": "10",
+          "startMs": 19860,
+          "endMs": 20060,
+          "confidence": 0.9612233638763428
+        },
+        {
+          "id": "body-s004-w011",
+          "text": "%",
+          "startMs": 20060,
+          "endMs": 20380,
+          "confidence": 0.9741001725196838
+        },
+        {
+          "id": "body-s004-w012",
+          "text": "tỷ",
+          "startMs": 20380,
+          "endMs": 20620,
+          "confidence": 0.6980593800544739
+        },
+        {
+          "id": "body-s004-w013",
+          "text": "lệ",
+          "startMs": 20620,
+          "endMs": 20640,
+          "confidence": 0.9532299637794495
+        },
+        {
+          "id": "body-s004-w014",
+          "text": "chuyển",
+          "startMs": 20640,
+          "endMs": 20940,
+          "confidence": 0.7854885756969452
+        },
+        {
+          "id": "body-s004-w015",
+          "text": "nội,",
+          "startMs": 20940,
+          "endMs": 21260,
+          "confidence": 0.6262440383434296
+        }
+      ]
+    },
+    {
+      "id": "body-s005",
+      "text": "giảm 72% tỷ lệ thoát và tăng 10% danh thu trên mỗi khách truy cập.",
+      "startMs": 21440,
+      "endMs": 25640,
+      "words": [
+        {
+          "id": "body-s005-w000",
+          "text": "giảm",
+          "startMs": 21440,
+          "endMs": 21580,
+          "confidence": 0.9738224943478903
+        },
+        {
+          "id": "body-s005-w001",
+          "text": "72",
+          "startMs": 21580,
+          "endMs": 21960,
+          "confidence": 0.9919038414955139
+        },
+        {
+          "id": "body-s005-w002",
+          "text": "%",
+          "startMs": 21960,
+          "endMs": 22400,
+          "confidence": 0.9957844614982605
+        },
+        {
+          "id": "body-s005-w003",
+          "text": "tỷ",
+          "startMs": 22400,
+          "endMs": 22600,
+          "confidence": 0.9966354568799337
+        },
+        {
+          "id": "body-s005-w004",
+          "text": "lệ",
+          "startMs": 22600,
+          "endMs": 22700,
+          "confidence": 0.9979470670223236
+        },
+        {
+          "id": "body-s005-w005",
+          "text": "thoát",
+          "startMs": 22700,
+          "endMs": 23020,
+          "confidence": 0.9228094220161438
+        },
+        {
+          "id": "body-s005-w006",
+          "text": "và",
+          "startMs": 23020,
+          "endMs": 23380,
+          "confidence": 0.8643968105316162
+        },
+        {
+          "id": "body-s005-w007",
+          "text": "tăng",
+          "startMs": 23380,
+          "endMs": 23600,
+          "confidence": 0.9758768379688263
+        },
+        {
+          "id": "body-s005-w008",
+          "text": "10",
+          "startMs": 23600,
+          "endMs": 23860,
+          "confidence": 0.9895299077033997
+        },
+        {
+          "id": "body-s005-w009",
+          "text": "%",
+          "startMs": 23860,
+          "endMs": 24220,
+          "confidence": 0.9981240630149841
+        },
+        {
+          "id": "body-s005-w010",
+          "text": "danh",
+          "startMs": 24220,
+          "endMs": 24460,
+          "confidence": 0.9431595504283905
+        },
+        {
+          "id": "body-s005-w011",
+          "text": "thu",
+          "startMs": 24460,
+          "endMs": 24580,
+          "confidence": 0.9517248868942261
+        },
+        {
+          "id": "body-s005-w012",
+          "text": "trên",
+          "startMs": 24580,
+          "endMs": 24820,
+          "confidence": 0.9752601981163025
+        },
+        {
+          "id": "body-s005-w013",
+          "text": "mỗi",
+          "startMs": 24820,
+          "endMs": 25000,
+          "confidence": 0.9882141351699829
+        },
+        {
+          "id": "body-s005-w014",
+          "text": "khách",
+          "startMs": 25000,
+          "endMs": 25200,
+          "confidence": 0.9824098646640778
+        },
+        {
+          "id": "body-s005-w015",
+          "text": "truy",
+          "startMs": 25200,
+          "endMs": 25380,
+          "confidence": 0.918776124715805
+        },
+        {
+          "id": "body-s005-w016",
+          "text": "cập.",
+          "startMs": 25380,
+          "endMs": 25640,
+          "confidence": 0.9838460087776184
+        }
+      ]
+    },
+    {
+      "id": "body-s006",
+      "text": "Nó rất hợp với hàng tiêu dùng mua thường xuyên như sức khỏe làm đẹp hoặc sản phẩm trực quan như thời trang phụ kiện.",
+      "startMs": 25640,
+      "endMs": 31700,
+      "words": [
+        {
+          "id": "body-s006-w000",
+          "text": "Nó",
+          "startMs": 25640,
+          "endMs": 25900,
+          "confidence": 0.8529659807682037
+        },
+        {
+          "id": "body-s006-w001",
+          "text": "rất",
+          "startMs": 25900,
+          "endMs": 26060,
+          "confidence": 0.9709746241569519
+        },
+        {
+          "id": "body-s006-w002",
+          "text": "hợp",
+          "startMs": 26060,
+          "endMs": 26320,
+          "confidence": 0.994921882947286
+        },
+        {
+          "id": "body-s006-w003",
+          "text": "với",
+          "startMs": 26320,
+          "endMs": 26420,
+          "confidence": 0.9896664619445801
+        },
+        {
+          "id": "body-s006-w004",
+          "text": "hàng",
+          "startMs": 26420,
+          "endMs": 26600,
+          "confidence": 0.9207673668861389
+        },
+        {
+          "id": "body-s006-w005",
+          "text": "tiêu",
+          "startMs": 26600,
+          "endMs": 26800,
+          "confidence": 0.9851683676242828
+        },
+        {
+          "id": "body-s006-w006",
+          "text": "dùng",
+          "startMs": 26800,
+          "endMs": 27000,
+          "confidence": 0.9723878800868988
+        },
+        {
+          "id": "body-s006-w007",
+          "text": "mua",
+          "startMs": 27000,
+          "endMs": 27220,
+          "confidence": 0.9489311277866364
+        },
+        {
+          "id": "body-s006-w008",
+          "text": "thường",
+          "startMs": 27220,
+          "endMs": 27360,
+          "confidence": 0.9906048774719238
+        },
+        {
+          "id": "body-s006-w009",
+          "text": "xuyên",
+          "startMs": 27360,
+          "endMs": 27820,
+          "confidence": 0.9910202225049337
+        },
+        {
+          "id": "body-s006-w010",
+          "text": "như",
+          "startMs": 27820,
+          "endMs": 28020,
+          "confidence": 0.7722674608230591
+        },
+        {
+          "id": "body-s006-w011",
+          "text": "sức",
+          "startMs": 28020,
+          "endMs": 28260,
+          "confidence": 0.942202240228653
+        },
+        {
+          "id": "body-s006-w012",
+          "text": "khỏe",
+          "startMs": 28260,
+          "endMs": 28440,
+          "confidence": 0.981127937634786
+        },
+        {
+          "id": "body-s006-w013",
+          "text": "làm",
+          "startMs": 28440,
+          "endMs": 28600,
+          "confidence": 0.9502458572387695
+        },
+        {
+          "id": "body-s006-w014",
+          "text": "đẹp",
+          "startMs": 28600,
+          "endMs": 28960,
+          "confidence": 0.9955738385518392
+        },
+        {
+          "id": "body-s006-w015",
+          "text": "hoặc",
+          "startMs": 28960,
+          "endMs": 29180,
+          "confidence": 0.9350967705249786
+        },
+        {
+          "id": "body-s006-w016",
+          "text": "sản",
+          "startMs": 29180,
+          "endMs": 29360,
+          "confidence": 0.9767747521400452
+        },
+        {
+          "id": "body-s006-w017",
+          "text": "phẩm",
+          "startMs": 29360,
+          "endMs": 29600,
+          "confidence": 0.9980108141899109
+        },
+        {
+          "id": "body-s006-w018",
+          "text": "trực",
+          "startMs": 29600,
+          "endMs": 29840,
+          "confidence": 0.8216391205787659
+        },
+        {
+          "id": "body-s006-w019",
+          "text": "quan",
+          "startMs": 29840,
+          "endMs": 30140,
+          "confidence": 0.798958420753479
+        },
+        {
+          "id": "body-s006-w020",
+          "text": "như",
+          "startMs": 30140,
+          "endMs": 30520,
+          "confidence": 0.9171730875968933
+        },
+        {
+          "id": "body-s006-w021",
+          "text": "thời",
+          "startMs": 30520,
+          "endMs": 30780,
+          "confidence": 0.9922609925270081
+        },
+        {
+          "id": "body-s006-w022",
+          "text": "trang",
+          "startMs": 30780,
+          "endMs": 31080,
+          "confidence": 0.8784669935703278
+        },
+        {
+          "id": "body-s006-w023",
+          "text": "phụ",
+          "startMs": 31080,
+          "endMs": 31340,
+          "confidence": 0.7019832134246826
+        },
+        {
+          "id": "body-s006-w024",
+          "text": "kiện.",
+          "startMs": 31340,
+          "endMs": 31700,
+          "confidence": 0.853281706571579
+        }
+      ]
+    },
+    {
+      "id": "body-s007",
+      "text": "Còn với dịch vụ giá trị cao cần nhiều bối cảnh trước khi quyết định thì không nên áp dụng.",
+      "startMs": 31820,
+      "endMs": 35500,
+      "words": [
+        {
+          "id": "body-s007-w000",
+          "text": "Còn",
+          "startMs": 31820,
+          "endMs": 31980,
+          "confidence": 0.9235270023345947
+        },
+        {
+          "id": "body-s007-w001",
+          "text": "với",
+          "startMs": 31980,
+          "endMs": 32100,
+          "confidence": 0.9694378972053528
+        },
+        {
+          "id": "body-s007-w002",
+          "text": "dịch",
+          "startMs": 32100,
+          "endMs": 32240,
+          "confidence": 0.9313516020774841
+        },
+        {
+          "id": "body-s007-w003",
+          "text": "vụ",
+          "startMs": 32240,
+          "endMs": 32420,
+          "confidence": 0.982368528842926
+        },
+        {
+          "id": "body-s007-w004",
+          "text": "giá",
+          "startMs": 32420,
+          "endMs": 32560,
+          "confidence": 0.9591788649559021
+        },
+        {
+          "id": "body-s007-w005",
+          "text": "trị",
+          "startMs": 32560,
+          "endMs": 32740,
+          "confidence": 0.7299592792987823
+        },
+        {
+          "id": "body-s007-w006",
+          "text": "cao",
+          "startMs": 32740,
+          "endMs": 33040,
+          "confidence": 0.9939318001270294
+        },
+        {
+          "id": "body-s007-w007",
+          "text": "cần",
+          "startMs": 33040,
+          "endMs": 33180,
+          "confidence": 0.8652037382125854
+        },
+        {
+          "id": "body-s007-w008",
+          "text": "nhiều",
+          "startMs": 33180,
+          "endMs": 33380,
+          "confidence": 0.9962608218193054
+        },
+        {
+          "id": "body-s007-w009",
+          "text": "bối",
+          "startMs": 33380,
+          "endMs": 33540,
+          "confidence": 0.8481383323669434
+        },
+        {
+          "id": "body-s007-w010",
+          "text": "cảnh",
+          "startMs": 33540,
+          "endMs": 33740,
+          "confidence": 0.9916336238384247
+        },
+        {
+          "id": "body-s007-w011",
+          "text": "trước",
+          "startMs": 33740,
+          "endMs": 33880,
+          "confidence": 0.9445746541023254
+        },
+        {
+          "id": "body-s007-w012",
+          "text": "khi",
+          "startMs": 33880,
+          "endMs": 34040,
+          "confidence": 0.9992480874061584
+        },
+        {
+          "id": "body-s007-w013",
+          "text": "quyết",
+          "startMs": 34040,
+          "endMs": 34260,
+          "confidence": 0.9841276407241821
+        },
+        {
+          "id": "body-s007-w014",
+          "text": "định",
+          "startMs": 34260,
+          "endMs": 34440,
+          "confidence": 0.9997056722640991
+        },
+        {
+          "id": "body-s007-w015",
+          "text": "thì",
+          "startMs": 34440,
+          "endMs": 34600,
+          "confidence": 0.9820548892021179
+        },
+        {
+          "id": "body-s007-w016",
+          "text": "không",
+          "startMs": 34600,
+          "endMs": 34780,
+          "confidence": 0.9868947267532349
+        },
+        {
+          "id": "body-s007-w017",
+          "text": "nên",
+          "startMs": 34780,
+          "endMs": 34900,
+          "confidence": 0.9574114084243774
+        },
+        {
+          "id": "body-s007-w018",
+          "text": "áp",
+          "startMs": 34900,
+          "endMs": 35100,
+          "confidence": 0.9415483474731445
+        },
+        {
+          "id": "body-s007-w019",
+          "text": "dụng.",
+          "startMs": 35100,
+          "endMs": 35500,
+          "confidence": 0.9888971050580343
+        }
+      ]
+    },
+    {
+      "id": "body-s008",
+      "text": "Nói gòn lại, trang thông thường phục vụ nhiều kỳ chuyển đổi.",
+      "startMs": 35560,
+      "endMs": 38080,
+      "words": [
+        {
+          "id": "body-s008-w000",
+          "text": "Nói",
+          "startMs": 35560,
+          "endMs": 35760,
+          "confidence": 0.9912528991699219
+        },
+        {
+          "id": "body-s008-w001",
+          "text": "gòn",
+          "startMs": 35760,
+          "endMs": 35900,
+          "confidence": 0.734348401427269
+        },
+        {
+          "id": "body-s008-w002",
+          "text": "lại,",
+          "startMs": 35900,
+          "endMs": 36140,
+          "confidence": 0.9573085904121399
+        },
+        {
+          "id": "body-s008-w003",
+          "text": "trang",
+          "startMs": 36200,
+          "endMs": 36340,
+          "confidence": 0.8402683734893799
+        },
+        {
+          "id": "body-s008-w004",
+          "text": "thông",
+          "startMs": 36340,
+          "endMs": 36520,
+          "confidence": 0.9946940839290619
+        },
+        {
+          "id": "body-s008-w005",
+          "text": "thường",
+          "startMs": 36520,
+          "endMs": 36740,
+          "confidence": 0.997673362493515
+        },
+        {
+          "id": "body-s008-w006",
+          "text": "phục",
+          "startMs": 36740,
+          "endMs": 36900,
+          "confidence": 0.986379086971283
+        },
+        {
+          "id": "body-s008-w007",
+          "text": "vụ",
+          "startMs": 36900,
+          "endMs": 37080,
+          "confidence": 0.9995806813240051
+        },
+        {
+          "id": "body-s008-w008",
+          "text": "nhiều",
+          "startMs": 37080,
+          "endMs": 37380,
+          "confidence": 0.940200686454773
+        },
+        {
+          "id": "body-s008-w009",
+          "text": "kỳ",
+          "startMs": 37380,
+          "endMs": 37520,
+          "confidence": 0.7650296290715536
+        },
+        {
+          "id": "body-s008-w010",
+          "text": "chuyển",
+          "startMs": 37520,
+          "endMs": 37760,
+          "confidence": 0.8902967274188995
+        },
+        {
+          "id": "body-s008-w011",
+          "text": "đổi.",
+          "startMs": 37760,
+          "endMs": 38080,
+          "confidence": 0.9394789636135101
+        }
+      ]
+    },
+    {
+      "id": "body-s009",
+      "text": "Còn Ledin Bay Commerce rút ngắn tối đa hành trình từ lúc thấy hoàn cáo đến lúc mua hàng.",
+      "startMs": 38320,
+      "endMs": 43260,
+      "words": [
+        {
+          "id": "body-s009-w000",
+          "text": "Còn",
+          "startMs": 38320,
+          "endMs": 38480,
+          "confidence": 0.9653822183609009
+        },
+        {
+          "id": "body-s009-w001",
+          "text": "Ledin",
+          "startMs": 38480,
+          "endMs": 38820,
+          "confidence": 0.24503502529114485
+        },
+        {
+          "id": "body-s009-w002",
+          "text": "Bay",
+          "startMs": 38820,
+          "endMs": 38960,
+          "confidence": 0.5684147477149963
+        },
+        {
+          "id": "body-s009-w003",
+          "text": "Commerce",
+          "startMs": 38960,
+          "endMs": 39520,
+          "confidence": 0.772293210029602
+        },
+        {
+          "id": "body-s009-w004",
+          "text": "rút",
+          "startMs": 39520,
+          "endMs": 39820,
+          "confidence": 0.8161386847496033
+        },
+        {
+          "id": "body-s009-w005",
+          "text": "ngắn",
+          "startMs": 39820,
+          "endMs": 40120,
+          "confidence": 0.9783882200717926
+        },
+        {
+          "id": "body-s009-w006",
+          "text": "tối",
+          "startMs": 40120,
+          "endMs": 40300,
+          "confidence": 0.9320437014102936
+        },
+        {
+          "id": "body-s009-w007",
+          "text": "đa",
+          "startMs": 40300,
+          "endMs": 40540,
+          "confidence": 0.9903499484062195
+        },
+        {
+          "id": "body-s009-w008",
+          "text": "hành",
+          "startMs": 40540,
+          "endMs": 40820,
+          "confidence": 0.9821532368659973
+        },
+        {
+          "id": "body-s009-w009",
+          "text": "trình",
+          "startMs": 40820,
+          "endMs": 40980,
+          "confidence": 0.9763230979442596
+        },
+        {
+          "id": "body-s009-w010",
+          "text": "từ",
+          "startMs": 40980,
+          "endMs": 41180,
+          "confidence": 0.9761234521865845
+        },
+        {
+          "id": "body-s009-w011",
+          "text": "lúc",
+          "startMs": 41180,
+          "endMs": 41340,
+          "confidence": 0.9902677536010742
+        },
+        {
+          "id": "body-s009-w012",
+          "text": "thấy",
+          "startMs": 41340,
+          "endMs": 41480,
+          "confidence": 0.6678407192230225
+        },
+        {
+          "id": "body-s009-w013",
+          "text": "hoàn",
+          "startMs": 41480,
+          "endMs": 41740,
+          "confidence": 0.3233029469847679
+        },
+        {
+          "id": "body-s009-w014",
+          "text": "cáo",
+          "startMs": 41740,
+          "endMs": 42180,
+          "confidence": 0.8936066031455994
+        },
+        {
+          "id": "body-s009-w015",
+          "text": "đến",
+          "startMs": 42180,
+          "endMs": 42580,
+          "confidence": 0.9879677295684814
+        },
+        {
+          "id": "body-s009-w016",
+          "text": "lúc",
+          "startMs": 42580,
+          "endMs": 42840,
+          "confidence": 0.994360625743866
+        },
+        {
+          "id": "body-s009-w017",
+          "text": "mua",
+          "startMs": 42840,
+          "endMs": 43120,
+          "confidence": 0.9966655671596527
+        },
+        {
+          "id": "body-s009-w018",
+          "text": "hàng.",
+          "startMs": 43120,
+          "endMs": 43260,
+          "confidence": 0.9959489107131958
+        }
+      ]
+    },
+    {
+      "id": "body-s010",
+      "text": "Còn Ledin Bay Commerce rút ngắn tối đa hành trình từ lúc thấy hoàn cáo đến lúc mua hàng.",
+      "startMs": 43380,
+      "endMs": 47420,
+      "words": [
+        {
+          "id": "body-s010-w000",
+          "text": "Còn",
+          "startMs": 43380,
+          "endMs": 43520,
+          "confidence": 0.9728120863437653
+        },
+        {
+          "id": "body-s010-w001",
+          "text": "Ledin",
+          "startMs": 43520,
+          "endMs": 43940,
+          "confidence": 0.9903849363327026
+        },
+        {
+          "id": "body-s010-w002",
+          "text": "Bay",
+          "startMs": 43940,
+          "endMs": 44040,
+          "confidence": 0.9643262028694153
+        },
+        {
+          "id": "body-s010-w003",
+          "text": "Commerce",
+          "startMs": 44040,
+          "endMs": 44480,
+          "confidence": 0.9736353158950806
+        },
+        {
+          "id": "body-s010-w004",
+          "text": "rút",
+          "startMs": 44480,
+          "endMs": 44760,
+          "confidence": 0.9919039607048035
+        },
+        {
+          "id": "body-s010-w005",
+          "text": "ngắn",
+          "startMs": 44760,
+          "endMs": 44960,
+          "confidence": 0.9335485398769379
+        },
+        {
+          "id": "body-s010-w006",
+          "text": "tối",
+          "startMs": 44960,
+          "endMs": 45100,
+          "confidence": 0.9950706958770752
+        },
+        {
+          "id": "body-s010-w007",
+          "text": "đa",
+          "startMs": 45100,
+          "endMs": 45260,
+          "confidence": 0.9974298477172852
+        },
+        {
+          "id": "body-s010-w008",
+          "text": "hành",
+          "startMs": 45260,
+          "endMs": 45460,
+          "confidence": 0.9965154230594635
+        },
+        {
+          "id": "body-s010-w009",
+          "text": "trình",
+          "startMs": 45460,
+          "endMs": 45620,
+          "confidence": 0.9986171722412109
+        },
+        {
+          "id": "body-s010-w010",
+          "text": "từ",
+          "startMs": 45620,
+          "endMs": 45840,
+          "confidence": 0.9921194314956665
+        },
+        {
+          "id": "body-s010-w011",
+          "text": "lúc",
+          "startMs": 45840,
+          "endMs": 46060,
+          "confidence": 0.9992498159408569
+        },
+        {
+          "id": "body-s010-w012",
+          "text": "thấy",
+          "startMs": 46060,
+          "endMs": 46240,
+          "confidence": 0.9978713989257812
+        },
+        {
+          "id": "body-s010-w013",
+          "text": "hoàn",
+          "startMs": 46240,
+          "endMs": 46480,
+          "confidence": 0.9555591642856598
+        },
+        {
+          "id": "body-s010-w014",
+          "text": "cáo",
+          "startMs": 46480,
+          "endMs": 46700,
+          "confidence": 0.996093362569809
+        },
+        {
+          "id": "body-s010-w015",
+          "text": "đến",
+          "startMs": 46700,
+          "endMs": 46820,
+          "confidence": 0.9858325719833374
+        },
+        {
+          "id": "body-s010-w016",
+          "text": "lúc",
+          "startMs": 46820,
+          "endMs": 46980,
+          "confidence": 0.9993572533130646
+        },
+        {
+          "id": "body-s010-w017",
+          "text": "mua",
+          "startMs": 46980,
+          "endMs": 47240,
+          "confidence": 0.997435599565506
+        },
+        {
+          "id": "body-s010-w018",
+          "text": "hàng.",
+          "startMs": 47240,
+          "endMs": 47420,
+          "confidence": 0.9981637597084045
+        }
+      ]
+    }
+  ]
+}

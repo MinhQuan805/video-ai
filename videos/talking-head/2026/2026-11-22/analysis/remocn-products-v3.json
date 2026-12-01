@@ -1,0 +1,44 @@
+[
+  {
+    "component": "chat-gpt",
+    "source": "src/components/remocn/chat-gpt.tsx",
+    "sourceSha256": "dc3095645d3f3d61d37e00ed75789e9c68e68b5af201b6fc93a7570706e814b1",
+    "adaptedPath": "src/remocn-products/chat-gpt.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "ai-answer-sources",
+    "source": "src/components/remocn/ai-answer-sources.tsx",
+    "sourceSha256": "52bb8a55a88bb809b53103106508aaa623151a871323df29643c6e3384d6f0f9",
+    "adaptedPath": "src/remocn-products/ai-answer-sources.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "wireframe-to-final",
+    "source": "src/components/remocn/wireframe-to-final.tsx",
+    "sourceSha256": "ca0590e993f1b47b8a078bd158285191febcd8d830b912c19b4324714618ce00",
+    "adaptedPath": "src/remocn-products/wireframe-to-final.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "rank-climb",
+    "source": "src/components/remocn/rank-climb.tsx",
+    "sourceSha256": "6d4ab6d0d845caecf06917c1135e2a1d94ebd35b60f4473eccfbbb10fd140fd2",
+    "adaptedPath": "src/remocn-products/rank-climb.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "live-dashboard",
+    "source": "src/components/remocn/live-dashboard.tsx",
+    "sourceSha256": "8abbd609ce17ba4af5910d28d7e668215291a1d14b27be3171bd0c4554d7a4bc",
+    "adaptedPath": "src/remocn-products/live-dashboard.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "bento-build",
+    "source": "src/components/remocn/bento-build.tsx",
+    "sourceSha256": "92844513a17fe44eb4ec515427f75d1f3193bb1af7e8640f185329622299043a",
+    "adaptedPath": "src/remocn-products/bento-build.tsx",
+    "completeScene": true
+  }
+]

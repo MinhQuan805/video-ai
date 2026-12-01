@@ -1,0 +1,106 @@
+   0 -    9: Đây là cách
+   9 -   29: AI em xây
+  29 -   45: dựng một bài
+  45 -   69: viết, và đây
+  69 -   84: là cách con
+  84 -   99: người thực sự
+  99 -  112: viết.
+ 117 -  130: Các chuyên gia
+ 130 -  142: tại Đại học
+ 142 -  164: Mary Lane và
+ 164 -  192: Google Diploma vừa
+ 192 -  212: tìm ra thuộc
+ 212 -  231: toán phương tắt
+ 231 -  251: 2 kiểu viết
+ 251 -  266: này với tỷ
+ 266 -  287: lệ chuẩn sát
+ 287 -  313: lên tới 93
+ 313 -  326: %
+ 342 -  366: Giữ liệu từ
+ 366 -  396: hơn 61 .000
+ 396 -  418: tác phẩm cho
+ 418 -  436: thấy sự khác
+ 436 -  452: biệt không đến
+ 452 -  471: từ từ vận
+ 471 -  487: mà nằm ở
+ 487 -  506: tư duy dèn
+ 506 -  515: bài,
+ 526 -  544: có đến 77
+ 544 -  569: % bài viết
+ 569 -  587: từ AI bị
+ 587 -  604: xa đè và
+ 604 -  620: việc giải thích
+ 620 -  650: lan man, cao
+ 650 -  674: hẳn mức 52
+ 674 -  696: % của con
+ 696 -  703: người.
+ 703 -  733: AI luôn sợ
+ 733 -  751: bạn không hiểu
+ 751 -  775: hết ý, thành
+ 775 -  791: ra nó giải
+ 791 -  809: thích tốt tung
+ 809 -  828: tục mọi thứ,
+ 833 -  845: kể cả những
+ 845 -  869: thứ ai nọc
+ 869 -  888: cũng tự ngầm
+ 888 -  899: hiểu được.
+ 903 -  914: Mỗi con cụ
+ 914 -  934: AI cũng để
+ 934 -  957: lại một gió
+ 957 -  985: vân tây riêng,
+ 988 - 1004: ví dụ claw
+1004 - 1024: viết chuyện khá
+1024 - 1049: đều đều, hiểm
+1049 - 1067: khi có cao
+1067 - 1075: chào.
+1082 - 1106: Chét GPT thì
+1106 - 1122: hãy làm dùm
+1122 - 1138: các phân cạnh
+1138 - 1163: trong mơ, còn
+1163 - 1195: Gemini thì mãi
+1195 - 1215: mê tại ngoại
+1215 - 1230: hình nhân vật
+1230 - 1248: mà quên mất
+1248 - 1263: mục tiêu thực
+1263 - 1280: sự của họ.
+1289 - 1304: Bất ngờ hơn
+1304 - 1328: cả, khi nhóm
+1328 - 1344: nghiên cứu thự
+1344 - 1364: xoai sạch cách
+1364 - 1379: dâu vết những
+1379 - 1399: bí AI thông
+1399 - 1406: thường,
+1406 - 1428: tỷ lệ bị
+1428 - 1450: phát hiện vẫn
+1450 - 1469: gần như dự
+1469 - 1493: nguyên, nên là
+1493 - 1511: việc chăm chăm
+1511 - 1528: xoai dấu cách
+1528 - 1547: nối dài chẳng
+1547 - 1563: giúp văn phong
+1563 - 1589: bàn bước AI
+1589 - 1607: đi chúc nào
+1607 - 1613: đâu.
+1625 - 1639: Dù trên nghiên
+1639 - 1661: cứu đó, mình
+1661 - 1675: đã tạo ra
+1675 - 1696: một skill giành
+1696 - 1716: riêng cho claw,
+1727 - 1748: lần tới muốn
+1748 - 1766: claw biết tự
+1766 - 1784: nhiên như người
+1784 - 1803: bàn chỉ việc
+1803 - 1841: gõ thêm emotion
+1841 - 1868: trước yêu cầu.
+1875 - 1886: Công cụ này
+1886 - 1903: sẽ chỉ lại
+1903 - 1922: tận gốc cách
+1922 - 1945: dựng bài chứ
+1945 - 1966: không chỉ sử
+1966 - 1984: câu chữ bên
+1984 - 1996: ngoài.
+2002 - 2015: Mình để sáng
+2015 - 2035: được dẫn ở
+2035 - 2056: Bio cho bạn
+2056 - 2071: nào cần giải
+2071 - 2088: nghiệm thử nhé.

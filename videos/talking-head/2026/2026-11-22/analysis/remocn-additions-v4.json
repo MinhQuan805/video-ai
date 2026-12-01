@@ -1,0 +1,37 @@
+[
+  {
+    "component": "answer-first",
+    "source": "src/components/remocn/answer-first.tsx",
+    "sourceSha256": "c163699daec0c635f4ebfc4c07aa7315217c19278aff6d583d17a94ef70c1b6e",
+    "adaptedPath": "src/remocn-products/answer-first.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "index-list",
+    "source": "src/components/remocn/index-list.tsx",
+    "sourceSha256": "7f19f537d16021dae1f89d52d7138d14d74e076d1460510409d0b0da4338a599",
+    "adaptedPath": "src/remocn-products/index-list.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "column-reflow",
+    "source": "src/components/remocn/column-reflow.tsx",
+    "sourceSha256": "3cd839c7662350bb60eeac2efe8d8396d39c7b2816882e46c967dca16d3935eb",
+    "adaptedPath": "src/remocn-products/column-reflow.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "browser-extension",
+    "source": "src/components/remocn/browser-extension.tsx",
+    "sourceSha256": "101ceeaabd2b698c008a5e3693d7233659697437b8fe96beb0f6b6feb0597808",
+    "adaptedPath": "src/remocn-products/browser-extension.tsx",
+    "completeScene": true
+  },
+  {
+    "component": "table-filter",
+    "source": "src/components/remocn/table-filter.tsx",
+    "sourceSha256": "cb0e09c9fbe51c833dabefea1dc6a11af3c27c5a88f65116dad984ab2f972e68",
+    "adaptedPath": "src/remocn-products/table-filter.tsx",
+    "completeScene": true
+  }
+]

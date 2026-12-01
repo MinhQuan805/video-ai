@@ -1,0 +1,10 @@
+{
+  "localASR": "faster-whisper medium / CPU int8 / measured",
+  "probe": "ffprobe / measured",
+  "audioSignal": "ffmpeg loudnorm / measured",
+  "sourceContactSheet": "OpenCV / raw source only",
+  "fonts": "fonts/Inter.ttf / local",
+  "remocnDocs": "unavailable: DNS and web fetch failed; installed source inspected",
+  "newDependencies": [],
+  "render": "not run; approval gate"
+}
