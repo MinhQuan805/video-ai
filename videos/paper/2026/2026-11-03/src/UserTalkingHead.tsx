@@ -60,7 +60,7 @@ export const UserTalkingHead: React.FC = () => {
         }}
       >
         <Video
-          src={staticFile('videos/paper/03-11-26/user_nobg.webm')}
+          src={staticFile('videos/paper/2026-11-03/user_nobg.webm')}
           muted
           style={{
             width: '100%',

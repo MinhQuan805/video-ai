@@ -267,7 +267,7 @@ export const Scene10_OpenSourceOutro: React.FC = () => {
                   >
                     <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                       <Img
-                        src={staticFile('tech-explainer/2026-11-9/ethan_avatar.png')}
+                        src={staticFile('explainer/2026-11-09/ethan_avatar.png')}
                         style={{
                           width: 28,
                           height: 28,
@@ -421,7 +421,7 @@ export const Scene10_OpenSourceOutro: React.FC = () => {
                     }}
                   >
                     <Img
-                      src={staticFile('tech-explainer/2026-11-9/sellbird_logo.png')}
+                      src={staticFile('explainer/2026-11-09/sellbird_logo.png')}
                       style={{ height: 52, objectFit: 'contain' }}
                     />
                   </div>

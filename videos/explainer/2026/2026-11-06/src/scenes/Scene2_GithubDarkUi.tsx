@@ -136,7 +136,7 @@ export const Scene2_GithubDarkUi: React.FC = () => {
           }}
         >
           <Img
-            src={staticFile('tech-explainer/2026-11-6/assets/github_dark_banner.png')}
+            src={staticFile('explainer/2026-11-06/assets/github_dark_banner.png')}
             style={{
               width: '100%',
               height: 'auto',

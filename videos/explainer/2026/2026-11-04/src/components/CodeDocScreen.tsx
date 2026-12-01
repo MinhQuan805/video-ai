@@ -98,7 +98,7 @@ export const CodeDocScreen: React.FC<CodeDocScreenProps> = ({
           }}
         >
           <Img
-            src={staticFile("tech-explainer/2026-11-04/doc_code_snippet_hd.png")}
+            src={staticFile("explainer/2026-11-04/doc_code_snippet_hd.png")}
             style={{
               width: "100%",
               height: "auto",

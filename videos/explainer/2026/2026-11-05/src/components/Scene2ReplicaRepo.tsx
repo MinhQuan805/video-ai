@@ -110,7 +110,7 @@ export const Scene2ReplicaRepo: React.FC = () => {
         >
           {/* Real README Screenshot Image provided by user */}
           <Img
-            src={staticFile('tech-explainer/2026-11-5/github_replica_readme.png')}
+            src={staticFile('explainer/2026-11-05/github_replica_readme.png')}
             style={{
               width: '100%',
               height: 'auto',

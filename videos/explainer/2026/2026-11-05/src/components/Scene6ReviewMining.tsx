@@ -138,7 +138,7 @@ export const Scene6ReviewMining: React.FC = () => {
             }}
           >
             <Img
-              src={staticFile('tech-explainer/2026-11-5/calendly_reviews_store_2.png')}
+              src={staticFile('explainer/2026-11-05/calendly_reviews_store_2.png')}
               style={{
                 width: '100%',
                 height: 'auto',
@@ -314,7 +314,7 @@ export const Scene6ReviewMining: React.FC = () => {
             }}
           >
             <Img
-              src={staticFile('tech-explainer/2026-11-5/reddit_calendly_complaint.png')}
+              src={staticFile('explainer/2026-11-05/reddit_calendly_complaint.png')}
               style={{
                 width: '100%',
                 height: 'auto',

@@ -1,0 +1,92 @@
+{
+  "visual_system": "paper",
+  "fps": 30,
+  "durationMs": 57701,
+  "totalFrames": 1731,
+  "phase1Scope": [
+    "scene-01-hook",
+    "scene-02-payoff"
+  ],
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "from": 0,
+      "to": 115,
+      "startMs": 0,
+      "endMs": 3840,
+      "mode": "split",
+      "phase": 1,
+      "status": "implemented"
+    },
+    {
+      "id": "scene-02-payoff",
+      "from": 115,
+      "to": 232,
+      "startMs": 3840,
+      "endMs": 7720,
+      "mode": "fullscreen",
+      "phase": 1,
+      "status": "implemented"
+    },
+    {
+      "id": "scene-03-project01",
+      "from": 232,
+      "to": 472,
+      "startMs": 7720,
+      "endMs": 15740,
+      "mode": "split",
+      "phase": 2,
+      "status": "implemented"
+    },
+    {
+      "id": "scene-04-project02",
+      "from": 472,
+      "to": 794,
+      "startMs": 15740,
+      "endMs": 26460,
+      "mode": "split-full-split",
+      "phase": 2,
+      "status": "implemented"
+    },
+    {
+      "id": "scene-05-project03",
+      "from": 794,
+      "to": 1007,
+      "startMs": 26460,
+      "endMs": 33560,
+      "mode": "full-split",
+      "phase": 2,
+      "status": "implemented"
+    },
+    {
+      "id": "scene-06-project04",
+      "from": 1007,
+      "to": 1226,
+      "startMs": 33560,
+      "endMs": 40860,
+      "mode": "split-full",
+      "phase": 3,
+      "status": "implemented"
+    },
+    {
+      "id": "scene-07-project05",
+      "from": 1226,
+      "to": 1610,
+      "startMs": 40860,
+      "endMs": 53660,
+      "mode": "full-split",
+      "phase": 3,
+      "status": "implemented"
+    },
+    {
+      "id": "scene-08-outro",
+      "from": 1610,
+      "to": 1731,
+      "startMs": 53660,
+      "endMs": 57701,
+      "mode": "fullscreen",
+      "phase": 3,
+      "status": "implemented"
+    }
+  ]
+}

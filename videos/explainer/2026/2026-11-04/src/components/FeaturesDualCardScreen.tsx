@@ -58,7 +58,7 @@ return (
           }}
         >
           <Img
-            src={staticFile("tech-explainer/2026-11-04/feature_scrape.jpg")}
+            src={staticFile("explainer/2026-11-04/feature_scrape.jpg")}
             style={{
               width: "100%",
               height: "auto",
@@ -81,7 +81,7 @@ return (
           }}
         >
           <Img
-            src={staticFile("tech-explainer/2026-11-04/feature_extract.jpg")}
+            src={staticFile("explainer/2026-11-04/feature_extract.jpg")}
             style={{
               width: "100%",
               height: "auto",

@@ -43,7 +43,7 @@ export const GithubReadmeTableScreen: React.FC = () => {
         }}
       >
         <Img
-          src={staticFile("tech-explainer/2026-11-04/github_table_clean.png")}
+          src={staticFile("explainer/2026-11-04/github_table_clean.png")}
           style={{
             width: "100%",
             height: "auto",

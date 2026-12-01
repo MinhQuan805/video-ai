@@ -28,7 +28,7 @@ export const UserTalkingHead: React.FC<UserTalkingHeadProps> = ({ fullScreen = f
         }}
       >
         <OffthreadVideo
-          src={staticFile('tech-explainer/2026-11-5/user_nobg.webm')}
+          src={staticFile('explainer/2026-11-05/user_nobg.webm')}
           transparent
           muted
           style={{
@@ -85,7 +85,7 @@ export const UserTalkingHead: React.FC<UserTalkingHeadProps> = ({ fullScreen = f
         }}
       >
         <OffthreadVideo
-          src={staticFile('tech-explainer/2026-11-5/user_nobg.webm')}
+          src={staticFile('explainer/2026-11-05/user_nobg.webm')}
           transparent
           muted
           style={{

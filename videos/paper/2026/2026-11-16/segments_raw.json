@@ -1,0 +1,2239 @@
+[
+  {
+    "id": "seg_00",
+    "start": 0.0,
+    "end": 3.74,
+    "start_frame": 0,
+    "end_frame": 112,
+    "text": "Đây là cách AI em xây dựng một bài viết, và đây là cách con người thực sự viết.",
+    "words": [
+      {
+        "text": "Đây",
+        "start": 0.0,
+        "end": 0.14,
+        "start_frame": 0,
+        "end_frame": 4
+      },
+      {
+        "text": "là",
+        "start": 0.14,
+        "end": 0.16,
+        "start_frame": 4,
+        "end_frame": 5
+      },
+      {
+        "text": "cách",
+        "start": 0.16,
+        "end": 0.3,
+        "start_frame": 5,
+        "end_frame": 9
+      },
+      {
+        "text": "AI",
+        "start": 0.3,
+        "end": 0.58,
+        "start_frame": 9,
+        "end_frame": 17
+      },
+      {
+        "text": "em",
+        "start": 0.58,
+        "end": 0.78,
+        "start_frame": 17,
+        "end_frame": 23
+      },
+      {
+        "text": "xây",
+        "start": 0.78,
+        "end": 0.98,
+        "start_frame": 23,
+        "end_frame": 29
+      },
+      {
+        "text": "dựng",
+        "start": 0.98,
+        "end": 1.18,
+        "start_frame": 29,
+        "end_frame": 35
+      },
+      {
+        "text": "một",
+        "start": 1.18,
+        "end": 1.34,
+        "start_frame": 35,
+        "end_frame": 40
+      },
+      {
+        "text": "bài",
+        "start": 1.34,
+        "end": 1.5,
+        "start_frame": 40,
+        "end_frame": 45
+      },
+      {
+        "text": "viết,",
+        "start": 1.5,
+        "end": 1.78,
+        "start_frame": 45,
+        "end_frame": 53
+      },
+      {
+        "text": "và",
+        "start": 2.06,
+        "end": 2.14,
+        "start_frame": 62,
+        "end_frame": 64
+      },
+      {
+        "text": "đây",
+        "start": 2.14,
+        "end": 2.3,
+        "start_frame": 64,
+        "end_frame": 69
+      },
+      {
+        "text": "là",
+        "start": 2.3,
+        "end": 2.48,
+        "start_frame": 69,
+        "end_frame": 74
+      },
+      {
+        "text": "cách",
+        "start": 2.48,
+        "end": 2.62,
+        "start_frame": 74,
+        "end_frame": 79
+      },
+      {
+        "text": "con",
+        "start": 2.62,
+        "end": 2.8,
+        "start_frame": 79,
+        "end_frame": 84
+      },
+      {
+        "text": "người",
+        "start": 2.8,
+        "end": 2.94,
+        "start_frame": 84,
+        "end_frame": 88
+      },
+      {
+        "text": "thực",
+        "start": 2.94,
+        "end": 3.08,
+        "start_frame": 88,
+        "end_frame": 92
+      },
+      {
+        "text": "sự",
+        "start": 3.08,
+        "end": 3.3,
+        "start_frame": 92,
+        "end_frame": 99
+      },
+      {
+        "text": "viết.",
+        "start": 3.3,
+        "end": 3.74,
+        "start_frame": 99,
+        "end_frame": 112
+      }
+    ]
+  },
+  {
+    "id": "seg_01",
+    "start": 3.9,
+    "end": 10.88,
+    "start_frame": 117,
+    "end_frame": 326,
+    "text": "Các chuyên gia tại Đại học Mary Lane và Google Diploma vừa tìm ra thuộc toán phương tắt 2 kiểu viết này với tỷ lệ chuẩn sát lên tới 93%",
+    "words": [
+      {
+        "text": "Các",
+        "start": 3.9,
+        "end": 4.0,
+        "start_frame": 117,
+        "end_frame": 120
+      },
+      {
+        "text": "chuyên",
+        "start": 4.0,
+        "end": 4.22,
+        "start_frame": 120,
+        "end_frame": 127
+      },
+      {
+        "text": "gia",
+        "start": 4.22,
+        "end": 4.32,
+        "start_frame": 127,
+        "end_frame": 130
+      },
+      {
+        "text": "tại",
+        "start": 4.32,
+        "end": 4.44,
+        "start_frame": 130,
+        "end_frame": 133
+      },
+      {
+        "text": "Đại",
+        "start": 4.44,
+        "end": 4.58,
+        "start_frame": 133,
+        "end_frame": 137
+      },
+      {
+        "text": "học",
+        "start": 4.58,
+        "end": 4.72,
+        "start_frame": 137,
+        "end_frame": 142
+      },
+      {
+        "text": "Mary",
+        "start": 4.72,
+        "end": 5.0,
+        "start_frame": 142,
+        "end_frame": 150
+      },
+      {
+        "text": "Lane",
+        "start": 5.0,
+        "end": 5.3,
+        "start_frame": 150,
+        "end_frame": 159
+      },
+      {
+        "text": "và",
+        "start": 5.3,
+        "end": 5.48,
+        "start_frame": 159,
+        "end_frame": 164
+      },
+      {
+        "text": "Google",
+        "start": 5.48,
+        "end": 5.7,
+        "start_frame": 164,
+        "end_frame": 171
+      },
+      {
+        "text": "Diploma",
+        "start": 5.7,
+        "end": 6.22,
+        "start_frame": 171,
+        "end_frame": 187
+      },
+      {
+        "text": "vừa",
+        "start": 6.22,
+        "end": 6.4,
+        "start_frame": 187,
+        "end_frame": 192
+      },
+      {
+        "text": "tìm",
+        "start": 6.4,
+        "end": 6.66,
+        "start_frame": 192,
+        "end_frame": 200
+      },
+      {
+        "text": "ra",
+        "start": 6.66,
+        "end": 6.8,
+        "start_frame": 200,
+        "end_frame": 204
+      },
+      {
+        "text": "thuộc",
+        "start": 6.8,
+        "end": 7.06,
+        "start_frame": 204,
+        "end_frame": 212
+      },
+      {
+        "text": "toán",
+        "start": 7.06,
+        "end": 7.28,
+        "start_frame": 212,
+        "end_frame": 218
+      },
+      {
+        "text": "phương",
+        "start": 7.28,
+        "end": 7.46,
+        "start_frame": 218,
+        "end_frame": 224
+      },
+      {
+        "text": "tắt",
+        "start": 7.46,
+        "end": 7.7,
+        "start_frame": 224,
+        "end_frame": 231
+      },
+      {
+        "text": "2",
+        "start": 7.7,
+        "end": 7.96,
+        "start_frame": 231,
+        "end_frame": 239
+      },
+      {
+        "text": "kiểu",
+        "start": 7.96,
+        "end": 8.18,
+        "start_frame": 239,
+        "end_frame": 245
+      },
+      {
+        "text": "viết",
+        "start": 8.18,
+        "end": 8.36,
+        "start_frame": 245,
+        "end_frame": 251
+      },
+      {
+        "text": "này",
+        "start": 8.36,
+        "end": 8.52,
+        "start_frame": 251,
+        "end_frame": 256
+      },
+      {
+        "text": "với",
+        "start": 8.52,
+        "end": 8.66,
+        "start_frame": 256,
+        "end_frame": 260
+      },
+      {
+        "text": "tỷ",
+        "start": 8.66,
+        "end": 8.86,
+        "start_frame": 260,
+        "end_frame": 266
+      },
+      {
+        "text": "lệ",
+        "start": 8.86,
+        "end": 9.06,
+        "start_frame": 266,
+        "end_frame": 272
+      },
+      {
+        "text": "chuẩn",
+        "start": 9.06,
+        "end": 9.28,
+        "start_frame": 272,
+        "end_frame": 278
+      },
+      {
+        "text": "sát",
+        "start": 9.28,
+        "end": 9.56,
+        "start_frame": 278,
+        "end_frame": 287
+      },
+      {
+        "text": "lên",
+        "start": 9.56,
+        "end": 9.78,
+        "start_frame": 287,
+        "end_frame": 293
+      },
+      {
+        "text": "tới",
+        "start": 9.78,
+        "end": 9.96,
+        "start_frame": 293,
+        "end_frame": 299
+      },
+      {
+        "text": "93",
+        "start": 9.96,
+        "end": 10.44,
+        "start_frame": 299,
+        "end_frame": 313
+      },
+      {
+        "text": "%",
+        "start": 10.44,
+        "end": 10.88,
+        "start_frame": 313,
+        "end_frame": 326
+      }
+    ]
+  },
+  {
+    "id": "seg_02",
+    "start": 11.4,
+    "end": 17.16,
+    "start_frame": 342,
+    "end_frame": 515,
+    "text": "Giữ liệu từ hơn 61.000 tác phẩm cho thấy sự khác biệt không đến từ từ vận mà nằm ở tư duy dèn bài,",
+    "words": [
+      {
+        "text": "Giữ",
+        "start": 11.4,
+        "end": 11.8,
+        "start_frame": 342,
+        "end_frame": 354
+      },
+      {
+        "text": "liệu",
+        "start": 11.8,
+        "end": 12.06,
+        "start_frame": 354,
+        "end_frame": 362
+      },
+      {
+        "text": "từ",
+        "start": 12.06,
+        "end": 12.2,
+        "start_frame": 362,
+        "end_frame": 366
+      },
+      {
+        "text": "hơn",
+        "start": 12.2,
+        "end": 12.4,
+        "start_frame": 366,
+        "end_frame": 372
+      },
+      {
+        "text": "61",
+        "start": 12.4,
+        "end": 12.76,
+        "start_frame": 372,
+        "end_frame": 383
+      },
+      {
+        "text": ".000",
+        "start": 12.76,
+        "end": 13.2,
+        "start_frame": 383,
+        "end_frame": 396
+      },
+      {
+        "text": "tác",
+        "start": 13.2,
+        "end": 13.52,
+        "start_frame": 396,
+        "end_frame": 406
+      },
+      {
+        "text": "phẩm",
+        "start": 13.52,
+        "end": 13.8,
+        "start_frame": 406,
+        "end_frame": 414
+      },
+      {
+        "text": "cho",
+        "start": 13.8,
+        "end": 13.94,
+        "start_frame": 414,
+        "end_frame": 418
+      },
+      {
+        "text": "thấy",
+        "start": 13.94,
+        "end": 14.18,
+        "start_frame": 418,
+        "end_frame": 425
+      },
+      {
+        "text": "sự",
+        "start": 14.18,
+        "end": 14.36,
+        "start_frame": 425,
+        "end_frame": 431
+      },
+      {
+        "text": "khác",
+        "start": 14.36,
+        "end": 14.54,
+        "start_frame": 431,
+        "end_frame": 436
+      },
+      {
+        "text": "biệt",
+        "start": 14.54,
+        "end": 14.76,
+        "start_frame": 436,
+        "end_frame": 443
+      },
+      {
+        "text": "không",
+        "start": 14.76,
+        "end": 14.92,
+        "start_frame": 443,
+        "end_frame": 448
+      },
+      {
+        "text": "đến",
+        "start": 14.92,
+        "end": 15.06,
+        "start_frame": 448,
+        "end_frame": 452
+      },
+      {
+        "text": "từ",
+        "start": 15.06,
+        "end": 15.3,
+        "start_frame": 452,
+        "end_frame": 459
+      },
+      {
+        "text": "từ",
+        "start": 15.3,
+        "end": 15.44,
+        "start_frame": 459,
+        "end_frame": 463
+      },
+      {
+        "text": "vận",
+        "start": 15.44,
+        "end": 15.7,
+        "start_frame": 463,
+        "end_frame": 471
+      },
+      {
+        "text": "mà",
+        "start": 15.7,
+        "end": 15.88,
+        "start_frame": 471,
+        "end_frame": 476
+      },
+      {
+        "text": "nằm",
+        "start": 15.88,
+        "end": 16.06,
+        "start_frame": 476,
+        "end_frame": 482
+      },
+      {
+        "text": "ở",
+        "start": 16.06,
+        "end": 16.22,
+        "start_frame": 482,
+        "end_frame": 487
+      },
+      {
+        "text": "tư",
+        "start": 16.22,
+        "end": 16.38,
+        "start_frame": 487,
+        "end_frame": 491
+      },
+      {
+        "text": "duy",
+        "start": 16.38,
+        "end": 16.6,
+        "start_frame": 491,
+        "end_frame": 498
+      },
+      {
+        "text": "dèn",
+        "start": 16.6,
+        "end": 16.86,
+        "start_frame": 498,
+        "end_frame": 506
+      },
+      {
+        "text": "bài,",
+        "start": 16.86,
+        "end": 17.16,
+        "start_frame": 506,
+        "end_frame": 515
+      }
+    ]
+  },
+  {
+    "id": "seg_03",
+    "start": 17.52,
+    "end": 23.44,
+    "start_frame": 526,
+    "end_frame": 703,
+    "text": "có đến 77% bài viết từ AI bị xa đè và việc giải thích lan man, cao hẳn mức 52% của con người.",
+    "words": [
+      {
+        "text": "có",
+        "start": 17.52,
+        "end": 17.62,
+        "start_frame": 526,
+        "end_frame": 529
+      },
+      {
+        "text": "đến",
+        "start": 17.62,
+        "end": 17.76,
+        "start_frame": 529,
+        "end_frame": 533
+      },
+      {
+        "text": "77",
+        "start": 17.76,
+        "end": 18.14,
+        "start_frame": 533,
+        "end_frame": 544
+      },
+      {
+        "text": "%",
+        "start": 18.14,
+        "end": 18.54,
+        "start_frame": 544,
+        "end_frame": 556
+      },
+      {
+        "text": "bài",
+        "start": 18.54,
+        "end": 18.76,
+        "start_frame": 556,
+        "end_frame": 563
+      },
+      {
+        "text": "viết",
+        "start": 18.76,
+        "end": 18.96,
+        "start_frame": 563,
+        "end_frame": 569
+      },
+      {
+        "text": "từ",
+        "start": 18.96,
+        "end": 19.08,
+        "start_frame": 569,
+        "end_frame": 572
+      },
+      {
+        "text": "AI",
+        "start": 19.08,
+        "end": 19.38,
+        "start_frame": 572,
+        "end_frame": 581
+      },
+      {
+        "text": "bị",
+        "start": 19.38,
+        "end": 19.56,
+        "start_frame": 581,
+        "end_frame": 587
+      },
+      {
+        "text": "xa",
+        "start": 19.56,
+        "end": 19.78,
+        "start_frame": 587,
+        "end_frame": 593
+      },
+      {
+        "text": "đè",
+        "start": 19.78,
+        "end": 19.96,
+        "start_frame": 593,
+        "end_frame": 599
+      },
+      {
+        "text": "và",
+        "start": 19.96,
+        "end": 20.12,
+        "start_frame": 599,
+        "end_frame": 604
+      },
+      {
+        "text": "việc",
+        "start": 20.12,
+        "end": 20.28,
+        "start_frame": 604,
+        "end_frame": 608
+      },
+      {
+        "text": "giải",
+        "start": 20.28,
+        "end": 20.48,
+        "start_frame": 608,
+        "end_frame": 614
+      },
+      {
+        "text": "thích",
+        "start": 20.48,
+        "end": 20.66,
+        "start_frame": 614,
+        "end_frame": 620
+      },
+      {
+        "text": "lan",
+        "start": 20.66,
+        "end": 20.86,
+        "start_frame": 620,
+        "end_frame": 626
+      },
+      {
+        "text": "man,",
+        "start": 20.86,
+        "end": 21.06,
+        "start_frame": 626,
+        "end_frame": 632
+      },
+      {
+        "text": "cao",
+        "start": 21.4,
+        "end": 21.66,
+        "start_frame": 642,
+        "end_frame": 650
+      },
+      {
+        "text": "hẳn",
+        "start": 21.66,
+        "end": 21.92,
+        "start_frame": 650,
+        "end_frame": 658
+      },
+      {
+        "text": "mức",
+        "start": 21.92,
+        "end": 22.1,
+        "start_frame": 658,
+        "end_frame": 663
+      },
+      {
+        "text": "52",
+        "start": 22.1,
+        "end": 22.48,
+        "start_frame": 663,
+        "end_frame": 674
+      },
+      {
+        "text": "%",
+        "start": 22.48,
+        "end": 22.8,
+        "start_frame": 674,
+        "end_frame": 684
+      },
+      {
+        "text": "của",
+        "start": 22.8,
+        "end": 22.98,
+        "start_frame": 684,
+        "end_frame": 689
+      },
+      {
+        "text": "con",
+        "start": 22.98,
+        "end": 23.2,
+        "start_frame": 689,
+        "end_frame": 696
+      },
+      {
+        "text": "người.",
+        "start": 23.2,
+        "end": 23.44,
+        "start_frame": 696,
+        "end_frame": 703
+      }
+    ]
+  },
+  {
+    "id": "seg_04",
+    "start": 23.44,
+    "end": 27.6,
+    "start_frame": 703,
+    "end_frame": 828,
+    "text": "AI luôn sợ bạn không hiểu hết ý, thành ra nó giải thích tốt tung tục mọi thứ,",
+    "words": [
+      {
+        "text": "AI",
+        "start": 23.44,
+        "end": 23.96,
+        "start_frame": 703,
+        "end_frame": 719
+      },
+      {
+        "text": "luôn",
+        "start": 23.96,
+        "end": 24.18,
+        "start_frame": 719,
+        "end_frame": 725
+      },
+      {
+        "text": "sợ",
+        "start": 24.18,
+        "end": 24.44,
+        "start_frame": 725,
+        "end_frame": 733
+      },
+      {
+        "text": "bạn",
+        "start": 24.44,
+        "end": 24.62,
+        "start_frame": 733,
+        "end_frame": 739
+      },
+      {
+        "text": "không",
+        "start": 24.62,
+        "end": 24.8,
+        "start_frame": 739,
+        "end_frame": 744
+      },
+      {
+        "text": "hiểu",
+        "start": 24.8,
+        "end": 25.04,
+        "start_frame": 744,
+        "end_frame": 751
+      },
+      {
+        "text": "hết",
+        "start": 25.04,
+        "end": 25.18,
+        "start_frame": 751,
+        "end_frame": 755
+      },
+      {
+        "text": "ý,",
+        "start": 25.18,
+        "end": 25.42,
+        "start_frame": 755,
+        "end_frame": 763
+      },
+      {
+        "text": "thành",
+        "start": 25.76,
+        "end": 25.84,
+        "start_frame": 773,
+        "end_frame": 775
+      },
+      {
+        "text": "ra",
+        "start": 25.84,
+        "end": 26.04,
+        "start_frame": 775,
+        "end_frame": 781
+      },
+      {
+        "text": "nó",
+        "start": 26.04,
+        "end": 26.2,
+        "start_frame": 781,
+        "end_frame": 786
+      },
+      {
+        "text": "giải",
+        "start": 26.2,
+        "end": 26.36,
+        "start_frame": 786,
+        "end_frame": 791
+      },
+      {
+        "text": "thích",
+        "start": 26.36,
+        "end": 26.62,
+        "start_frame": 791,
+        "end_frame": 799
+      },
+      {
+        "text": "tốt",
+        "start": 26.62,
+        "end": 26.78,
+        "start_frame": 799,
+        "end_frame": 803
+      },
+      {
+        "text": "tung",
+        "start": 26.78,
+        "end": 26.98,
+        "start_frame": 803,
+        "end_frame": 809
+      },
+      {
+        "text": "tục",
+        "start": 26.98,
+        "end": 27.16,
+        "start_frame": 809,
+        "end_frame": 815
+      },
+      {
+        "text": "mọi",
+        "start": 27.16,
+        "end": 27.38,
+        "start_frame": 815,
+        "end_frame": 821
+      },
+      {
+        "text": "thứ,",
+        "start": 27.38,
+        "end": 27.6,
+        "start_frame": 821,
+        "end_frame": 828
+      }
+    ]
+  },
+  {
+    "id": "seg_05",
+    "start": 27.76,
+    "end": 29.98,
+    "start_frame": 833,
+    "end_frame": 899,
+    "text": "kể cả những thứ ai nọc cũng tự ngầm hiểu được.",
+    "words": [
+      {
+        "text": "kể",
+        "start": 27.76,
+        "end": 27.88,
+        "start_frame": 833,
+        "end_frame": 836
+      },
+      {
+        "text": "cả",
+        "start": 27.88,
+        "end": 28.04,
+        "start_frame": 836,
+        "end_frame": 841
+      },
+      {
+        "text": "những",
+        "start": 28.04,
+        "end": 28.18,
+        "start_frame": 841,
+        "end_frame": 845
+      },
+      {
+        "text": "thứ",
+        "start": 28.18,
+        "end": 28.4,
+        "start_frame": 845,
+        "end_frame": 852
+      },
+      {
+        "text": "ai",
+        "start": 28.4,
+        "end": 28.74,
+        "start_frame": 852,
+        "end_frame": 862
+      },
+      {
+        "text": "nọc",
+        "start": 28.74,
+        "end": 28.98,
+        "start_frame": 862,
+        "end_frame": 869
+      },
+      {
+        "text": "cũng",
+        "start": 28.98,
+        "end": 29.16,
+        "start_frame": 869,
+        "end_frame": 875
+      },
+      {
+        "text": "tự",
+        "start": 29.16,
+        "end": 29.36,
+        "start_frame": 875,
+        "end_frame": 881
+      },
+      {
+        "text": "ngầm",
+        "start": 29.36,
+        "end": 29.6,
+        "start_frame": 881,
+        "end_frame": 888
+      },
+      {
+        "text": "hiểu",
+        "start": 29.6,
+        "end": 29.82,
+        "start_frame": 888,
+        "end_frame": 895
+      },
+      {
+        "text": "được.",
+        "start": 29.82,
+        "end": 29.98,
+        "start_frame": 895,
+        "end_frame": 899
+      }
+    ]
+  },
+  {
+    "id": "seg_06",
+    "start": 30.1,
+    "end": 35.82,
+    "start_frame": 903,
+    "end_frame": 1075,
+    "text": "Mỗi con cụ AI cũng để lại một gió vân tây riêng, ví dụ claw viết chuyện khá đều đều, hiểm khi có cao chào.",
+    "words": [
+      {
+        "text": "Mỗi",
+        "start": 30.1,
+        "end": 30.2,
+        "start_frame": 903,
+        "end_frame": 906
+      },
+      {
+        "text": "con",
+        "start": 30.2,
+        "end": 30.32,
+        "start_frame": 906,
+        "end_frame": 910
+      },
+      {
+        "text": "cụ",
+        "start": 30.32,
+        "end": 30.48,
+        "start_frame": 910,
+        "end_frame": 914
+      },
+      {
+        "text": "AI",
+        "start": 30.48,
+        "end": 30.72,
+        "start_frame": 914,
+        "end_frame": 922
+      },
+      {
+        "text": "cũng",
+        "start": 30.72,
+        "end": 31.0,
+        "start_frame": 922,
+        "end_frame": 930
+      },
+      {
+        "text": "để",
+        "start": 31.0,
+        "end": 31.14,
+        "start_frame": 930,
+        "end_frame": 934
+      },
+      {
+        "text": "lại",
+        "start": 31.14,
+        "end": 31.36,
+        "start_frame": 934,
+        "end_frame": 941
+      },
+      {
+        "text": "một",
+        "start": 31.36,
+        "end": 31.56,
+        "start_frame": 941,
+        "end_frame": 947
+      },
+      {
+        "text": "gió",
+        "start": 31.56,
+        "end": 31.9,
+        "start_frame": 947,
+        "end_frame": 957
+      },
+      {
+        "text": "vân",
+        "start": 31.9,
+        "end": 32.08,
+        "start_frame": 957,
+        "end_frame": 962
+      },
+      {
+        "text": "tây",
+        "start": 32.08,
+        "end": 32.3,
+        "start_frame": 962,
+        "end_frame": 969
+      },
+      {
+        "text": "riêng,",
+        "start": 32.3,
+        "end": 32.82,
+        "start_frame": 969,
+        "end_frame": 985
+      },
+      {
+        "text": "ví",
+        "start": 32.92,
+        "end": 33.02,
+        "start_frame": 988,
+        "end_frame": 991
+      },
+      {
+        "text": "dụ",
+        "start": 33.02,
+        "end": 33.16,
+        "start_frame": 991,
+        "end_frame": 995
+      },
+      {
+        "text": "claw",
+        "start": 33.16,
+        "end": 33.46,
+        "start_frame": 995,
+        "end_frame": 1004
+      },
+      {
+        "text": "viết",
+        "start": 33.46,
+        "end": 33.76,
+        "start_frame": 1004,
+        "end_frame": 1013
+      },
+      {
+        "text": "chuyện",
+        "start": 33.76,
+        "end": 33.96,
+        "start_frame": 1013,
+        "end_frame": 1019
+      },
+      {
+        "text": "khá",
+        "start": 33.96,
+        "end": 34.14,
+        "start_frame": 1019,
+        "end_frame": 1024
+      },
+      {
+        "text": "đều",
+        "start": 34.14,
+        "end": 34.32,
+        "start_frame": 1024,
+        "end_frame": 1030
+      },
+      {
+        "text": "đều,",
+        "start": 34.32,
+        "end": 34.56,
+        "start_frame": 1030,
+        "end_frame": 1037
+      },
+      {
+        "text": "hiểm",
+        "start": 34.82,
+        "end": 34.96,
+        "start_frame": 1045,
+        "end_frame": 1049
+      },
+      {
+        "text": "khi",
+        "start": 34.96,
+        "end": 35.14,
+        "start_frame": 1049,
+        "end_frame": 1054
+      },
+      {
+        "text": "có",
+        "start": 35.14,
+        "end": 35.3,
+        "start_frame": 1054,
+        "end_frame": 1059
+      },
+      {
+        "text": "cao",
+        "start": 35.3,
+        "end": 35.58,
+        "start_frame": 1059,
+        "end_frame": 1067
+      },
+      {
+        "text": "chào.",
+        "start": 35.58,
+        "end": 35.82,
+        "start_frame": 1067,
+        "end_frame": 1075
+      }
+    ]
+  },
+  {
+    "id": "seg_07",
+    "start": 36.06,
+    "end": 42.66,
+    "start_frame": 1082,
+    "end_frame": 1280,
+    "text": "Chét GPT thì hãy làm dùm các phân cạnh trong mơ, còn Gemini thì mãi mê tại ngoại hình nhân vật mà quên mất mục tiêu thực sự của họ.",
+    "words": [
+      {
+        "text": "Chét",
+        "start": 36.06,
+        "end": 36.26,
+        "start_frame": 1082,
+        "end_frame": 1088
+      },
+      {
+        "text": "GPT",
+        "start": 36.26,
+        "end": 36.76,
+        "start_frame": 1088,
+        "end_frame": 1103
+      },
+      {
+        "text": "thì",
+        "start": 36.76,
+        "end": 36.86,
+        "start_frame": 1103,
+        "end_frame": 1106
+      },
+      {
+        "text": "hãy",
+        "start": 36.86,
+        "end": 36.98,
+        "start_frame": 1106,
+        "end_frame": 1109
+      },
+      {
+        "text": "làm",
+        "start": 36.98,
+        "end": 37.2,
+        "start_frame": 1109,
+        "end_frame": 1116
+      },
+      {
+        "text": "dùm",
+        "start": 37.2,
+        "end": 37.4,
+        "start_frame": 1116,
+        "end_frame": 1122
+      },
+      {
+        "text": "các",
+        "start": 37.4,
+        "end": 37.52,
+        "start_frame": 1122,
+        "end_frame": 1126
+      },
+      {
+        "text": "phân",
+        "start": 37.52,
+        "end": 37.74,
+        "start_frame": 1126,
+        "end_frame": 1132
+      },
+      {
+        "text": "cạnh",
+        "start": 37.74,
+        "end": 37.92,
+        "start_frame": 1132,
+        "end_frame": 1138
+      },
+      {
+        "text": "trong",
+        "start": 37.92,
+        "end": 38.14,
+        "start_frame": 1138,
+        "end_frame": 1144
+      },
+      {
+        "text": "mơ,",
+        "start": 38.14,
+        "end": 38.44,
+        "start_frame": 1144,
+        "end_frame": 1153
+      },
+      {
+        "text": "còn",
+        "start": 38.66,
+        "end": 38.78,
+        "start_frame": 1160,
+        "end_frame": 1163
+      },
+      {
+        "text": "Gemini",
+        "start": 38.78,
+        "end": 39.22,
+        "start_frame": 1163,
+        "end_frame": 1177
+      },
+      {
+        "text": "thì",
+        "start": 39.22,
+        "end": 39.52,
+        "start_frame": 1177,
+        "end_frame": 1186
+      },
+      {
+        "text": "mãi",
+        "start": 39.52,
+        "end": 39.82,
+        "start_frame": 1186,
+        "end_frame": 1195
+      },
+      {
+        "text": "mê",
+        "start": 39.82,
+        "end": 39.96,
+        "start_frame": 1195,
+        "end_frame": 1199
+      },
+      {
+        "text": "tại",
+        "start": 39.96,
+        "end": 40.18,
+        "start_frame": 1199,
+        "end_frame": 1205
+      },
+      {
+        "text": "ngoại",
+        "start": 40.18,
+        "end": 40.5,
+        "start_frame": 1205,
+        "end_frame": 1215
+      },
+      {
+        "text": "hình",
+        "start": 40.5,
+        "end": 40.64,
+        "start_frame": 1215,
+        "end_frame": 1219
+      },
+      {
+        "text": "nhân",
+        "start": 40.64,
+        "end": 40.82,
+        "start_frame": 1219,
+        "end_frame": 1225
+      },
+      {
+        "text": "vật",
+        "start": 40.82,
+        "end": 41.0,
+        "start_frame": 1225,
+        "end_frame": 1230
+      },
+      {
+        "text": "mà",
+        "start": 41.0,
+        "end": 41.16,
+        "start_frame": 1230,
+        "end_frame": 1235
+      },
+      {
+        "text": "quên",
+        "start": 41.16,
+        "end": 41.38,
+        "start_frame": 1235,
+        "end_frame": 1241
+      },
+      {
+        "text": "mất",
+        "start": 41.38,
+        "end": 41.6,
+        "start_frame": 1241,
+        "end_frame": 1248
+      },
+      {
+        "text": "mục",
+        "start": 41.6,
+        "end": 41.8,
+        "start_frame": 1248,
+        "end_frame": 1254
+      },
+      {
+        "text": "tiêu",
+        "start": 41.8,
+        "end": 42.0,
+        "start_frame": 1254,
+        "end_frame": 1260
+      },
+      {
+        "text": "thực",
+        "start": 42.0,
+        "end": 42.1,
+        "start_frame": 1260,
+        "end_frame": 1263
+      },
+      {
+        "text": "sự",
+        "start": 42.1,
+        "end": 42.3,
+        "start_frame": 1263,
+        "end_frame": 1269
+      },
+      {
+        "text": "của",
+        "start": 42.3,
+        "end": 42.46,
+        "start_frame": 1269,
+        "end_frame": 1274
+      },
+      {
+        "text": "họ.",
+        "start": 42.46,
+        "end": 42.66,
+        "start_frame": 1274,
+        "end_frame": 1280
+      }
+    ]
+  },
+  {
+    "id": "seg_08",
+    "start": 42.98,
+    "end": 46.88,
+    "start_frame": 1289,
+    "end_frame": 1406,
+    "text": "Bất ngờ hơn cả, khi nhóm nghiên cứu thự xoai sạch cách dâu vết những bí AI thông thường,",
+    "words": [
+      {
+        "text": "Bất",
+        "start": 42.98,
+        "end": 43.12,
+        "start_frame": 1289,
+        "end_frame": 1294
+      },
+      {
+        "text": "ngờ",
+        "start": 43.12,
+        "end": 43.32,
+        "start_frame": 1294,
+        "end_frame": 1300
+      },
+      {
+        "text": "hơn",
+        "start": 43.32,
+        "end": 43.46,
+        "start_frame": 1300,
+        "end_frame": 1304
+      },
+      {
+        "text": "cả,",
+        "start": 43.46,
+        "end": 43.7,
+        "start_frame": 1304,
+        "end_frame": 1311
+      },
+      {
+        "text": "khi",
+        "start": 43.98,
+        "end": 44.06,
+        "start_frame": 1319,
+        "end_frame": 1322
+      },
+      {
+        "text": "nhóm",
+        "start": 44.06,
+        "end": 44.26,
+        "start_frame": 1322,
+        "end_frame": 1328
+      },
+      {
+        "text": "nghiên",
+        "start": 44.26,
+        "end": 44.48,
+        "start_frame": 1328,
+        "end_frame": 1334
+      },
+      {
+        "text": "cứu",
+        "start": 44.48,
+        "end": 44.66,
+        "start_frame": 1334,
+        "end_frame": 1340
+      },
+      {
+        "text": "thự",
+        "start": 44.66,
+        "end": 44.8,
+        "start_frame": 1340,
+        "end_frame": 1344
+      },
+      {
+        "text": "xoai",
+        "start": 44.8,
+        "end": 45.06,
+        "start_frame": 1344,
+        "end_frame": 1352
+      },
+      {
+        "text": "sạch",
+        "start": 45.06,
+        "end": 45.3,
+        "start_frame": 1352,
+        "end_frame": 1359
+      },
+      {
+        "text": "cách",
+        "start": 45.3,
+        "end": 45.46,
+        "start_frame": 1359,
+        "end_frame": 1364
+      },
+      {
+        "text": "dâu",
+        "start": 45.46,
+        "end": 45.64,
+        "start_frame": 1364,
+        "end_frame": 1369
+      },
+      {
+        "text": "vết",
+        "start": 45.64,
+        "end": 45.82,
+        "start_frame": 1369,
+        "end_frame": 1375
+      },
+      {
+        "text": "những",
+        "start": 45.82,
+        "end": 45.98,
+        "start_frame": 1375,
+        "end_frame": 1379
+      },
+      {
+        "text": "bí",
+        "start": 45.98,
+        "end": 46.14,
+        "start_frame": 1379,
+        "end_frame": 1384
+      },
+      {
+        "text": "AI",
+        "start": 46.14,
+        "end": 46.44,
+        "start_frame": 1384,
+        "end_frame": 1393
+      },
+      {
+        "text": "thông",
+        "start": 46.44,
+        "end": 46.64,
+        "start_frame": 1393,
+        "end_frame": 1399
+      },
+      {
+        "text": "thường,",
+        "start": 46.64,
+        "end": 46.88,
+        "start_frame": 1399,
+        "end_frame": 1406
+      }
+    ]
+  },
+  {
+    "id": "seg_09",
+    "start": 46.88,
+    "end": 53.78,
+    "start_frame": 1406,
+    "end_frame": 1613,
+    "text": "tỷ lệ bị phát hiện vẫn gần như dự nguyên, nên là việc chăm chăm xoai dấu cách nối dài chẳng giúp văn phong bàn bước AI đi chúc nào đâu.",
+    "words": [
+      {
+        "text": "tỷ",
+        "start": 46.88,
+        "end": 47.32,
+        "start_frame": 1406,
+        "end_frame": 1420
+      },
+      {
+        "text": "lệ",
+        "start": 47.32,
+        "end": 47.46,
+        "start_frame": 1420,
+        "end_frame": 1424
+      },
+      {
+        "text": "bị",
+        "start": 47.46,
+        "end": 47.6,
+        "start_frame": 1424,
+        "end_frame": 1428
+      },
+      {
+        "text": "phát",
+        "start": 47.6,
+        "end": 47.8,
+        "start_frame": 1428,
+        "end_frame": 1434
+      },
+      {
+        "text": "hiện",
+        "start": 47.8,
+        "end": 47.96,
+        "start_frame": 1434,
+        "end_frame": 1439
+      },
+      {
+        "text": "vẫn",
+        "start": 47.96,
+        "end": 48.34,
+        "start_frame": 1439,
+        "end_frame": 1450
+      },
+      {
+        "text": "gần",
+        "start": 48.34,
+        "end": 48.62,
+        "start_frame": 1450,
+        "end_frame": 1459
+      },
+      {
+        "text": "như",
+        "start": 48.62,
+        "end": 48.8,
+        "start_frame": 1459,
+        "end_frame": 1464
+      },
+      {
+        "text": "dự",
+        "start": 48.8,
+        "end": 48.98,
+        "start_frame": 1464,
+        "end_frame": 1469
+      },
+      {
+        "text": "nguyên,",
+        "start": 48.98,
+        "end": 49.52,
+        "start_frame": 1469,
+        "end_frame": 1486
+      },
+      {
+        "text": "nên",
+        "start": 49.54,
+        "end": 49.64,
+        "start_frame": 1486,
+        "end_frame": 1489
+      },
+      {
+        "text": "là",
+        "start": 49.64,
+        "end": 49.78,
+        "start_frame": 1489,
+        "end_frame": 1493
+      },
+      {
+        "text": "việc",
+        "start": 49.78,
+        "end": 49.92,
+        "start_frame": 1493,
+        "end_frame": 1498
+      },
+      {
+        "text": "chăm",
+        "start": 49.92,
+        "end": 50.14,
+        "start_frame": 1498,
+        "end_frame": 1504
+      },
+      {
+        "text": "chăm",
+        "start": 50.14,
+        "end": 50.36,
+        "start_frame": 1504,
+        "end_frame": 1511
+      },
+      {
+        "text": "xoai",
+        "start": 50.36,
+        "end": 50.62,
+        "start_frame": 1511,
+        "end_frame": 1519
+      },
+      {
+        "text": "dấu",
+        "start": 50.62,
+        "end": 50.78,
+        "start_frame": 1519,
+        "end_frame": 1523
+      },
+      {
+        "text": "cách",
+        "start": 50.78,
+        "end": 50.94,
+        "start_frame": 1523,
+        "end_frame": 1528
+      },
+      {
+        "text": "nối",
+        "start": 50.94,
+        "end": 51.14,
+        "start_frame": 1528,
+        "end_frame": 1534
+      },
+      {
+        "text": "dài",
+        "start": 51.14,
+        "end": 51.34,
+        "start_frame": 1534,
+        "end_frame": 1540
+      },
+      {
+        "text": "chẳng",
+        "start": 51.34,
+        "end": 51.58,
+        "start_frame": 1540,
+        "end_frame": 1547
+      },
+      {
+        "text": "giúp",
+        "start": 51.58,
+        "end": 51.76,
+        "start_frame": 1547,
+        "end_frame": 1553
+      },
+      {
+        "text": "văn",
+        "start": 51.76,
+        "end": 51.92,
+        "start_frame": 1553,
+        "end_frame": 1558
+      },
+      {
+        "text": "phong",
+        "start": 51.92,
+        "end": 52.1,
+        "start_frame": 1558,
+        "end_frame": 1563
+      },
+      {
+        "text": "bàn",
+        "start": 52.1,
+        "end": 52.32,
+        "start_frame": 1563,
+        "end_frame": 1570
+      },
+      {
+        "text": "bước",
+        "start": 52.32,
+        "end": 52.58,
+        "start_frame": 1570,
+        "end_frame": 1577
+      },
+      {
+        "text": "AI",
+        "start": 52.58,
+        "end": 52.98,
+        "start_frame": 1577,
+        "end_frame": 1589
+      },
+      {
+        "text": "đi",
+        "start": 52.98,
+        "end": 53.22,
+        "start_frame": 1589,
+        "end_frame": 1597
+      },
+      {
+        "text": "chúc",
+        "start": 53.22,
+        "end": 53.4,
+        "start_frame": 1597,
+        "end_frame": 1602
+      },
+      {
+        "text": "nào",
+        "start": 53.4,
+        "end": 53.56,
+        "start_frame": 1602,
+        "end_frame": 1607
+      },
+      {
+        "text": "đâu.",
+        "start": 53.56,
+        "end": 53.78,
+        "start_frame": 1607,
+        "end_frame": 1613
+      }
+    ]
+  },
+  {
+    "id": "seg_10",
+    "start": 54.18,
+    "end": 62.26,
+    "start_frame": 1625,
+    "end_frame": 1868,
+    "text": "Dù trên nghiên cứu đó, mình đã tạo ra một skill giành riêng cho claw, lần tới muốn claw biết tự nhiên như người bàn chỉ việc gõ thêm emotion trước yêu cầu.",
+    "words": [
+      {
+        "text": "Dù",
+        "start": 54.18,
+        "end": 54.28,
+        "start_frame": 1625,
+        "end_frame": 1628
+      },
+      {
+        "text": "trên",
+        "start": 54.28,
+        "end": 54.46,
+        "start_frame": 1628,
+        "end_frame": 1634
+      },
+      {
+        "text": "nghiên",
+        "start": 54.46,
+        "end": 54.64,
+        "start_frame": 1634,
+        "end_frame": 1639
+      },
+      {
+        "text": "cứu",
+        "start": 54.64,
+        "end": 54.86,
+        "start_frame": 1639,
+        "end_frame": 1646
+      },
+      {
+        "text": "đó,",
+        "start": 54.86,
+        "end": 55.04,
+        "start_frame": 1646,
+        "end_frame": 1651
+      },
+      {
+        "text": "mình",
+        "start": 55.34,
+        "end": 55.38,
+        "start_frame": 1660,
+        "end_frame": 1661
+      },
+      {
+        "text": "đã",
+        "start": 55.38,
+        "end": 55.54,
+        "start_frame": 1661,
+        "end_frame": 1666
+      },
+      {
+        "text": "tạo",
+        "start": 55.54,
+        "end": 55.68,
+        "start_frame": 1666,
+        "end_frame": 1670
+      },
+      {
+        "text": "ra",
+        "start": 55.68,
+        "end": 55.82,
+        "start_frame": 1670,
+        "end_frame": 1675
+      },
+      {
+        "text": "một",
+        "start": 55.82,
+        "end": 55.94,
+        "start_frame": 1675,
+        "end_frame": 1678
+      },
+      {
+        "text": "skill",
+        "start": 55.94,
+        "end": 56.28,
+        "start_frame": 1678,
+        "end_frame": 1688
+      },
+      {
+        "text": "giành",
+        "start": 56.28,
+        "end": 56.54,
+        "start_frame": 1688,
+        "end_frame": 1696
+      },
+      {
+        "text": "riêng",
+        "start": 56.54,
+        "end": 56.8,
+        "start_frame": 1696,
+        "end_frame": 1704
+      },
+      {
+        "text": "cho",
+        "start": 56.8,
+        "end": 56.94,
+        "start_frame": 1704,
+        "end_frame": 1708
+      },
+      {
+        "text": "claw,",
+        "start": 56.94,
+        "end": 57.2,
+        "start_frame": 1708,
+        "end_frame": 1716
+      },
+      {
+        "text": "lần",
+        "start": 57.58,
+        "end": 57.72,
+        "start_frame": 1727,
+        "end_frame": 1732
+      },
+      {
+        "text": "tới",
+        "start": 57.72,
+        "end": 57.96,
+        "start_frame": 1732,
+        "end_frame": 1739
+      },
+      {
+        "text": "muốn",
+        "start": 57.96,
+        "end": 58.28,
+        "start_frame": 1739,
+        "end_frame": 1748
+      },
+      {
+        "text": "claw",
+        "start": 58.28,
+        "end": 58.5,
+        "start_frame": 1748,
+        "end_frame": 1755
+      },
+      {
+        "text": "biết",
+        "start": 58.5,
+        "end": 58.72,
+        "start_frame": 1755,
+        "end_frame": 1762
+      },
+      {
+        "text": "tự",
+        "start": 58.72,
+        "end": 58.88,
+        "start_frame": 1762,
+        "end_frame": 1766
+      },
+      {
+        "text": "nhiên",
+        "start": 58.88,
+        "end": 59.12,
+        "start_frame": 1766,
+        "end_frame": 1774
+      },
+      {
+        "text": "như",
+        "start": 59.12,
+        "end": 59.24,
+        "start_frame": 1774,
+        "end_frame": 1777
+      },
+      {
+        "text": "người",
+        "start": 59.24,
+        "end": 59.48,
+        "start_frame": 1777,
+        "end_frame": 1784
+      },
+      {
+        "text": "bàn",
+        "start": 59.48,
+        "end": 59.8,
+        "start_frame": 1784,
+        "end_frame": 1794
+      },
+      {
+        "text": "chỉ",
+        "start": 59.8,
+        "end": 59.94,
+        "start_frame": 1794,
+        "end_frame": 1798
+      },
+      {
+        "text": "việc",
+        "start": 59.94,
+        "end": 60.1,
+        "start_frame": 1798,
+        "end_frame": 1803
+      },
+      {
+        "text": "gõ",
+        "start": 60.1,
+        "end": 60.32,
+        "start_frame": 1803,
+        "end_frame": 1810
+      },
+      {
+        "text": "thêm",
+        "start": 60.32,
+        "end": 60.6,
+        "start_frame": 1810,
+        "end_frame": 1818
+      },
+      {
+        "text": "emotion",
+        "start": 60.6,
+        "end": 61.36,
+        "start_frame": 1818,
+        "end_frame": 1841
+      },
+      {
+        "text": "trước",
+        "start": 61.36,
+        "end": 61.74,
+        "start_frame": 1841,
+        "end_frame": 1852
+      },
+      {
+        "text": "yêu",
+        "start": 61.74,
+        "end": 61.98,
+        "start_frame": 1852,
+        "end_frame": 1859
+      },
+      {
+        "text": "cầu.",
+        "start": 61.98,
+        "end": 62.26,
+        "start_frame": 1859,
+        "end_frame": 1868
+      }
+    ]
+  },
+  {
+    "id": "seg_11",
+    "start": 62.5,
+    "end": 66.54,
+    "start_frame": 1875,
+    "end_frame": 1996,
+    "text": "Công cụ này sẽ chỉ lại tận gốc cách dựng bài chứ không chỉ sử câu chữ bên ngoài.",
+    "words": [
+      {
+        "text": "Công",
+        "start": 62.5,
+        "end": 62.58,
+        "start_frame": 1875,
+        "end_frame": 1877
+      },
+      {
+        "text": "cụ",
+        "start": 62.58,
+        "end": 62.76,
+        "start_frame": 1877,
+        "end_frame": 1883
+      },
+      {
+        "text": "này",
+        "start": 62.76,
+        "end": 62.88,
+        "start_frame": 1883,
+        "end_frame": 1886
+      },
+      {
+        "text": "sẽ",
+        "start": 62.88,
+        "end": 63.02,
+        "start_frame": 1886,
+        "end_frame": 1891
+      },
+      {
+        "text": "chỉ",
+        "start": 63.02,
+        "end": 63.2,
+        "start_frame": 1891,
+        "end_frame": 1896
+      },
+      {
+        "text": "lại",
+        "start": 63.2,
+        "end": 63.44,
+        "start_frame": 1896,
+        "end_frame": 1903
+      },
+      {
+        "text": "tận",
+        "start": 63.44,
+        "end": 63.68,
+        "start_frame": 1903,
+        "end_frame": 1910
+      },
+      {
+        "text": "gốc",
+        "start": 63.68,
+        "end": 63.86,
+        "start_frame": 1910,
+        "end_frame": 1916
+      },
+      {
+        "text": "cách",
+        "start": 63.86,
+        "end": 64.08,
+        "start_frame": 1916,
+        "end_frame": 1922
+      },
+      {
+        "text": "dựng",
+        "start": 64.08,
+        "end": 64.4,
+        "start_frame": 1922,
+        "end_frame": 1932
+      },
+      {
+        "text": "bài",
+        "start": 64.4,
+        "end": 64.6,
+        "start_frame": 1932,
+        "end_frame": 1938
+      },
+      {
+        "text": "chứ",
+        "start": 64.6,
+        "end": 64.82,
+        "start_frame": 1938,
+        "end_frame": 1945
+      },
+      {
+        "text": "không",
+        "start": 64.82,
+        "end": 64.98,
+        "start_frame": 1945,
+        "end_frame": 1949
+      },
+      {
+        "text": "chỉ",
+        "start": 64.98,
+        "end": 65.22,
+        "start_frame": 1949,
+        "end_frame": 1957
+      },
+      {
+        "text": "sử",
+        "start": 65.22,
+        "end": 65.52,
+        "start_frame": 1957,
+        "end_frame": 1966
+      },
+      {
+        "text": "câu",
+        "start": 65.52,
+        "end": 65.82,
+        "start_frame": 1966,
+        "end_frame": 1975
+      },
+      {
+        "text": "chữ",
+        "start": 65.82,
+        "end": 66.0,
+        "start_frame": 1975,
+        "end_frame": 1980
+      },
+      {
+        "text": "bên",
+        "start": 66.0,
+        "end": 66.14,
+        "start_frame": 1980,
+        "end_frame": 1984
+      },
+      {
+        "text": "ngoài.",
+        "start": 66.14,
+        "end": 66.54,
+        "start_frame": 1984,
+        "end_frame": 1996
+      }
+    ]
+  },
+  {
+    "id": "seg_12",
+    "start": 66.72,
+    "end": 69.6,
+    "start_frame": 2002,
+    "end_frame": 2088,
+    "text": "Mình để sáng được dẫn ở Bio cho bạn nào cần giải nghiệm thử nhé.",
+    "words": [
+      {
+        "text": "Mình",
+        "start": 66.72,
+        "end": 66.84,
+        "start_frame": 2002,
+        "end_frame": 2005
+      },
+      {
+        "text": "để",
+        "start": 66.84,
+        "end": 66.96,
+        "start_frame": 2005,
+        "end_frame": 2009
+      },
+      {
+        "text": "sáng",
+        "start": 66.96,
+        "end": 67.18,
+        "start_frame": 2009,
+        "end_frame": 2015
+      },
+      {
+        "text": "được",
+        "start": 67.18,
+        "end": 67.36,
+        "start_frame": 2015,
+        "end_frame": 2021
+      },
+      {
+        "text": "dẫn",
+        "start": 67.36,
+        "end": 67.66,
+        "start_frame": 2021,
+        "end_frame": 2030
+      },
+      {
+        "text": "ở",
+        "start": 67.66,
+        "end": 67.84,
+        "start_frame": 2030,
+        "end_frame": 2035
+      },
+      {
+        "text": "Bio",
+        "start": 67.84,
+        "end": 68.16,
+        "start_frame": 2035,
+        "end_frame": 2045
+      },
+      {
+        "text": "cho",
+        "start": 68.16,
+        "end": 68.42,
+        "start_frame": 2045,
+        "end_frame": 2053
+      },
+      {
+        "text": "bạn",
+        "start": 68.42,
+        "end": 68.52,
+        "start_frame": 2053,
+        "end_frame": 2056
+      },
+      {
+        "text": "nào",
+        "start": 68.52,
+        "end": 68.72,
+        "start_frame": 2056,
+        "end_frame": 2062
+      },
+      {
+        "text": "cần",
+        "start": 68.72,
+        "end": 68.82,
+        "start_frame": 2062,
+        "end_frame": 2065
+      },
+      {
+        "text": "giải",
+        "start": 68.82,
+        "end": 69.02,
+        "start_frame": 2065,
+        "end_frame": 2071
+      },
+      {
+        "text": "nghiệm",
+        "start": 69.02,
+        "end": 69.2,
+        "start_frame": 2071,
+        "end_frame": 2076
+      },
+      {
+        "text": "thử",
+        "start": 69.2,
+        "end": 69.36,
+        "start_frame": 2076,
+        "end_frame": 2081
+      },
+      {
+        "text": "nhé.",
+        "start": 69.36,
+        "end": 69.6,
+        "start_frame": 2081,
+        "end_frame": 2088
+      }
+    ]
+  }
+]

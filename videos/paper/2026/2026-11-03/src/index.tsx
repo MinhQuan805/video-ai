@@ -29,7 +29,7 @@ export const PaperVideo0311: React.FC = () => {
         }}
       />
       {/* Voice Audio from user */}
-      <Audio src={staticFile('videos/paper/03-11-26/user_voice.wav')} />
+      <Audio src={staticFile('videos/paper/2026-11-03/user_voice.wav')} />
 
       {/* 10 Scenes Sequenced Strictly per scenes.json */}
       <Sequence from={0} durationInFrames={95} name="Scene 1: Báo động điện thoại">

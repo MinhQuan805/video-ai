@@ -186,7 +186,7 @@ export const Scene5_CohortQualification: React.FC = () => {
                   }}
                 >
                   <Img
-                    src={staticFile('tech-explainer/2026-11-9/bright_smile_ad.jpg')}
+                    src={staticFile('explainer/2026-11-09/bright_smile_ad.jpg')}
                     style={{
                       width: 310,
                       height: 310,

@@ -1,0 +1,9 @@
+{
+  "visual_system": "paper-split",
+  "derivedFrom": "videos/talking-head/2026/2026-11-25",
+  "totalFrames": 1228,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "backdrop": "background/white-gradient-background.jpg"
+}

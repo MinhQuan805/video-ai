@@ -1,0 +1,122 @@
+[
+  {
+    "id": "scene-01",
+    "name": "01 / Hook & So sánh bài viết",
+    "start_frame": 0,
+    "end_frame": 115,
+    "duration": 115,
+    "speech": "Đây là cách AI xây dựng một bài viết, và đây là cách con người thực sự viết.",
+    "is_split": true,
+    "motion": "Hook Headline + Dust Particle Cloud Dispersion"
+  },
+  {
+    "id": "scene-02",
+    "name": "02 / Báo cáo Google DeepMind 93%",
+    "start_frame": 115,
+    "end_frame": 335,
+    "duration": 220,
+    "speech": "Các chuyên gia tại Đại học Maryland và Google DeepMind vừa tìm ra thuật toán phân tách 2 kiểu viết này với tỷ lệ chính xác lên tới 93%",
+    "is_split": true,
+    "motion": "PDF Paper Sheet + Zoom Abstract + 93% Heavy Stamp Badge"
+  },
+  {
+    "id": "scene-03",
+    "name": "03 / 61.000 tác phẩm & Dàn bài",
+    "start_frame": 335,
+    "end_frame": 520,
+    "duration": 185,
+    "speech": "Dữ liệu từ hơn 61.000 tác phẩm cho thấy sự khác biệt không đến từ từ vựng mà nằm ở tư duy dàn bài,",
+    "is_split": true,
+    "motion": "Counter 7.900 -> 61.000 câu chuyện + Story Grid + Lined Blueprint Paper"
+  },
+  {
+    "id": "scene-04",
+    "name": "04 / Biểu đồ giải thích quá đà",
+    "start_frame": 520,
+    "end_frame": 705,
+    "duration": 185,
+    "speech": "có đến 77% bài viết từ AI bị sa đà vào việc giải thích lan man, cao hẳn mức 52% của con người.",
+    "is_split": true,
+    "motion": "Dual Bar Chart (AI 77% vs Human 52%) + Damped Recoil"
+  },
+  {
+    "id": "scene-05",
+    "name": "05 / Nhịp điệu câu văn",
+    "start_frame": 705,
+    "end_frame": 900,
+    "duration": 195,
+    "speech": "AI luôn sợ bạn không hiểu hết ý, thành ra nó giải thích tuốt tuồn tuột mọi thứ, kể cả những thứ ai đọc cũng tự ngầm hiểu được.",
+    "is_split": true,
+    "motion": "Rhythm Pills: Varied Human Pacing vs Monotonous AI Over-explanation"
+  },
+  {
+    "id": "scene-06",
+    "name": "06 / Dấu vân tay & Cao trào",
+    "start_frame": 900,
+    "end_frame": 1080,
+    "duration": 180,
+    "speech": "Mỗi công cụ AI cũng để lại một dấu vân tay riêng, ví dụ Claude viết truyện khá đều đều, hiếm khi có cao trào.",
+    "is_split": true,
+    "motion": "AI Brand Logos (Claude, ChatGPT, Gemini) + Climax Arc Curve"
+  },
+  {
+    "id": "scene-07",
+    "name": "07 / Ảo tưởng & Chi tiết ngoại hình",
+    "start_frame": 1080,
+    "end_frame": 1285,
+    "duration": 205,
+    "speech": "ChatGPT thì hay lạm dụng các phân cảnh trong mơ, còn Gemini thì mải mê tả ngoại hình nhân vật mà quên mất mục tiêu thực sự của họ.",
+    "is_split": true,
+    "motion": "3D Pop-up Dream Book + Trench Coat Cutout Character"
+  },
+  {
+    "id": "scene-08",
+    "name": "08 / Bẫy máy dò AI",
+    "start_frame": 1285,
+    "end_frame": 1620,
+    "duration": 335,
+    "speech": "Bất ngờ hơn cả, khi nhóm nghiên cứu thử xoá sạch các dấu vết nhận diện AI thông thường, tỷ lệ bị phát hiện vẫn gần như giữ nguyên, nên là việc chăm chăm xoá dấu gạch nối dài chẳng giúp văn phong bạn bớt AI đi chút nào đâu.",
+    "is_split": true,
+    "motion": "AI Detector Card 95.5% -> Strikethrough Delve/Em-dash -> 93.9%"
+  },
+  {
+    "id": "scene-09",
+    "name": "09 / Hồ sơ Skill /human",
+    "start_frame": 1620,
+    "end_frame": 1720,
+    "duration": 100,
+    "speech": "Dựa trên nghiên cứu đó, mình đã tạo ra một skill dành riêng cho Claude...",
+    "is_split": true,
+    "motion": "3D Terracotta Dossier Folder Opening with /human Tab"
+  },
+  {
+    "id": "scene-09b",
+    "name": "10 / Lệnh gõ & Sơ đồ kiến trúc",
+    "start_frame": 1720,
+    "end_frame": 1870,
+    "duration": 150,
+    "speech": "...lần tới muốn Claude viết tự nhiên như người bạn chỉ việc gõ thêm /human trước yêu cầu.",
+    "is_split": true,
+    "motion": "Prompt Pill * /human + 5-Node Story Architecture Map"
+  },
+  {
+    "id": "scene-10",
+    "name": "11 / Dựng lại gốc rễ",
+    "start_frame": 1870,
+    "end_frame": 2000,
+    "duration": 130,
+    "speech": "Công cụ này sẽ chỉnh lại tận gốc cách dựng bài chứ không chỉ sửa câu chữ bên ngoài.",
+    "is_split": true,
+    "motion": "Blueprint Paper Sheet + Stamp CÁCH DỰNG BÀI"
+  },
+  {
+    "id": "scene-11",
+    "name": "12 / Bio Link & CTA",
+    "start_frame": 2000,
+    "end_frame": 2091,
+    "duration": 91,
+    "speech": "Mình để sẵn đường dẫn ở Bio cho bạn nào cần trải nghiệm thử nhé.",
+    "is_split": false,
+    "motion": "Author Bio Card + Link in Bio Button + Skill Pill"
+  }
+]

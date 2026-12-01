@@ -59,7 +59,7 @@ export const UserTalkingHead: React.FC<UserTalkingHeadProps> = ({ zoom }) => {
         }}
       >
         <OffthreadVideo
-          src={staticFile('tech-explainer/2026-11-9/user_nobg.webm')}
+          src={staticFile('explainer/2026-11-09/user_nobg.webm')}
           transparent
           muted
           style={{
