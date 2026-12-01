@@ -1,0 +1,47 @@
+   0 -   16: Công cụ EI
+  16 -   28: miền phí này
+  28 -   43: cho phép bạn
+  43 -   58: ca mọi giữ
+  58 -   87: liệt trên internet
+  87 -  106: mà không phải
+ 106 -  129: trả bất kỳ
+ 129 -  146: chi phí nào.
+ 155 -  169: Nó tên là
+ 169 -  230: ScrapercraftAI, một thư
+ 230 -  252: việc Python miền
+ 252 -  277: thí mới cực
+ 277 -  298: hót với hơn
+ 298 -  322: 30 .000 sao
+ 322 -  343: trên gích hấp.
+ 348 -  359: Bạn chỉ cần
+ 359 -  375: đưa đường lên
+ 375 -  391: trên web và
+ 391 -  403: mua tại những
+ 403 -  418: di bè muốn
+ 418 -  440: bằng quân ngữ
+ 440 -  457: tự nhiên.
+ 463 -  476: Chỉ 1 phút
+ 476 -  502: sau, nó sẽ
+ 502 -  525: trả về danh
+ 525 -  545: sách gọn gàng
+ 545 -  568: gồm tất cả
+ 568 -  580: những gì bạn
+ 580 -  593: yêu cầu.
+ 600 -  617: Nhờ đó, bạn
+ 617 -  629: có thể dễ
+ 629 -  644: dàng tìm kiếm
+ 644 -  659: khách hàng tiền
+ 659 -  679: năng trên LinkedIn
+ 679 -  703: theo dõi đối
+ 703 -  724: thổ cùng các
+ 724 -  740: chiến dịch quản
+ 740 -  770: cáo hoặc phục
+ 770 -  788: vụ nghiên cứu
+ 788 -  800: đơn giản.
+ 800 -  833: Nếu muốn chạy
+ 833 -  855: nghiệm thử, bình
+ 855 -  877: luận lo bên
+ 877 -  903: dưới, mình sẽ
+ 903 -  923: gửi link cho
+ 923 -  940: bạn chạy nghiệm
+ 940 -  961: trực tiếp nhé.

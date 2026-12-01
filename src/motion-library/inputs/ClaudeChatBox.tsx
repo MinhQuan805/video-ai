@@ -128,7 +128,7 @@ export const ClaudeChatBox: React.FC<ClaudeChatBoxProps> = ({
         )}
       </div>
 
-      {/* Bottom Bar: [+] [Chat | Cowork] -------- [Sonnet 5.5 High ⌄] [🎤] [↑] */}
+      {/* Bottom Bar: [+] [Chat | Cowork] -------- [Sonnet 5.5 High] [mic] [arrow] */}
       <div
         style={{
           display: 'flex',
@@ -234,13 +234,10 @@ export const ClaudeChatBox: React.FC<ClaudeChatBoxProps> = ({
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              color: '#FFFFFF',
-              fontSize: 18,
-              fontWeight: 700,
               boxShadow: '0 4px 12px rgba(198, 83, 42, 0.35)',
             }}
           >
-            ↑
+            <FaIcon icon="arrow-up" size={16} color="#FFFFFF" />
           </div>
         </div>
       </div>

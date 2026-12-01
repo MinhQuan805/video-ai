@@ -11,6 +11,7 @@ build/
 out/
 
 # Caches & Temp files
+/temp/
 .cache/
 .tmp/
 tmp/
@@ -25,7 +26,6 @@ __pycache__/
 .env
 .env.*
 !.env.example
-*.webm
 # OS & Editor generated files
 .DS_Store
 Thumbs.db
@@ -35,13 +35,43 @@ Thumbs.db
 # Remotion & Video Project Output / Cache
 output/
 videos/**/output/
-videos/**/temp_frames/
-public/videos/**/temp_frames/
-**/all_frames/
-**/review-frames/
-**/reference-analysis/
+**/output/
+.remotion_temp/
+.remotion/
 
-# Large rendered video files (tùy chọn nhưng nên bỏ qua để tránh vượt giới hạn GitHub 100MB)
-*.mp4
+# Video Analysis, Reference Frames & Visual Inspection
+**/key_scenes/
+**/*_frames/
+**/*_crops/
+**/review-frames/
+**/all_frames/
+**/temp_frames/
+**/reference-analysis/
+**/reference_analysis/
+**/reference_frames/
+videos/**/*_reference.*
+videos/**/reference_*.png
+videos/**/reference_*.jpg
+videos/**/nick_crop_*.png
+videos/**/nick_full_*.png
+videos/**/test_*.png
+**/*overview_grid*
+**/*captions_montage*
+**/*montage*.png
+
+# Large rendered/audio files (giữ lại .mp4 raw, chỉ bỏ qua .mov và .wav)
 *.mov
 *.wav
+
+# UI & Archives
+remotion-ui.json
+archive/
+
+# External agent symlink folders
+.aider-desk/
+.augment/
+.autohand/
+.bob/
+.codeartsdoer/
+.codebuddy/
+.codemaker/

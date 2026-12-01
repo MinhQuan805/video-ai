@@ -1,0 +1,16 @@
+# Timing Breakdown for tech-explainer/2026-11-9 (30 fps)
+
+[   0 -   94] (3.14s) Seg_01 : "Công cụ AI này biến lo cốt của bạn thành một chuyên gia xeo thuật thù."
+[ 108 -  212] (3.46s) Seg_02 : "Như vụ yếu nhất của nó là tìm khách hàng cho bạn và nó hoàn toàn miệng phí."
+[ 224 -  306] (2.72s) Seg_03 : "Bài chỉ cần cao đặt và mua tải xe doanh nghiệp của bạn làm gì."
+[ 316 -  400] (2.80s) Seg_04 : "Sau đó, nó sẽ tự xây dựng chân dung khách hàng lý tự của bạn."
+[ 407 -  521] (3.80s) Seg_05 : "Tiếp theo, nó quay trên sách cách doanh nghiệp theo từng thành phố và lĩnh vực bạn chọn."
+[ 530 -  674] (4.82s) Seg_06 : "Nó nghiên cứu website và thư viện quản cáo của họ và lọc ra đúng những bên phù hợp với dịch vụ của bạn."
+[ 674 -  800] (4.18s) Seg_07 : "Nó giúp như một tiến chặt viên chỉ chọn đúng những câu thổ vừa vặn nhất với đổi hình của bạn."
+[ 806 -  907] (3.38s) Seg_08 : "Sau đó, nó tìm tên của chủ doanh nghiệp cùng một email đã được sách thực."
+[ 914 - 1031] (3.88s) Seg_09 : "Rồi gửi cho từng người một email được cả nhân hoài đến từng chi tiếp khi họ phải đối."
+[1039 - 1083] (1.48s) Seg_10 : "Nó sẽ tiếp tục dẫn dắt cuộc cho chị."
+[1089 - 1168] (2.64s) Seg_11 : "Nó sẽ cho chị liên tục cho đến khi họ đặt lịch thèng trao đối."
+[1173 - 1235] (2.08s) Seg_12 : "Và nếu họ im lặng, nó sẽ tự động follow-up."
+[1240 - 1345] (3.50s) Seg_13 : "Nhờ đó, không một khách hành tìm năng nào bị bỏ quên trong hục thư đến của bạn."
+[1345 - 1492] (4.88s) Seg_14 : "Điên tuyệt nhất là nó 100% miền phí về mạng gồm mỡ hoạt động với cả claw code và code ID."

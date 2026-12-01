@@ -1,0 +1,999 @@
+
+Portfolio/Penguin
+An imprint of Penguin Random House LLC
+375 Hudson Street
+New York, New York 10014
+Copyright © 2017 by Nick Bilton
+Penguin supports copyright. Copyright fuels creativity, encourages diverse voices, promotes free
+speech, and creates a vibrant culture. Thank you for buying an authorized edition of this book and
+for complying with copyright laws by not reproducing, scanning, or distributing any part of it in
+any form without permission. You are supporting writers and allowing Penguin to continue to
+publish books for every reader.
+Library of Congress Cataloging-in-Publication Data
+Names: Bilton, Nick, author.
+Title: American kingpin : the epic hunt for the criminal mastermind behind the Silk Road / Nick
+Bilton.
+Description: New York : Portfolio/Penguin, [2017]
+Identifiers: LCCN 2016050581 (print) | LCCN 2017010337 (ebook) | ISBN 9781591848141
+(hardcover) | ISBN 9780698405738 (ebook)
+Subjects: LCSH: Ulbrict, Ross, 1984- | Criminals--United States--Case studies. | Computer
+crimes--Investigation--United States--Case studies. | Black market--United States--Case studies. |
+Drug traffic--United States--Case studies. | Electronic commerce--United States--Case studies.
+Classification: LCC HV6248.U45 B55 2017 (print) | LCC HV6248.U45 (ebook) | DDC
+364.16/8092--dc23
+LC record available at https://lccn.loc.gov/2016050581
+Penguin is committed to publishing works of quality and integrity. In that spirit, we are proud to
+offer this book to our readers; however, the story, the experiences, and the words are the author’s
+alone.
+While the author has made every effort to provide accurate telephone numbers, Internet
+addresses, and other contact information at the time of publication, neither the publisher nor the
+author assumes any responsibility for errors or for changes that occur after publication. Further,
+the publisher does not have any control over and does not assume any responsibility for author or
+third-party Web sites or their content.
+
+                                            Version_1
+
+For my wife, Chrysta, and our sons, Somerset and Emerson.
+ I love all of you more than anything in this big, big world.
+
+No man, for any considerable period,
+can wear one face to himself and another to the multitude,
+without finally getting bewildered as to which may be the true.
+                     —Nathaniel Hawthorne, The Scarlet Letter
+
+
+
+I did it for me.
+I liked it.
+I was good at it.
+And I was really . . . I was alive.
+                 —Walter White, aka Heisenberg, Breaking Bad
+
+Contents
+
+Title Page
+Copyright
+Dedication
+Epigraph
+Author’s Note
+Cast of Characters
+
+PART I
+1. The Pink Pill
+2. Ross Ulbricht
+3. Julia Vie
+4. The Debate
+5. Jared’s Khat
+6. The Bonfire
+7. The Silk Road
+8. Ross the Farmer
+9. Opening Day of the Silk Road
+10. What Goes Up Must Come Down
+11. The Gawker Article
+12. A Bull’s-eye on My Back
+13. Julia Tells Erica
+14. What Have You Done?!
+15. Jared and the Fifty-Ton Flamingo
+16. From Austin to Australia
+
+PART II
+17. Carl Force’s Tomorrow
+
+18. Variety Jones and the Serpent
+19. Jared Goes Shopping
+20. The Dread Pirate Roberts
+21. Carl Force Is Born Again
+22. “O Captain, My Captain”
+23. Ross, Hanged or Home
+24. Carl, Eladio, and Nob
+25. Jared’s Chicago Versus Carl’s Baltimore
+26. The Mutiny
+27. A Billion Dollars?!
+28. The Aspiring Billionaire in Costa Rica
+29. Variety Jones Goes to Scotland
+30. The Armory Opens
+31. Ross Silences Julia
+
+PART III
+32. Chris Tarbell, FBI
+33. Ross Arrives in San Francisco
+34. Chris in the Pit
+35. Batten Down the Hatches!
+36. Jared’s Dead Ends
+37. A Pirate in Dominica
+38. Carl Likes DPR
+39. Kidney for Sale!
+40. The White House in Utah
+41. Curtis Is Tortured
+42. The First Murder
+43. The FBI Joins the Hunt
+44. Camping and the Ball
+
+PART IV
+45. Gary Alford, IRS
+46. Life and Death on the Road
+47. Gary’s Big Change
+48. Ross Goes Underground
+49. Carl Switches Teams
+50. A Parking Ticket on the Internet
+
+51. Tarbell Finds a Mistake
+52. The Fake IDs, Part One
+53. The Deconfliction Meeting
+54. Jared Becomes Cirrus
+55. Julia Is Saved! Hallelujah!
+56. The Fake IDs, Part Two
+57. Onward to Federal Plaza
+58. Julia Comes to San Francisco
+59. I Am God
+60. The Phone Call
+61. The Good-bye Party
+
+PART V
+62. The Pink Sunset
+63. Carla Sophia
+64. FeLiNa
+65. Arrested
+66. The Laptop
+67. Ross Locked Up
+68. United States of America v. Ross William Ulbricht
+69. To Catch a Pirate
+70. Sentencing
+71. The Plural of Mongoose
+72. The Museum
+73. The Others
+
+Photographs
+Notes on Reporting
+Acknowledgments
+Bibliography
+About the Author
+
+Author’s Note
+
+
+M          y mother, who passed away in 2015 and who was a voracious
+           reader, had a strange quirk when it came to books. She began
+every book by reading the last page first, then returning to the beginning.
+Every novel, for her, began at the end.
+     I tell this story because, for this book, I have decided to place the
+beginning—traditionally the preface, in which the author explains how
+the book was made—at the end.
+     In the “Notes on Reporting” I explain how I reported and wrote the
+pages you are about to read, detailing the millions of words and research,
+photos and videos, thousands of hours of reporting (including research
+from the incredible reporters Josh Bearman and Joshua Davis) that went
+into the creation of this book, and in doing so, I give away how the story
+ends. I hope reading about the reportage won’t ruin this epic tale for you,
+but it seems unnecessary to explain how a structure was built before
+you’ve had a chance to wander through its halls.
+     In the book, you will see quoted conversations between the Silk
+Road leader and employees of the site. These are verbatim chats. With
+the exception of illegible typos, any spelling errors or peculiarities in the
+text have been left as is to preserve the authenticity of the conversations.
+     With that, I promise all will be revealed at the end. It always is.
+
+Cast of Characters
+
+
+The Silk Road
+   The Dread Pirate Roberts (Ross Ulbricht)
+   Variety Jones, consigliere and mentor (Roger Thomas Clark)
+   Nob, drug dealer and henchman (Carl Force, DEA)
+   ChronicPain, forum moderator (Curtis Green, Spanish Fork, Utah)
+   Richard Bates, friend and programmer
+   OTHER SILK ROAD EMPLOYEES
+
+   SameSameButDifferent, Libertas, Inigo, Smedley
+
+
+Law Enforcement
+   DHS, CHICAGO
+
+   Jared Der-Yeghiayan (undercover as “Cirrus” on the Silk Road)
+   MARCO POLO TASK FORCE
+
+   Carl Force, DEA, Baltimore (undercover as “Nob” on the Silk
+   Road)
+   Mike McFarland, DHS, Baltimore
+   Shaun Bridges, Secret Service, Baltimore
+   FBI, NEW YORK CITY
+
+   Chris Tarbell
+   Thom Kiernan
+   Ilhwan Yum
+   IRS, NEW YORK CITY
+
+   Gary Alford
+
+U.S. ATTORNEY’S OFFICE, NEW YORK CITY
+
+Serrin Turner, assistant U.S. attorney
+
+PART I
+
+Chapter 1
+THE PINK PILL
+
+
+P     ink.
+            A tiny pink pill with an etching of a squirrel on either side.
+Jared Der-Yeghiayan couldn’t take his eyes off it.
+     He stood in a windowless mail room, the Department of Homeland
+Security badge hanging from his neck illuminated by pulsing halogen
+lights above. Every thirty seconds, the sound of airplanes rumbled
+through the air outside. Jared looked like an adolescent with his oversize
+clothes, buzz cut, and guileless hazel eyes. “We’ve started to get a couple
+of them a week,” his colleague Mike, a burly Customs and Border
+Protection officer, said as he handed Jared the envelope that the pill had
+arrived in.
+     The envelope was white and square, with a single perforated stamp
+affixed to the top right corner. HIER ÖFFNEN, read the inside flap. Below
+those two words was the English translation, OPEN HERE. The recipient’s
+name, typed in black, read DAVID. The package was on its way to a house
+on West Newport Avenue in Chicago.
+     It was exactly what Jared had been waiting for since June.
+     The plane carrying the envelope, KLM flight 611, had landed at
+Chicago O’Hare International Airport a few hours earlier after a four-
+thousand-mile journey from the Netherlands. As weary passengers stood
+up and stretched their arms and legs, baggage handlers twenty feet below
+them unloaded cargo from the belly of the Boeing 747. Suitcases of all
+shapes and sizes were ushered in one direction; forty or so blue buckets
+filled with international mail were sent in another.
+     Those blue tubs—nicknamed “scrubs” by airport employees—were
+driven across the tarmac to a prodigious mail storage and sorting facility
+
+fifteen minutes away. Their contents—letters to loved ones, business
+documents, and that white square envelope containing the peculiar pink
+pill—would pass through that building, past customs, and into the vast
+logistical arteries of the United States Postal Service. If everything went
+according to plan, as it did most of the time, that small envelope of
+drugs, and many like it, would just slip by unnoticed.
+     But not today. Not on October 5, 2011.
+     By late afternoon, Mike Weinthaler, a Customs and Border
+Protection officer, had begun his daily ritual of clocking in for work,
+pouring an atrocious cup of coffee, and popping open the blue scrubs to
+look for anything out of the ordinary: a package with a small bulge;
+return addresses that looked fake; the sound of plastic wrap inside a
+paper envelope; anything fishy at all. There was nothing scientific about
+it. There were no high-tech scanners or swabs testing for residue. After a
+decade in which e-mail had largely outmoded physical mail, the postal
+service’s budgets had been decimated. Fancy technology was a rare treat
+allocated to the investigation of large packages. And Chicago’s mail-
+sniffing dogs—Shadow and Rogue—came through only a couple of
+times a month. Instead, whoever was hunting through the scrubs simply
+reached a hand inside and followed their instincts.
+     Thirty minutes into his rummaging routine, the white square
+envelope caught Mike’s eye.
+     He held it up to the lights overhead. The address on the front had
+been typed, not written by hand. That was generally a telltale sign for
+customs agents that something was amiss. As Mike knew, addresses are
+usually typed only for business mail, not personal. The package also had
+a slight bump, which was suspicious, considering it came from the
+Netherlands. Mike grabbed an evidence folder and a 6051S seizure form
+that would allow him to legally open the envelope. Placing a knife in its
+belly, he gutted it like a fish, dumping out a plastic baggie with a tiny
+pink pill of ecstasy inside.
+     Mike had been working in the customs unit for two years and was
+fully aware that under normal circumstances no one in the federal
+government would give a flying fuck about one lousy pill. There was, as
+every government employee in Chicago knew, an unspoken rule that
+drug agents didn’t take on cases that involved fewer than a thousand
+pills. The U.S. Attorney’s Office would scoff at such an investigation.
+There were bigger busts to pursue.
+
+      But Mike had been given clear instructions by someone who was
+waiting for a pill just like this: Homeland Security agent Jared Der-
+Yeghiayan.
+      A few months prior, Mike had come across a similar piece of illicit
+mail on its way to Minneapolis. He had picked up the phone and called
+the U.S. Immigration and Customs Enforcement’s Homeland Security
+Investigations office at the airport, half expecting that he would be
+laughed at or hung up on, as usual. But the HSI agent who answered was
+surprisingly receptive. At the time, Jared had been on the job for only
+two months and frankly didn’t know any better. “I can’t fly to
+Minneapolis to talk to a guy about one single pill,” Jared said. “So call
+me if you get something in my area, in Chicago. Then I can go over there
+and do a knock-and-talk.”
+      Four months later, when Mike found a pill destined for Chicago,
+Jared rushed over to see it. “Why do you want this?” Mike asked Jared.
+“All the other agents say no; people have been saying no to meth and
+heroin for years. And yet you want this one little pill?”
+      Jared knew very well that this could be nothing. Maybe an idiot kid
+in the Netherlands was sending a few friends some MDMA. But he also
+wondered why one single pill had been sent on such a long journey and
+how the people who mailed such small packages of drugs knew the
+recipients they were sending them to. Something about it felt peculiar.
+“There may be something else to this,” Jared told Mike as he took the
+envelope. He would need it to show his “babysitter.”
+      Every newbie agent in HSI was assigned one—a training officer—
+during their first year. A more seasoned officer who knew the drill, made
+sure you didn’t get into too much trouble, and often made you feel like a
+total piece of shit. Every morning Jared had to call his chaperone and tell
+him what he was working on that day. The only thing that made it
+different from preschool was that you got to carry a gun.
+      Unsurprisingly, Jared’s training officer saw no urgency to a single
+pill, and it was a week before he even consented to accompany his
+younger colleague on the “knock-and-talk”—to knock on the door of the
+person who was supposed to receive the pill and, hopefully, talk with
+them.
+      That day, as Jared’s government-issued Crown Victoria zigzagged
+through the North Side of Chicago, the small Rubik’s Cube that hung
+from his key chain swung back and forth in the opposite direction. His
+
+car radio was dialed into sports: the Cubs and White Sox had been
+eliminated from contention, but the Bears were preparing for an in-
+division contest against the Lions. Amid the crackle of the radio, he
+turned onto West Newport Avenue, a long row of two-story limestone
+buildings split into a dyad of top- and bottom-floor apartments. Jared
+knew this working-class neighborhood well. He’d followed the baseball
+games at nearby Wrigley Field when he was a kid. But now this was
+Hipsterville, full of fancy coffee shops, chic restaurants, and, as Jared
+was now learning, people who had drugs mailed to their houses from the
+Netherlands.
+      He was fully aware how ridiculous he might look in the eyes of his
+grizzled training officer. They were in one of the city’s safest precincts to
+question someone about a single pill of ecstasy. But Jared didn’t care
+what his supervisor thought; he had a hunch that this was bigger than one
+little pill. He just didn’t know how big—yet.
+      He found the address and pulled over, his chaperone close behind.
+They wandered up the steps and Jared tapped on the glass door of
+apartment number 1. This was the easy part, knocking. Getting someone
+to talk would be a whole different challenge. The recipient of the
+envelope could easily deny that the package was his. Then it was game
+over.
+      After twenty seconds the door lock clicked open and a young,
+skinny man dressed in jeans and a T-shirt peered outside. Jared flashed
+his badge, introduced himself as an HSI agent, and asked if David, the
+man whose name was typed on the white envelope, was home.
+      “He’s at work right now,” the young man replied, opening the door
+further. “But I’m his roommate.”
+      “Can we come inside?” Jared asked. “We’d just like to ask you a
+few questions.” The roommate obliged, stepping to the side as they
+walked toward the kitchen. As Jared took a seat he pulled out a pen and
+notepad and asked, “Does your roommate get a lot of packages in the
+mail?”
+      “Yeah, from time to time.”
+      “Well,” Jared said as he glanced at his training officer, who sat
+silently in the corner with his arms crossed, “we found this package that
+was addressed to him and it had some drugs inside.”
+      “Yeah, I know about that,” the roommate replied nonchalantly. Jared
+was taken aback by how casually the young man admitted to receiving
+
+drugs in the mail, but he continued with the questions, asking where they
+got these drugs from.
+      “From a Web site.”
+      “What’s the Web site?”
+      “The Silk Road,” the roommate said.
+      Jared stared back, confused. The Silk Road? He had never heard of
+it before. In fact, Jared had never heard of any Web site where you could
+buy drugs online, and he wondered if he was just being a clueless
+newbie, or if this was how you bought drugs in Hipsterville these days.
+      “What’s the Silk Road?” Jared asked, trying not to sound too
+oblivious but sounding completely oblivious.
+      And with the velocity of those descending airliners at O’Hare, the
+skinny roommate began a fast-paced explanation of the Silk Road Web
+site. “You can buy any drug imaginable on the site,” he said, some of
+which he had tried with his roommate—including marijuana, meth, and
+the little pink ecstasy pills that had been arriving, week after week, on
+KLM flight 611. As Jared scribbled in his notepad, the roommate
+continued to talk at a swift clip. You paid for the drugs with this online
+digital currency called Bitcoin, and you shopped using an anonymous
+Web browser called Tor. Anyone could go onto the Silk Road Web site,
+select from the hundreds of different kinds of drugs they offered and pay
+for them, and a few days later the United States Postal Service would
+drop them into your mailbox. Then you sniffed, inhaled, swallowed,
+drank, or injected whatever came your way. “It’s like Amazon.com,” the
+roommate said, “but for drugs.”
+      Jared was amazed and slightly skeptical that this virtual marketplace
+existed in the darkest recesses of the Web. It will be shut down within a
+week, he thought. After a few more questions, he thanked the roommate
+for his time and left with his colleague, who hadn’t said a word.
+      “Have you ever heard of this Silk Road?” Jared asked his training
+officer as they walked back to their respective cruisers.
+      “Oh yeah,” he replied dispassionately. “Everyone’s heard of Silk
+Road. There must be hundreds of open cases on it.”
+      Jared, somewhat embarrassed at having admitted he knew nothing
+about it, wasn’t deterred. “I’m going to look into it anyway and see what
+I can find out,” he said. The older man shrugged and drove off.
+      An hour later Jared bounded into his windowless office, where he
+waited for what seemed an eternity for his archaic Dell government
+
+computer to load up. He began searching the Department of Homeland
+Security database for open investigations on the Silk Road. But to his
+surprise, there were no results. He tried other key words and variations
+on the spelling of the site. Nothing. What about a different input box?
+Still nothing. He was confused. There were not “hundreds of open cases”
+on the Silk Road, as his training officer had claimed. There were none.
+      Jared thought for a moment and then decided to go to the next-best
+technology that any seasoned government official uses to search for
+something important: Google. The first few results were historical Web
+sites referencing the ancient trade route between China and the
+Mediterranean. But halfway down the page he saw a link to an article
+from early June of that year on Gawker, a news and gossip blog,
+proclaiming that the Silk Road was “the underground website where you
+can buy any drug imaginable.” The blog post showed screenshots of a
+Web page with a green camel logo in the corner. It also displayed
+pictures of a cornucopia of drugs, 340 “items” in all, including Afghan
+hash, Sour 13 weed, LSD, ecstasy, eight-balls of cocaine, and black tar
+heroin. Sellers were located all over the world; buyers too. You’ve got to
+be fucking kidding me, Jared thought. It’s this easy to buy drugs online?
+He then spent the entire rest of the day, and most of the evening, reading
+anything he could about the Silk Road.
+      Over the weekend, as he drove between antique fairs (his weekly
+ritual) near Chicago with his wife and young son, he was almost
+catatonically consumed with the drug Web site. Jared realized that if
+anyone could buy drugs on the Silk Road, anyone would: from middle-
+aged yuppies who lived on the North Side of Chicago to young kids
+growing up in the heartland. And if drugs were being sold on the site
+now, why not other contraband next? Maybe it would be guns, bombs, or
+poisons. Maybe, he imagined, terrorists could use it to create another
+9/11. As he looked at his sleeping son in the rearview mirror, these
+thoughts petrified him.
+      But where do you even start on the Internet, in a world of complete
+anonymity?
+      Finally, as the weekend came to a close, Jared started to formulate
+an idea for how he could approach the case. He knew it would be
+laborious and tedious, but there was a chance that it could also
+eventually lead him to the creator of the Silk Road Web site.
+
+     But finding the drugs and the drug dealers, and even the founder of
+the Silk Road, would be easy compared with the challenge of persuading
+his supervisor to let him work this case based on a single tiny pink pill.
+Even if he could convince his boss, Jared would also have to cajole the
+U.S. Attorney’s Office into supporting him in this pursuit. And there
+wasn’t a U.S. attorney in all of America who would take on a case that
+involved one measly pill of anything. Exacerbating all of this was the
+fact that thirty-year-old Jared was as green as they came. And no one
+ever—ever!—took a newbie seriously.
+     He would need a way to convince them all that this was bigger than
+a single pink pill.
+     By Monday morning he had come up with a scheme that he hoped
+his boss would not be able to ignore. He took a deep breath, walked into
+his supervisor’s office, and sat down. “You got a minute?” he said as he
+threw the white envelope on the desk. “I have something important I
+need to show you.”
+
+Five Years Earlier
+
+Chapter 2
+ROSS ULBRICHT
+
+
+R        oss, jump off a cliff.”
+              Ross Ulbricht stood there with a slightly dumbfounded look
+on his face as he peered over the edge of the bluff. Below him, Austin’s
+Pace Bend Lake curled into and around itself, leaving a forty-five-foot
+drop into the frigid water below.
+      “What?” Ross said with a goofy smile as he lifted his hands and
+pointed to his wide chest. “Why me?”
+      “Juuust do it,” his sister, Cally, replied, pointing at the rocks.
+Twenty-four-year-old Ross was a foot taller than her, so he bent his neck
+downward as he considered her command. Without warning, he
+shrugged, yelled “Okay,” and ran off the ledge and into the air, shrieking
+before plunging into the lake with a thundering splash.
+      The video camera clicked off.
+      It was just the beginning of a long day of filming a reality TV show
+audition tape that the brother-and-sister duo had been scripting for
+weeks, with help from their mother, Lyn. The plan was to start with the
+cliff scene and go from there. Ross’s older sister would take the lead,
+introducing the Ulbricht siblings by noting that they were “willing to do
+anything to win The Amazing Race, even jump off a cliff.” After blithely
+doing just that, the plan was to traipse around Austin putting on an over-
+the-top act for the camera to try to convince the producers of the show
+that Ross and Cally Ulbricht would be the perfect contestants.
+      As Ross looked up from the water to his sister and the rocks he had
+just leaped off, it was clear that this wasn’t the way he had imagined
+spending this summer off from college.
+
+     There was a movie in Ross’s head of an altogether different summer.
+In that film he had saved up for a ring and proposed to his perfect Texas
+girlfriend. In the script in his mind, she said yes (of course). Then the
+two lovebirds would graduate from the University of Texas at Dallas,
+him with a physics degree, and spend the next few months planning their
+wedding. They’d land good jobs, Ross as a researcher or theoretical
+physicist. They’d pop out a couple of babies, go to birthday parties and
+weddings. Grow old together. Live a happy life. The end.
+     But that version of Ross Ulbricht’s life never made it past the
+opening credits. While Ross had saved up for the perfect ring with which
+to propose, when he romantically asked his girlfriend for her hand in
+marriage (Say yes, please say yes), she instead said she had to tell Ross
+something (Well, this doesn’t sound good). At which point she admitted
+that during the past year or so she had cheated on him with several
+different men. (Several? As in more than one? Yes. Several.) To make
+matters worse, one of them was one of Ross’s best friends.
+     Fade to black.
+     At the base of the cliff, Ross scrambled out of the water and the
+Ulbricht family set off to their next shooting location. When the camera
+clicked back on, Ross and his sister stood in front of Austin’s skyline,
+taking turns explaining who they both were. Ross was “the brains” of
+their operation, his sister explained, and went on to say that he had
+studied physics and material science and even won a world record for
+creating the clearest crystal formation on earth.
+     As his sister spoke, Ross stared into the distance, a million thoughts
+climbing around in his mind like an animal lost in an elaborate maze
+searching for something. It was evident that there was something about
+this moment where Ross found himself that didn’t seem right. And yet it
+was unclear what it was or how this had happened.
+     He had been born in that very city, and even before he could utter
+the words “Mama” or “Dada,” it was instantly apparent to Lyn and her
+husband, Kirk, that there was something different about their son. As a
+toddler he was contemplative and understood things way beyond his
+years. He was never told, “Don’t run out into traffic!”; he just somehow
+knew not to, as if he came into the world with an instruction manual that
+other people didn’t have access to. At a young age he knew answers to
+mathematics questions his parents didn’t even understand. And while, as
+a teen, he engaged in normal kidlike activities—sports in the park, board
+
+game marathons, and ogling pretty girls—he often preferred to read
+about political theory, existentialism, or quantum mechanics.
+     But it wasn’t just that he was smart. He was genuinely kind too. As
+a boy he rescued animals. As an adult he opted for people. Yes, Ross was
+the person who would stop midsentence in a conversation and rush off to
+help an old lady cross the street, carrying her bags and stopping traffic as
+she slowly dawdled through an intersection.
+     Some who met him thought his overly altruistic attitude was a bit of
+an act. “How can anyone be that nice?” they’d say. But it was real, and it
+didn’t take long for the people to learn just how magnanimous he was.
+This was evident simply from the way he spoke, often sounding
+painfully folksy, using words like “golly,” “jeez,” and “heck.” If he had
+to curse, he would always say “fudge” in lieu of “fuck.”
+     He had his vices too. As a teenager he had discovered a penchant for
+mind-altering experiences, at least mild ones. He loved heading into the
+nearby woods with his pals, lighting up a joint, taking his shirt off, and
+climbing trees. At a house party after his high school prom, he drank so
+much beer that his date found him floating on an inflatable raft in the
+homeowner’s pool, still wearing his tuxedo, sneakers (he didn’t own
+dress shoes and had worn old tennis shoes to prom), and a pair of
+sunglasses.
+     Still, the smartest guy in every room was now standing there next to
+his sister in a park in Austin, competing to be on a reality TV show.
+     But what choice did he have? It wasn’t like he could go out west to
+Silicon Valley and get a job at a start-up. After the bubble had popped a
+few years earlier, companies that had been built on a wing and a prayer
+had siphoned people’s retirements into thin air and collapsed, leaving
+San Francisco a metaphorical no-fly zone. What about going east?
+Wasn’t there opportunity on Wall Street for someone as clever as Ross?
+No way. The banks were collapsing from the housing market crash. And
+he certainly couldn’t settle down and live happily ever after with his
+girlfriend; his dream of marriage and a white picket fence had been
+bulldozed by several other men.
+     That left graduate school, or jumping off a cliff.
+     He imagined reality TV fame and a pile of money as a slight detour
+on the way to some larger accomplishment. Ross was sure he had a
+grander purpose in life, though he wasn’t sure exactly what it would be.
+Maybe one day he’d figure out what that purpose was.
+
+     Just not today.
+     As the daylight faded and the Amazing Race shoot came to an end,
+Ross and his sister stood in front of the camera along the streets of
+Austin. He had slipped on some dark sweatpants and a thick black
+sweater to keep the evening cold at bay.
+     “Ross,” his sister asked, “what are you going to do with your half a
+million dollars when we win?”
+     He pretended to think for a moment and then said, “Oh, I think I’ll
+just throw it on the ground and roll around in it for a little while.”
+     “Well,” Cally replied as she lifted her hand to give her brother a
+high five, “we have to win The Amazing Race first.”
+     The camera clicked off again. While Ross stuffed the equipment
+from the shoot into the family car, he daydreamed about the opportunity
+that lay ahead and about the half a million dollars that he would surely
+win. He didn’t know that chance would never arrive. Ross would not be
+chosen to compete on the reality TV show—the first of many failures to
+come. And yet, as he hopped into the car next to his sister, he also didn’t
+know that in just five years he would be making that amount of money in
+a single day.
+
+Chapter 3
+JULIA VIE
+
+
+J    ulia Vie’s first week of college was probably the most difficult seven
+     days of her life—at least up until that point. She had arrived at Penn
+State a timid eighteen-year-old with no friends and even less direction.
+Yet before she had the opportunity to fit in, her life was shaken to its
+core. She was unpacking her suitcases in her dorm room, stuffing her
+clothes into drawers and stacking her favorite novels onto shelves, when
+she got the phone call. Her mother had died of cancer.
+     After the funeral, still in shock, Julia returned to Penn State in
+search of normalcy. Maybe, she reasoned, that would come in the form
+of a boyfriend. She pined for someone who would take care of her.
+Pamper her with affection and maybe spoil her with a few lavish dinners.
+     Instead she met Ross Ulbricht.
+     It was all one big accident. Julia had been aimlessly wandering
+around campus, thinking about her mother, when she found herself in
+one of the large buildings on Shortlidge Road. As she strolled through
+the old halls, she could hear the sound of bongos. Loud, thudding
+African instruments. She followed the beats and pushed open a door to
+find a group of men sitting in a semicircle thumping out tunes on djembe
+drums. Around them, half a dozen girls bounced to and fro.
+     Julia crept to the back of the room, mesmerized by her discovery,
+and soon learned that this was the Penn State NOMMO Club, an African
+drumming group. As she watched them play, out of the corner of her eye
+she noticed a disheveled young man confidently approaching her. He
+reached out a hand and introduced himself as Ross. Julia looked him up
+and down and, noticing he wasn’t wearing shoes, and that his shirt and
+
+shorts were torn and stained, thought he might be homeless. He looked
+like he hadn’t shaved in months.
+     As the music thudded around them, there was no hiding from Julia
+that this young homeless-looking man was attracted to her. And how
+could he not be? This lithe, pretty thing was stunning, with light brown
+skin, freckles sprinkled across her checks, and big eyes with fluttering
+lashes. She was exotic-looking too—half African American, half
+something else. She politely introduced herself as Julia and then quickly
+brushed him off, uninterested in a conversation with someone who
+looked like he hadn’t showered in weeks.
+     Julia assumed that was the end of it. But a week later she bumped
+into this Ross character again. Though this time something was different.
+Now he had shaved and was wearing pants—real pants—and shoes.
+     As they spoke, she was intrigued. He was funny, cute, and smart—
+so, so smart. He told her he was a graduate student at Penn State in the
+Department of Materials Science and Engineering. When she asked what
+that entailed, Ross explained that he was working on research to verify
+rare properties in crystalline materials and worked in spintronics and
+ferroic materials. The school even paid him a few hundred dollars a
+week for his research.
+     Within a week this freshman found herself going to dinner with
+Ross at a sushi restaurant off Route 35 and then, a few days later,
+heading back to his apartment. As he slipped off her shirt on the couch,
+and as she did the same in return, Julia didn’t know a lot about the man
+she was about to fool around with, but she would soon learn. As he lay
+almost naked on top of her, there was a click at the front door and Ross’s
+roommates walked in. “Let’s go to my room,” Ross said as they giggled
+and ran out of the living room.
+     He led her down a stairway into a basement that was dim, with
+slivers of light leaking inside from the tiny windows.
+     To Julia it smelled almost like wet cement, mildew, or both. “This is
+your bedroom?” she asked in disbelief as her bare feet stepped on the
+cold concrete floor.
+     “Yes,” Ross replied proudly. “I live down here for free.” Julia raised
+her eyebrows as she stood in the middle of the basement, surveying the
+bizarre setting. There was a bed next to a space heater. Cardboard boxes
+were strewn about like a kids’ fortress. It looked like a prison cell.
+
+     She had figured Ross was relatively frugal on their first date at the
+sushi restaurant when he picked her up in a doddering pickup truck older
+than she was. On the second date she had learned that he didn’t care for
+material things either, when he arrived looking like a bass player in a
+Seattle grunge band. (Ragged shorts, a dirty shirt, and shoes that had
+previously belonged to someone from a geriatric home.) But as she sat
+on his bed in the basement, looking at walls of chipped, unpainted
+Sheetrock, it crystallized for Julia that Ross really, really didn’t have
+much money and really, really didn’t care for the objects most people
+lust after in life.
+     “Wait, why do you live down here?” she asked as they lay on the
+bed, Ross trying to pick up where they had left off on the couch.
+     He paused to explain that he liked to live economically to prove to
+himself that he could. Why pay for an apartment when you could live in
+this mildew-ridden castle for free? Julia scowled as he spoke. It wasn’t
+just about saving money, he explained. His lifestyle was also part of an
+internal experiment to see how far he could push himself to extremes
+without any wants or needs. For example, he had recently chosen not to
+shower with hot water for a month, just to test his own resilience. (“You
+get used to the cold after a while,” he bragged.) That wasn’t all. Over the
+summer, Ross proudly told Julia, he had survived off a can of beans and
+a bag of rice for an entire week.
+     “What about coffee?” she asked.
+     “I don’t drink it.”
+     “You’re so cheap,” she joked.
+     The shower and basement tests were only the beginning of Ross’s
+peculiarities. At the foot of his bed there were two garbage bags, which
+he casually confessed were his “closet.” One bag was for clean clothes,
+the other for dirty. Every item of clothing he owned—every sock, every
+shirt, and those geriatric shoes—was a hand-me-down from a friend.
+     “Oh, no, no, no,” Julia said as she batted her eyelashes at him.
+“We’re going to fix this; I’m going to take you shopping for some new
+clothes that actually fit you.”
+     “Sure,” Ross said as he went in to kiss her again.
+     But there were still things she wanted to learn about Ross. More
+questions about this strange yet brilliant man. “What are those books?”
+she asked, pointing to the pile of titles that lay near his bed.
+
+     At this query Ross paused and was attentive with his answer. He had
+explained to her on their first date that in addition to joining the
+NOMMO drumming club, he was also an avid member of a club at Penn
+State called the College Libertarians, a political group that met once a
+week to discuss libertarian philosophies and to read books on economics
+and theory. The books—penned by Murray Rothbard, Ludwig von
+Mises, and other visionaries—were what he read for fun when he wasn’t
+devouring applied physics papers.
+     When Julia asked what libertarianism was, Ross, without judgment,
+explained: everything—from what you do with your life, to what you put
+in your body—should be up to each individual, not the government.
+     If it hadn’t been for how smart Ross was, Julia might have walked
+out of the basement that day and never looked back. If it hadn’t been for
+how handsome he was, she might never have answered the phone after
+their early dates. And if it hadn’t been for Ross’s assertiveness, which
+young Julia had never experienced in a man before and needed more
+than anything at this sad point in her life, she might not have agreed to
+become his girlfriend in the coming weeks.
+     Instead she was deeply intrigued by this peculiar and possibly
+perfect man. He looked back at her, smiling as he leaned in to kiss her
+again. It was clear to her that Ross was smitten. She, in turn, tried not to
+let on how besotted she was becoming with him. But what wasn’t clear
+to either of them, as they rolled around on his dinky bed in the basement,
+was that the relationship they were about to embark on would be the
+most tumultuous romance of Ross’s and Julia’s adult lives.
+     And, for Ross, it would be his last.
+
+Chapter 4
+THE DEBATE
+
+
+S      tudents with backpacks and books rushed by one another as they
+       shuffled into the Willard Building at Penn State. The lights inside
+the building flickered on as the fall sun set over campus. There, amid the
+normalcy of college life, Ross Ulbricht was pacing in one of the large
+lecture rooms, preparing for a school debate.
+     The room where he stood was wide and deep, with rows of chairs
+that would soon be filled by the students shuffling inside—all people
+who were there to hear tonight’s discussion among the College
+Libertarians, the College Republicans, and the College Democrats on a
+number of U.S. election–related topics, including whether drugs should
+be legalized in the United States.
+     It had been more than a year since Ross had failed to make it onto
+The Amazing Race, but none of that mattered now. Life at Penn State
+was pretty spectacular, mostly because of the school clubs he had joined.
+     Drum group was bewitching (Ross had become so obsessed with
+drumming that he would play the instrument in his head while he lay in
+bed at night). And then there was the libertarian club, where Ross
+showed up for every single meeting and had, over the past year,
+immersed himself in every facet of libertarian political philosophy. He
+flew around the country to libertarian conferences to hear experts speak
+(the club paid his way). He also spent countless hours sitting in the
+Corner Room bar along College Avenue with Alex, the club’s president,
+and other members, discussing and honing his beliefs about the
+government’s role in society and how to reduce its unfair and often
+inhumane heavy-handedness.
+
+     While enthralling and stimulating, this was all coming at a price.
+Ross’s obsession with the clubs was having a negative effect on his
+schoolwork.
+     Though that wasn’t the only distraction in his life affecting his
+studies. There was also his now-girlfriend, Julia. The two lovebirds—it
+hadn’t taken long for the two to say “I love you”—spent almost every
+moment together. As this was going to be Julia’s first Christmas without
+her mother, he invited her to come to Austin for the holidays. Before
+they left, he snuck into his Penn State laboratory and created a crystal
+that he fashioned into a ring as a gift for her.
+     Ross appreciated that Julia would sit for hours and listen to him talk
+about his beliefs, including one of the topics of tonight’s debate, which
+Ross knew better than anyone: the reformation of the American drug
+laws. “Take your seats, please,” the professor managing the discussion
+croaked to the audience. “We’re about to begin.” Ross, in rare form with
+his tucked-in shirt, sat down at a desk next to two other College
+Libertarians. There were some brief introductions from the professor,
+and then the room fell quiet.
+     “It is not the government’s right to tell the people what they can and
+cannot put in their bodies,” Ross began, going on to explain that drugs—
+all drugs—should be legalized, as it would make society safer and people
+have a right to do what they want with their bodies.
+     There were only about forty people in the audience at the debate,
+and most were in attendance only because it earned them extra credit
+from their poli-sci professor. But Ross took the discussion as earnestly as
+if he were about to step in front of the U.S. Congress.
+     The College Republican responded to his arguments: “How can you
+legalize something that kills tens of thousands of people a year?” The
+College Democrat agreed.
+     Ross calmly countered, “So do you think we should outlaw Big
+Macs from McDonald’s too, because people gain weight and have heart
+attacks and die as a result of them?”
+     As was always the case with the drug debate, Ross’s opponents
+quickly grew flustered. They tried throwing arguments back at him, but
+there was nothing they could say that Ross didn’t have a retort for.
+     “And should we outlaw cars because people get into car accidents
+and die?” Ross pressed his opposition. He offered arguments defending
+people who smoked pot, and even those who took heroin in the privacy
+
+of their own homes, noting that they were no different from someone
+who has a glass of wine after work to relax.
+     As for the violence around drug sales, he argued that this savagery
+existed only because the government imposed such harsh and evil laws
+to try to deter the sale of drugs, and dealers had to employ nefarious
+means to protect themselves in the wars that erupted on the streets.
+“There are no gang wars over the sale of alcohol or Big Macs, because
+those are legal,” he continued. And on top of it all, he reasoned, if drugs
+were legalized, then they would eventually be sold in regulated form.
+Bad drugs, cut with rat poison or talcum powder, would disappear from
+the marketplace.
+     “It’s someone’s body and it belongs to them,” Ross said as he
+looked out at the audience. “And the government has no right to tell
+them what they can and cannot do with it.”
+     Ross knew in his heart that his arguments were sound and that he
+had thought through every aspect of the war on drugs. What wasn’t clear
+to him still, and what he kept asking himself in the hours between
+school, his extracurricular activities, and his girlfriend, was what he
+could do with those passionate beliefs to help change what he saw as the
+harmful and tyrannical drug laws in America.
+
+Chapter 5
+JARED’S KHAT
+
+
+N       o.”
+             That was it. One word. A nonnegotiable syllable.
+     “No,” Jared said again.
+     His supervisor looked at him in disbelief, unsure if he had really just
+heard a rookie Customs and Border Protection officer refuse a direct
+order. (Yes, he had. He definitely had.) The peon—five-foot-nothing,
+twenty-six-year-old Jared Der-Yeghiayan—looked even younger than
+normal as he sat across from his older, rotund director—like a kid sitting
+in a principal’s office, his legs swinging back and forth in the chair, his
+feet never coming close to the floor.
+     Jared didn’t feel he had much to lose with the answer. Customs and
+Border Protection wasn’t exactly his dream job. He had ended up here
+only because he didn’t have a choice if he was going to pursue his dream
+of working in law enforcement. Either he continued to work in the movie
+theater down in Lincolnshire, or he could come to Chicago O’Hare and
+stamp people’s passports for a living.
+     Jared had tried to get into the Secret Service, his dreamiest dream
+job. But the examiner, an American-as-they-come questions-and-answers
+man, had probed Jared about his father, a sitting U.S. judge of Armenian
+extraction who had fled Syria during the genocide years earlier. At first
+Jared had answered politely, but few things could rile him up as much as
+doubts about his family’s allegiance to America. Needless to say, after a
+heated debate, he didn’t get the job.
+     Soon afterward, Jared had applied to the DEA, but he’d gotten into
+another overwrought debate with the polygraph tester over what
+constitutes a crime. He didn’t get that job either.
+
+      The U.S. Marshals Service, Department of Homeland Security, and
+Federal Bureau of Investigation all said no to Jared because he didn’t
+have a degree. He had dropped out of college after two weeks, with no
+patience for being judged by professors, and even less tolerance for the
+time their classes demanded. Besides, what was the point of four years of
+school when most of the people he knew who had gone through college
+still couldn’t get a “real” job? He walked off campus one afternoon and
+never went back.
+      At the behest of his father, Samuel, who had once run the agency
+overseeing Customs and Border Protection, Jared settled for the most
+monotonous government job, stamping passports day after day.
+      His hope was that this gig would lead to something bigger and
+better. Which it had, but as he challenged his supervisor with that
+repeatedly uttered “no,” it was becoming obvious that, as per usual, Jared
+was starting to piss everyone off.
+      This particular debacle had started a year earlier, in late 2007. After
+a few dull years on the passport line, Jared had been given the
+opportunity to try to find people smuggling drugs into the United States.
+Catching drug smugglers sounded like fun and sexy work, but not with
+the kind of drugs that Jared had been tasked with finding. His quest was
+to catch people who were sneaking a speedlike substance called khat into
+America. Unlike similar drugs, such as cocaine, which were processed in
+a lab or jungle somewhere, khat was a leafy green plant and therefore
+more difficult to identify than large bricks of white powder. Since it was
+so mild, more akin to drinking some intense coffee than snorting a line of
+blow, khat was also the least important drug for anyone in government to
+go after.
+      But Jared assumed the task of finding khat with the same fanatical
+compulsion as someone assigned to capture the world’s most evil
+terrorists. He printed out hundreds of flight logs of people who had been
+caught with khat in the past, laid all the documents out on his living
+room floor as if he were Carrie Mathison on Homeland, and searched for
+similarities among known smugglers. He scrutinized every detail of each
+arrest until he found a pattern.
+      The first clue: all of the smugglers had booked reservations the day
+before a flight. Second, the couriers used only Gmail or Yahoo! e-mail
+accounts. And third, they had (obviously fake) phone numbers that used
+a shared formula. With these hints, and others, he searched through the
+
+list of incoming passengers arriving at O’Hare who fit his profile.
+Eventually he identified an inbound passenger who he believed would be
+smuggling the drug.
+      The following day customs officials pulled that man off an incoming
+flight, opened his suitcase, and discovered it was lined with khat. (Holy
+shit! It worked.) The same thing happened each subsequent time Jared
+ran his search on the incoming Chicago passenger database: they pulled
+khat out of the bag.
+      Jared’s profiling worked so well that he started to search through the
+national databases, experimenting with his theory on other U.S. airports.
+And sure enough, it worked every time. Customs officials at JFK would
+be told about a target, at which point they would open the suitcases of
+the passenger Jared had identified and subsequently find bags of the drug
+hidden in socks, shirts, and other crevices of the luggage.
+      But there were a couple of snags, not the least of which was that
+JFK agents believed that khat was a pointless drug to go after in the first
+place. There were no nightly news briefings about officials finding a
+pound of khat on a flight from the United Kingdom and no awards being
+handed out to customs officers for these arrests. To make matters worse,
+Jared’s success made other agents look ineffective by comparison. Not
+getting credit on a bust meant you couldn’t climb the bureaucratic ladder
+to increase your pay and vacation time. And after enough unofficial
+complaints had come in, Jared was called into his supervisor’s office.
+      “You have to play by the rules if you want to be successful here,”
+Jared’s supervisor said. “You’re pissing off people all over the place and
+—”
+      “No,” Jared interrupted.
+      Again? Another no? What the fuck was wrong with this guy?
+      “Look, I’m just doing my job,” Jared tried to reason. “I’m following
+the trends and—”
+      “Yes, but you’re doing your job out of your jurisdiction,” the boss
+barked. “You’re assigned to Chicago, and that’s all you’re supposed to
+do: find shit in Chicago.”
+      Jared didn’t do well when he was told what to do, and his temper
+was starting to flare. He had been given an assignment that he had pulled
+off in spades, but because of typical government bullshit, he was being
+told he was doing a less effective job. Shouldn’t he be getting praise and
+applause?
+
+     “You see this?” Jared said, pointing to the gold and black Customs
+and Border Protection (CBP) badge clipped to his shirt. “The last time I
+looked, it said, ‘the United States of America’ on it, and I’m pretty sure
+that JFK airport is in the United States of America.”
+     The supervisor looked back at Jared in shock. But the peon kept
+going.
+     “I won’t talk to you about this in person anymore,” Jared said as he
+stood up and walked toward the door. “If you want to discuss this again,
+please put it in writing.” And in one brief moment the supervisor had just
+learned a lesson that everyone who met Jared eventually learned: he
+didn’t play well with others. A trait of Jared’s that would soon prove to
+be his biggest asset, and his most antagonistic hindrance.
+
+Chapter 6
+THE BONFIRE
+
+
+R       oss swerved his truck through the hills and away from Austin.
+        The sun was setting over the wide Texas sky and Julia sat to his
+right, staring out the window at the seemingly unending rows of trees.
+     “Cedars,” Ross said.
+     “Huh?” she replied, turning toward him.
+     “The trees; they’re cedars.” She looked back at the masses of green
+foliage that lined the edge of the curvy road. “Texans hate them,” Ross
+added. “They can’t get rid of them. They’ve tried all of these different
+approaches, but nothing works.” A few moments later he finished the
+thought: “Nature always wins.”
+     Julia listened and contemplated today’s lesson about Texas. Ross
+was constantly offering new tidbits of information about her new home
+state. He was happy to be her on-call historian and twenty-four-hour tour
+guide, taking her to his favorite coffee shops, burger joints, and parks.
+He had shown her Pace Bend Lake, one of the best spots to cliff jump.
+And he’d cited innumerable facts about local buildings and sights.
+     Ross had introduced her to his family, and she had started to grow
+close to his sister, Cally (though their mother was somewhat cold to
+Ross’s new girlfriend). Ross had even trusted Julia enough to show her
+his secret collection of Dungeons & Dragons miniatures, which he kept
+hidden in his old bedroom at his parents’ house. One afternoon he had
+nervously laid out the dozens of intricately painted fantasy statuettes that
+had been wrapped safely in boxes and tucked away under his bed.
+     Ross appreciated that Julia was so supportive of his ideas, even if
+some of them didn’t work out so well, like Retracement Capital
+
+Management, an investment fund that Ross had tried to start recently,
+which had gone bust before it had even had a chance to go boom.
+      “So these are all your friends from high school?” Julia asked as she
+turned away from the cedar trees.
+      “Yeah,” he replied cheerfully. “These are all kids I hung out with at
+Westlake.” Julia knew they were getting close, as she could see the
+orange embers of a fire spitting into the air in front of a small house.
+“I’m really excited to see them all,” Ross said as he slowed the truck.
+      Ross had returned to Texas a few months earlier, settling back into
+life in Austin as if he had never left. He hadn’t expected to end up back
+there, but his college obsession with the libertarian club had come at a
+cost. He had been so focused on the exploration of his new ideals that he
+had failed the candidacy exam for his Ph.D. program, where he was
+supposed to continue his research in the “growth of EuO thin films by
+molecular beam epitaxy.” But there was some serendipity in his failing
+the exam. All those hours talking politics had made him realize that there
+was, at least for him, more to life than physics. So he took his master’s
+and went south again. He had persuaded nineteen-year-old Julia to drop
+out of school and follow him. Yet for both of them the transition had
+been bittersweet.
+      For Julia, leaving Pennsylvania, where she had lived for so long, and
+going to a state that seemed—largely and without apology—racist and
+staunchly Republican had been jarring. But Ross’s corner of the Lone
+Star State was (mostly) different. While a majority of Texas backed
+George W. Bush, and were against gays and abortion, the Austin area
+was more liberal and aligned with her own values, filled with Ron Paul
+supporters who believed that the government was too big, too powerful,
+and too in people’s business.
+      For Ross the reintegration had been surprisingly hard. He had left
+Penn State without any idea of what to do next. He wanted desperately to
+do something in line with his libertarian ideals. He wanted to do
+something that would make him money. And, maybe most of all, he
+wanted to make his parents proud. Finding a career that met all of these
+goals was, it had become apparent, all but impossible. But that didn’t
+stop him from talking about his new belief system to anyone who would
+listen.
+      When he bumped into childhood friends at old local bars, rather than
+revel in distant memories of the past, Ross wanted to talk about

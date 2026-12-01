@@ -65,7 +65,10 @@ force response using [physical-dynamics.md](../physical-interaction-direction/re
      - Cuộn giấy in: Giấy tuôn ra phải cuộn từ từ, nhịp nhàng theo lời nói, có độ phấp phới ngẫu nhiên (`flutter`).
      - Gạt cầu dao / Dập nắp: Chạm điểm đáy phải có độ rung lắc tắt dần và sóng xung kích (`shockwaves`) tỏa ra xung quanh.
 
-6. **Scene-Level Layout Stability (Không dịch chuyển layout giữa chừng)**: Mỗi phân cảnh (scene) phải giữ cố định bố cục từ đầu đến cuối, TUYỆT ĐỐI KHÔNG dịch chuyển layout hay trượt motion graphic lên xuống giữa chừng (`centerShift` gây rối mắt). Nếu scene đó có mặt người nói thì người nói phải hiện diện xuyên suốt 100% thời lượng scene đó (motion graphic nằm cố định ở nửa trên). Nếu scene đó là cảnh thuần motion graphic (không có người nói), toàn bộ cụm đồ họa phải nằm cố định ngay trung tâm màn hình (`justifyContent: 'center'`) từ đầu đến cuối scene.
+6. **Scene-Level Layout Stability & Staging Alternation (Ổn định cảnh & Luân phiên bố cục)**:
+   - Trong từng phân cảnh: Giữ cố định bố cục từ đầu đến cuối, không trượt dịch chuyển giữa chừng (`centerShift`).
+   - **Luân phiên nhịp điệu toàn video**: Không để 100% các cảnh bị gò bó ở nửa trên. Xen kẽ nhịp nhàng: Cứ 1–2 cảnh split (motion trên, người nói dưới) thì chuyển sang 1 cảnh **Motion Graphic nằm chính giữa màn hình** (`CenterMotionStage`), ẩn người nói để tập trung tối đa vào ẩn dụ/thao tác thị giác, phụ đề đưa xuống vùng an toàn đáy (`top: 1540`).
+   - **Mật độ thị giác**: Gom gần các thành phần liên quan (Proximity), card danh sách giữ width 580px–620px không để rỗng ở giữa; icon và số liệu to rõ trên màn hình dọc.
 7. **Title vs Caption Decoupling & Typography**: Titles strictly serve as editorial chapter markers and concept anchors (`EyebrowHeader` + Fraunces 64-72px). Never repeat spoken voiceover/caption sentences in the title. Xuống dòng tiêu đề cân đối theo cụm nghĩa, không để từ đơn côi (orphan word) rớt dòng.
 8. **TikTok / Shorts Safe Zone**: Chừa lề phải tối thiểu 140px (tránh cụm nút tương tác Like/Share/Comment) và lề đáy tối thiểu 440px (phụ đề đặt ở `y <= 1500px` để tránh bị đè bởi username và thanh nhạc TikTok).
 
@@ -140,7 +143,13 @@ export const theme = {
 
 ## 2. Motion Physics & Remotion Animation Engine
 
-### A. Spring Physics Standard Configurations
+### A. GSAP Easing Standard (Tiêu chuẩn chuyển động mượt GSAP)
+Để tránh hiện tượng spring lề mề hoặc rung giật đuôi (micro-jitter), mọi animation card giấy, icon và panel **ưu tiên dùng GSAP Easing** qua module `src/motion/gsap.ts`:
+- **Card lướt vào**: Dùng `getGsapEase('power3.out')` trong 14–18 frames.
+- **Icon / Badge nảy**: Dùng `getGsapEase('back.out(1.7)')` trong 12–15 frames.
+- **Chuỗi Timeline**: Dùng `useGsapTimeline((tl) => { ... })` khóa theo frame (zero-drift).
+
+### B. Spring Physics Standard Configurations
 Derive animation from `useCurrentFrame()` with configured fps and shared events. Use easing/interpolation,
 spring, holds or baked tracks as appropriate; do not use autonomous CSS transitions. These spring configs are examples:
 
@@ -650,3 +659,47 @@ Do not rerender the full video just to verify output existence. Apply the projec
 - After approval, was the one review grid inspection recorded, along with contact/settle/playback findings?
 
 See [quality-and-acceptance.md](../ai-video-pipeline/references/quality-and-acceptance.md).
+
+
+
+### TIÊU CHUẨN HIỆU ỨNG CAPTION CHÍNH (MASTER CAPTION SPECIFICATION - BẮT BUỘC)
+Theo quy chuẩn giao diện chính thức từ User:
+1. **Kích thước & Trọng lượng chữ**:
+   - `fontSize`: **64px - 68px** (cực kỳ rõ ràng, dễ đọc trên thiết bị di động).
+   - `fontWeight`: **900** (Heavy / Black), font Inter hoặc hệ sans-serif đậm nét, `letterSpacing`: `-1.5px`.
+2. **Hiệu ứng xuất hiện (Transition In)**:
+   - **Từng chữ một xuất hiện** theo đúng timestamp `word.start_frame` từ Whisper forced alignment.
+   - **Mờ hiện rõ dần (Fade-in + subtle translate)**:
+     - Trước `word.start_frame`: từ đó hoàn toàn ẩn (`opacity: 0`).
+     - Trong 4–5 frame từ `word.start_frame`: `opacity` mượt mà từ `0 -> 1`, kết hợp `translateY` nhẹ từ `6px -> 0px`.
+     - Tuyệt đối không hiện sẵn toàn bộ câu rồi đổi màu như karaoke cổ điển.
+3. **Màu sắc & Phân cấp Keyword**:
+   - **Từ khóa quan trọng (Keywords / Brand / Số lượng / Điểm nhấn)**: Được highlight bằng **màu cam rực rỡ** (`#C85228` hoặc `#E26543`), có `textShadow` ấm nhẹ (`0 4px 18px rgba(200, 82, 40, 0.22)`).
+   - **Các từ thông thường**: Màu than đen đậm (`#2E2D2B` hoặc `#1A1A1A`), `textShadow` nhẹ (`0 2px 10px rgba(0,0,0,0.08)`).
+4. **Vị trí theo Staging**:
+   - Khi có người nói (`split`): Nằm nổi bật ở khoảng giữa Motion Graphic và Speaker (`top: 915px - 925px`).
+   - Khi UI toàn màn hình (`ui-full`): Nằm ở vùng an toàn dưới đáy (`top: 1540px`).
+
+---
+
+## 10. Paper 2.0 Motion Profile & Production Safeguards (Bài Học Thực Chiến)
+
+Tổng hợp chuẩn thẩm mỹ đã kiểm chứng từ `paper-2026-11-28` và các quy tắc chống lỗi bắt buộc:
+
+1. **Phong cách Motion Graphic chuẩn (GSAP + Interactive Editorial)**:
+   - **Curve chuyển động**: Ưu tiên deterministic GSAP easings (`easeExpo`, `easeBack`, `easeIO`, `staggered`) thay cho spring lỏng lẻo bị rung đuôi; mỗi scene giữ nhịp 3 thì rõ ràng: `title vào -> cơ chế tương tác chạy -> trạng thái kết quả lắng lại dễ đọc`.
+   - **Độ tương phản nền & card**: Nền giấy ấm (`#FAF8F5` / `#F7F3EA` hoặc texture giấy) để card `#FFFFFF` nổi khối rõ ràng; tránh nền `#FEFEFA` quá trắng làm card chìm vào nền.
+   - **Tỉ lệ icon & căn khung tuyệt đối**: Icon chính trong tile/card chiếm **50–60%** ô chứa (không vẽ nhỏ lọt thỏm); mọi khung highlight bao quanh vật thể (ví dụ viền cam quanh sách/thẻ) phải tính theo đúng tâm hình học (`left/top/width/height`) của vật thể đích, không căn ước lượng.
+   - **Tối giản nhãn thừa**: Khi đã có `ProgressPillBar` (`01..05`), **không** lặp thêm dòng chữ phụ `Project 01..05` phía dưới làm rối mắt.
+2. **Tách đôi Ink Token cho đa định dạng (`PAPER_INK` vs `CARD_INK`)**:
+   - Khi dùng chung 1 bộ scene cho nhiều định dạng (`Paper`, `Talking-Head`, `Long 16:9`, `B-Roll`), **bắt buộc** tách:
+     - `PAPER_INK = 'var(--paper-ink, #1E1D1B)'` cho tiêu đề, nhãn, đường nét đặt **trực tiếp ngoài nền** (để Talking-Head ghi đè thành `#FFFFFF`).
+     - `CARD_INK = '#1E1D1B'` cho **mọi chữ, icon, stroke nằm bên trong card/pill sáng** (như `T2..T6`, pill `01..05`, bong bóng chat, ô input) để không bị tàng hình thành chữ trắng trên nền trắng.
+3. **Khung Paper Split-Screen & Long 16:9**:
+   - **Paper 9:16 Split**: Khung người nói `820×800` bo góc ở `top: 1120` (chừa phần trên thoáng cho motion graphic, không che caption).
+   - **Long 16:9**: Bố cục 2 cột (speaker bên trái, motion stage bên phải **căn giữa theo chiều dọc**), caption nằm đáy vùng phải.
+4. **Quy tắc Chống Lỗi Render & Studio (Zero-Crash Checklist)**:
+   - **Kiểm đúng tên & đuôi asset trong `public/`**: Luôn xác nhận đúng `.png` / `.jpg` thực tế trên đĩa trước khi viết `staticFile(...)` (sai đuôi sẽ làm `remotion render` crash `Failed 3 times`).
+   - **Không xóa `temp/_system/remotion/public-*`** khi Remotion Studio (`pnpm dev`) đang chạy vì sẽ gây lỗi 404 toàn bộ ảnh/video tĩnh.
+   - **Scoped Tailwind CSS v4**: Luôn giới hạn `@import "tailwindcss" source("../src");` và `@source "../videos/**/*.tsx";` trong `src/index.css` để webpack không quét nhầm file media/temp.
+   - **Âm thanh / SFX**: Không tự giữ SFX mặc định; chỉ dùng SFX khi phù hợp/được yêu cầu, bỏ ngay khi người dùng muốn giọng nói sạch.

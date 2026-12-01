@@ -1,0 +1,780 @@
+[
+  {
+    "id": "seg_01",
+    "text": "Công cụ AI miễn phí này giúp bạn quét tìm khách hàng tiềm năng không giới hạn tại bất kỳ khu vực nào mà chẳng tốn một xu.",
+    "startFrame": 0,
+    "endFrame": 198,
+    "words": [
+      {
+        "word": "Công",
+        "startFrame": 0,
+        "endFrame": 5
+      },
+      {
+        "word": "cụ",
+        "startFrame": 5,
+        "endFrame": 9
+      },
+      {
+        "word": "AI",
+        "startFrame": 9,
+        "endFrame": 17
+      },
+      {
+        "word": "miễn",
+        "startFrame": 17,
+        "endFrame": 24
+      },
+      {
+        "word": "phí",
+        "startFrame": 24,
+        "endFrame": 28
+      },
+      {
+        "word": "này",
+        "startFrame": 28,
+        "endFrame": 41
+      },
+      {
+        "word": "giúp",
+        "startFrame": 41,
+        "endFrame": 46
+      },
+      {
+        "word": "bạn",
+        "startFrame": 46,
+        "endFrame": 52
+      },
+      {
+        "word": "quét",
+        "startFrame": 52,
+        "endFrame": 58
+      },
+      {
+        "word": "tìm",
+        "startFrame": 58,
+        "endFrame": 64
+      },
+      {
+        "word": "khách",
+        "startFrame": 64,
+        "endFrame": 71
+      },
+      {
+        "word": "hàng",
+        "startFrame": 71,
+        "endFrame": 75
+      },
+      {
+        "word": "tiềm",
+        "startFrame": 75,
+        "endFrame": 84
+      },
+      {
+        "word": "năng",
+        "startFrame": 84,
+        "endFrame": 88
+      },
+      {
+        "word": "không",
+        "startFrame": 88,
+        "endFrame": 95
+      },
+      {
+        "word": "giới",
+        "startFrame": 95,
+        "endFrame": 102
+      },
+      {
+        "word": "hạn",
+        "startFrame": 102,
+        "endFrame": 112
+      },
+      {
+        "word": "tại",
+        "startFrame": 112,
+        "endFrame": 122
+      },
+      {
+        "word": "bất",
+        "startFrame": 122,
+        "endFrame": 128
+      },
+      {
+        "word": "kỳ",
+        "startFrame": 128,
+        "endFrame": 131
+      },
+      {
+        "word": "khu",
+        "startFrame": 131,
+        "endFrame": 138
+      },
+      {
+        "word": "vực",
+        "startFrame": 138,
+        "endFrame": 142
+      },
+      {
+        "word": "nào",
+        "startFrame": 142,
+        "endFrame": 153
+      },
+      {
+        "word": "mà",
+        "startFrame": 153,
+        "endFrame": 165
+      },
+      {
+        "word": "chẳng",
+        "startFrame": 165,
+        "endFrame": 172
+      },
+      {
+        "word": "tốn",
+        "startFrame": 172,
+        "endFrame": 176
+      },
+      {
+        "word": "một",
+        "startFrame": 176,
+        "endFrame": 184
+      },
+      {
+        "word": "xu.",
+        "startFrame": 184,
+        "endFrame": 198
+      }
+    ]
+  },
+  {
+    "id": "seg_02",
+    "text": "Nó có tên là Google Maps Scraper Kit, một công cụ cào dữ liệu mã nguồn mở hoàn toàn miễn phí chạy trên máy tính của bạn.",
+    "startFrame": 203,
+    "endFrame": 386,
+    "words": [
+      {
+        "word": "Nó",
+        "startFrame": 203,
+        "endFrame": 205
+      },
+      {
+        "word": "có",
+        "startFrame": 205,
+        "endFrame": 210
+      },
+      {
+        "word": "tên",
+        "startFrame": 210,
+        "endFrame": 214
+      },
+      {
+        "word": "là",
+        "startFrame": 214,
+        "endFrame": 220
+      },
+      {
+        "word": "Google",
+        "startFrame": 220,
+        "endFrame": 231
+      },
+      {
+        "word": "Maps",
+        "startFrame": 231,
+        "endFrame": 242
+      },
+      {
+        "word": "Scraper",
+        "startFrame": 242,
+        "endFrame": 253
+      },
+      {
+        "word": "Kit,",
+        "startFrame": 253,
+        "endFrame": 262
+      },
+      {
+        "word": "một",
+        "startFrame": 269,
+        "endFrame": 273
+      },
+      {
+        "word": "công",
+        "startFrame": 273,
+        "endFrame": 280
+      },
+      {
+        "word": "cụ",
+        "startFrame": 280,
+        "endFrame": 284
+      },
+      {
+        "word": "cào",
+        "startFrame": 284,
+        "endFrame": 290
+      },
+      {
+        "word": "dữ",
+        "startFrame": 290,
+        "endFrame": 298
+      },
+      {
+        "word": "liệu",
+        "startFrame": 298,
+        "endFrame": 300
+      },
+      {
+        "word": "mã",
+        "startFrame": 300,
+        "endFrame": 306
+      },
+      {
+        "word": "nguồn",
+        "startFrame": 306,
+        "endFrame": 314
+      },
+      {
+        "word": "mở",
+        "startFrame": 314,
+        "endFrame": 318
+      },
+      {
+        "word": "hoàn",
+        "startFrame": 318,
+        "endFrame": 326
+      },
+      {
+        "word": "toàn",
+        "startFrame": 326,
+        "endFrame": 330
+      },
+      {
+        "word": "miễn",
+        "startFrame": 330,
+        "endFrame": 338
+      },
+      {
+        "word": "phí",
+        "startFrame": 338,
+        "endFrame": 344
+      },
+      {
+        "word": "chạy",
+        "startFrame": 344,
+        "endFrame": 352
+      },
+      {
+        "word": "trên",
+        "startFrame": 352,
+        "endFrame": 360
+      },
+      {
+        "word": "máy",
+        "startFrame": 360,
+        "endFrame": 366
+      },
+      {
+        "word": "tính",
+        "startFrame": 366,
+        "endFrame": 370
+      },
+      {
+        "word": "của",
+        "startFrame": 370,
+        "endFrame": 377
+      },
+      {
+        "word": "bạn.",
+        "startFrame": 377,
+        "endFrame": 386
+      }
+    ]
+  },
+  {
+    "id": "seg_03",
+    "text": "Kết hợp cùng Claude để tự động hóa toàn bộ quy trình, bạn chỉ cần nhập tên thành phố và lĩnh vực kinh doanh muốn nhắm tới.",
+    "startFrame": 391,
+    "endFrame": 584,
+    "words": [
+      {
+        "word": "Kết",
+        "startFrame": 391,
+        "endFrame": 397
+      },
+      {
+        "word": "hợp",
+        "startFrame": 397,
+        "endFrame": 404
+      },
+      {
+        "word": "cùng",
+        "startFrame": 404,
+        "endFrame": 413
+      },
+      {
+        "word": "Claude",
+        "startFrame": 413,
+        "endFrame": 428
+      },
+      {
+        "word": "để",
+        "startFrame": 428,
+        "endFrame": 436
+      },
+      {
+        "word": "tự",
+        "startFrame": 436,
+        "endFrame": 443
+      },
+      {
+        "word": "động",
+        "startFrame": 443,
+        "endFrame": 451
+      },
+      {
+        "word": "hóa",
+        "startFrame": 451,
+        "endFrame": 459
+      },
+      {
+        "word": "toàn",
+        "startFrame": 459,
+        "endFrame": 466
+      },
+      {
+        "word": "bộ",
+        "startFrame": 466,
+        "endFrame": 470
+      },
+      {
+        "word": "quy",
+        "startFrame": 470,
+        "endFrame": 478
+      },
+      {
+        "word": "trình,",
+        "startFrame": 478,
+        "endFrame": 489
+      },
+      {
+        "word": "bạn",
+        "startFrame": 492,
+        "endFrame": 496
+      },
+      {
+        "word": "chỉ",
+        "startFrame": 496,
+        "endFrame": 503
+      },
+      {
+        "word": "cần",
+        "startFrame": 503,
+        "endFrame": 506
+      },
+      {
+        "word": "nhập",
+        "startFrame": 506,
+        "endFrame": 512
+      },
+      {
+        "word": "tên",
+        "startFrame": 512,
+        "endFrame": 517
+      },
+      {
+        "word": "thành",
+        "startFrame": 517,
+        "endFrame": 526
+      },
+      {
+        "word": "phố",
+        "startFrame": 526,
+        "endFrame": 533
+      },
+      {
+        "word": "và",
+        "startFrame": 533,
+        "endFrame": 538
+      },
+      {
+        "word": "lĩnh",
+        "startFrame": 538,
+        "endFrame": 548
+      },
+      {
+        "word": "vực",
+        "startFrame": 548,
+        "endFrame": 552
+      },
+      {
+        "word": "kinh",
+        "startFrame": 552,
+        "endFrame": 562
+      },
+      {
+        "word": "doanh",
+        "startFrame": 562,
+        "endFrame": 564
+      },
+      {
+        "word": "muốn",
+        "startFrame": 564,
+        "endFrame": 570
+      },
+      {
+        "word": "nhắm",
+        "startFrame": 570,
+        "endFrame": 577
+      },
+      {
+        "word": "tới.",
+        "startFrame": 577,
+        "endFrame": 584
+      }
+    ]
+  },
+  {
+    "id": "seg_04",
+    "text": "Nó sẽ trả về danh sách chuẩn chỉnh gồm tên, số điện thoại, email, website và cả địa chỉ.",
+    "startFrame": 590,
+    "endFrame": 757,
+    "words": [
+      {
+        "word": "Nó",
+        "startFrame": 590,
+        "endFrame": 595
+      },
+      {
+        "word": "sẽ",
+        "startFrame": 595,
+        "endFrame": 601
+      },
+      {
+        "word": "trả",
+        "startFrame": 601,
+        "endFrame": 605
+      },
+      {
+        "word": "về",
+        "startFrame": 605,
+        "endFrame": 611
+      },
+      {
+        "word": "danh",
+        "startFrame": 611,
+        "endFrame": 618
+      },
+      {
+        "word": "sách",
+        "startFrame": 618,
+        "endFrame": 623
+      },
+      {
+        "word": "chuẩn",
+        "startFrame": 623,
+        "endFrame": 634
+      },
+      {
+        "word": "chỉnh",
+        "startFrame": 634,
+        "endFrame": 643
+      },
+      {
+        "word": "gồm",
+        "startFrame": 643,
+        "endFrame": 658
+      },
+      {
+        "word": "tên,",
+        "startFrame": 658,
+        "endFrame": 668
+      },
+      {
+        "word": "số",
+        "startFrame": 673,
+        "endFrame": 673
+      },
+      {
+        "word": "điện",
+        "startFrame": 673,
+        "endFrame": 682
+      },
+      {
+        "word": "thoại,",
+        "startFrame": 682,
+        "endFrame": 695
+      },
+      {
+        "word": "email,",
+        "startFrame": 701,
+        "endFrame": 711
+      },
+      {
+        "word": "website",
+        "startFrame": 721,
+        "endFrame": 731
+      },
+      {
+        "word": "và",
+        "startFrame": 731,
+        "endFrame": 738
+      },
+      {
+        "word": "cả",
+        "startFrame": 738,
+        "endFrame": 742
+      },
+      {
+        "word": "địa",
+        "startFrame": 742,
+        "endFrame": 752
+      },
+      {
+        "word": "chỉ.",
+        "startFrame": 752,
+        "endFrame": 757
+      }
+    ]
+  },
+  {
+    "id": "seg_05",
+    "text": "Chưa hết, nó còn tự quét luôn các tài khoản mạng xã hội từ trên website để bạn dễ dàng liên hệ.",
+    "startFrame": 757,
+    "endFrame": 907,
+    "words": [
+      {
+        "word": "Chưa",
+        "startFrame": 757,
+        "endFrame": 766
+      },
+      {
+        "word": "hết,",
+        "startFrame": 766,
+        "endFrame": 772
+      },
+      {
+        "word": "nó",
+        "startFrame": 778,
+        "endFrame": 783
+      },
+      {
+        "word": "còn",
+        "startFrame": 783,
+        "endFrame": 789
+      },
+      {
+        "word": "tự",
+        "startFrame": 789,
+        "endFrame": 796
+      },
+      {
+        "word": "quét",
+        "startFrame": 796,
+        "endFrame": 806
+      },
+      {
+        "word": "luôn",
+        "startFrame": 806,
+        "endFrame": 812
+      },
+      {
+        "word": "các",
+        "startFrame": 812,
+        "endFrame": 818
+      },
+      {
+        "word": "tài",
+        "startFrame": 818,
+        "endFrame": 822
+      },
+      {
+        "word": "khoản",
+        "startFrame": 822,
+        "endFrame": 827
+      },
+      {
+        "word": "mạng",
+        "startFrame": 827,
+        "endFrame": 833
+      },
+      {
+        "word": "xã",
+        "startFrame": 833,
+        "endFrame": 839
+      },
+      {
+        "word": "hội",
+        "startFrame": 839,
+        "endFrame": 844
+      },
+      {
+        "word": "từ",
+        "startFrame": 844,
+        "endFrame": 849
+      },
+      {
+        "word": "trên",
+        "startFrame": 849,
+        "endFrame": 854
+      },
+      {
+        "word": "website",
+        "startFrame": 854,
+        "endFrame": 865
+      },
+      {
+        "word": "để",
+        "startFrame": 865,
+        "endFrame": 871
+      },
+      {
+        "word": "bạn",
+        "startFrame": 871,
+        "endFrame": 876
+      },
+      {
+        "word": "dễ",
+        "startFrame": 876,
+        "endFrame": 881
+      },
+      {
+        "word": "dàng",
+        "startFrame": 881,
+        "endFrame": 886
+      },
+      {
+        "word": "liên",
+        "startFrame": 886,
+        "endFrame": 893
+      },
+      {
+        "word": "hệ.",
+        "startFrame": 893,
+        "endFrame": 907
+      }
+    ]
+  },
+  {
+    "id": "seg_06",
+    "text": "Nếu muốn tự mình trải nghiệm, hãy bình luận Google bên dưới, mình sẽ gửi ngay link kho lưu trữ cho bạn nhé.",
+    "startFrame": 913,
+    "endFrame": 1053,
+    "words": [
+      {
+        "word": "Nếu",
+        "startFrame": 913,
+        "endFrame": 915
+      },
+      {
+        "word": "muốn",
+        "startFrame": 915,
+        "endFrame": 920
+      },
+      {
+        "word": "tự",
+        "startFrame": 920,
+        "endFrame": 924
+      },
+      {
+        "word": "mình",
+        "startFrame": 924,
+        "endFrame": 930
+      },
+      {
+        "word": "trải",
+        "startFrame": 930,
+        "endFrame": 934
+      },
+      {
+        "word": "nghiệm,",
+        "startFrame": 934,
+        "endFrame": 946
+      },
+      {
+        "word": "hãy",
+        "startFrame": 949,
+        "endFrame": 952
+      },
+      {
+        "word": "bình",
+        "startFrame": 952,
+        "endFrame": 956
+      },
+      {
+        "word": "luận",
+        "startFrame": 956,
+        "endFrame": 961
+      },
+      {
+        "word": "Google",
+        "startFrame": 961,
+        "endFrame": 971
+      },
+      {
+        "word": "bên",
+        "startFrame": 971,
+        "endFrame": 979
+      },
+      {
+        "word": "dưới,",
+        "startFrame": 979,
+        "endFrame": 988
+      },
+      {
+        "word": "mình",
+        "startFrame": 990,
+        "endFrame": 995
+      },
+      {
+        "word": "sẽ",
+        "startFrame": 995,
+        "endFrame": 1000
+      },
+      {
+        "word": "gửi",
+        "startFrame": 1000,
+        "endFrame": 1006
+      },
+      {
+        "word": "ngay",
+        "startFrame": 1006,
+        "endFrame": 1011
+      },
+      {
+        "word": "link",
+        "startFrame": 1011,
+        "endFrame": 1021
+      },
+      {
+        "word": "kho",
+        "startFrame": 1025,
+        "endFrame": 1029
+      },
+      {
+        "word": "lưu",
+        "startFrame": 1029,
+        "endFrame": 1036
+      },
+      {
+        "word": "trữ",
+        "startFrame": 1036,
+        "endFrame": 1038
+      },
+      {
+        "word": "cho",
+        "startFrame": 1038,
+        "endFrame": 1042
+      },
+      {
+        "word": "bạn",
+        "startFrame": 1042,
+        "endFrame": 1047
+      },
+      {
+        "word": "nhé.",
+        "startFrame": 1047,
+        "endFrame": 1053
+      }
+    ]
+  }
+]

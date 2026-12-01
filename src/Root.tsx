@@ -1,368 +1,1255 @@
+import "./index.css";
 import React from "react";
 import { Composition, Folder } from "remotion";
-import { VideoComposition } from "./Composition";
-import { CutoutTest } from "./visual-systems/cutout-collage/CutoutTest";
-import { TimelineTest } from "./visual-systems/cutout-collage/TimelineTest";
-import { DarwinCutoutVideo } from "./videos/vox/darwin/DarwinCutoutVideo";
-import { DarwinPaperVideo } from "./videos/vox/darwin/DarwinPaperVideo";
-import { RankingVideo } from "./videos/ranking/10-23-26";
-import { CrmRankingVideo } from "./videos/ranking/10-25-26";
-import { ZaloScene } from "./videos/ranking/10-25-26/scenes/ZaloScene";
-import { SheetScene } from "./videos/ranking/10-25-26/scenes/SheetScene";
-import { HubSpotScene } from "./videos/ranking/10-25-26/scenes/HubSpotScene";
-import { NotionScene } from "./videos/ranking/10-25-26/scenes/NotionScene";
-import { OdooScene } from "./videos/ranking/10-25-26/scenes/OdooScene";
-import { OutroScene } from "./videos/ranking/10-25-26/scenes/OutroScene";
-import { PaperVideo1026 } from "./videos/paper/26-10-26-ai-agent-4-buoc";
-import { PaperVideo1029 } from "./videos/paper/29-10-26";
-import { PaperVideo0211 } from "./videos/paper/02-11-26";
-import { PaperVideo0311 } from "./videos/paper/03-11-26";
-import { PaperShowcase } from "./paper-engine/PaperShowcase";
+import { TechExplainerClaudeSalesVideo } from "../videos/explainer/2026/2026-11-09/src";
+import { TechExplainerGoogleMapsVideo } from "../videos/explainer/2026/2026-11-06/src";
+import { TechExplainerReplicaVideo } from "../videos/explainer/2026/2026-11-05/src";
+import { ScrapeGraphAiVideo } from "../videos/explainer/2026/2026-11-04/src";
+import { PaperVideo1116 } from "../videos/paper/2026/2026-11-16/src";
+import { PaperVideo0311 } from "../videos/paper/2026/2026-11-03/src";
+import { PaperVideo1029 } from "../videos/paper/2026/2026-10-29/src";
+import { PaperVideo1026 } from "../videos/paper/2026/2026-10-26/src";
+import { CrmRankingVideo } from "../videos/ranking/2026/2026-10-25/src";
+import { RankingVideo } from "../videos/ranking/2026/2026-10-23/src";
+import { DarwinCutoutVideo } from "../videos/vox/2026/2026-10-24/src/DarwinCutoutVideo";
+import { BRollVideo1113 } from "../videos/b-roll/2026/2026-11-13/src";
+import { BRollVideo1122 } from "../videos/b-roll/2026/2026-11-22/src";
+import { BRollVideo1117 } from "../videos/b-roll/2026/2026-11-17/src";
+import { BRollVideo1119 } from "../videos/b-roll/2026/2026-11-19/src";
 import {
-  MotionDev10Showcase,
-  Scene01_AuctionGavelDeal,
-  Scene02_ServerRamSnap,
-  Scene03_IndustrialToggleSwitch,
-  Scene04_PrecisionVernierCaliper,
-  Scene05_ThermalReceiptPos,
-  Scene06_PressureGaugeBoil,
-  Scene07_VaultDoorUnlocking,
-  Scene08_BrassPadlockAuth,
-  Scene09_LeadMagnetHorseshoe,
-  Scene10_SlingshotRocketLaunch,
-} from "./paper-engine/motion-dev-showcase";
+  Hook1Video,
+  TOTAL_DURATION_HOOK1,
+  TOTAL_DURATION_HOOK2,
+  Hook1PaperSplitVideo,
+  Hook2BRollVideo,
+} from "../videos/talking-head/2026/2026-11-22/src";
 import {
-  SeoAdsShowcase,
-  MediaAudioShowcase,
-  TactilePaperShowcase,
-  SocialGrowthShowcase,
-  FinanceChartsShowcase,
-  DevicesShowcase,
-  WorkflowsShowcase,
-  KineticTextShowcase,
-  AiAgentsShowcase,
-  CoreBrandShowcase,
-  PhysicalMetaphorsShowcase,
-  TechBusinessMetaphorsShowcase,
-} from "./paper-engine/gallery/CategoryShowcases";
+  Hook1Video as Hook1Video1124,
+  Hook2PaperSplitVideo as Hook2PaperSplitVideo1124,
+  Hook1BRollVideo as Hook1BRollVideo1124,
+  TOTAL_DURATION_HOOK1 as TOTAL_DURATION_HOOK1_1124,
+  TOTAL_DURATION_HOOK2 as TOTAL_DURATION_HOOK2_1124,
+} from "../videos/talking-head/2026/2026-11-24/src";
+import {
+  TalkingHeadVideo1201,
+  TOTAL_DURATION_TH_1201,
+} from "../videos/talking-head/2026/2026-12-01/src";
+import {
+  TalkingHeadVideo1125,
+  TOTAL_DURATION_1125,
+} from "../videos/talking-head/2026/2026-11-25/src";
+import {
+  BRollVideo1130,
+  TOTAL_DURATION_BROLL_1130,
+} from "../videos/b-roll/2026/2026-11-30/src";
+import {
+  BRollVideo1207,
+  TOTAL_DURATION_BROLL_1207,
+} from "../videos/b-roll/2026/2026-12-07/src";
+import {
+  BRollVideo1218,
+  TOTAL_DURATION_BROLL_1218,
+} from "../videos/b-roll/2026/2026-12-18/src";
+import {
+  BRollVideo1106,
+  TOTAL_DURATION_BROLL_1106,
+} from "../videos/b-roll/2026/2026-11-06/src";
+import {
+  PaperVideo1224,
+  TOTAL_DURATION_PAPER_1224,
+} from "../videos/paper/2026/2026-12-24/src";
+import {
+  PaperVideo1128,
+  TOTAL_DURATION_PAPER_1128,
+} from "../videos/paper/2026/2026-11-28/src";
+import {
+  LongVideo1204,
+  TOTAL_DURATION_LONG_1204,
+} from "../videos/long/2026/2026-12-04/src";
+import {
+  LongVideo1226,
+  TOTAL_DURATION_LONG_1226,
+} from "../videos/long/2026/2026-12-26/src";
+import {
+  LongVideo1124,
+  TOTAL_DURATION_LONG_1124,
+} from "../videos/long/2026/2026-11-24/src";
+
+// Unified Motion Library Showcase Compositions
+import {
+  IsometricFolderShowcase,
+  PhoneNotificationShowcase,
+  StackedQueryCardsShowcase,
+  PromptVaultShowcase,
+  CustomerDossierShowcase,
+  TypewriterPaperPrinterShowcase,
+  ClaudeChatInputBarShowcase,
+  PencilDraftingSheetShowcase,
+  AgentEcosystemHubShowcase,
+  DraftIterationCompareShowcase,
+  MacFinderWindowShowcase,
+  ElevenSkillsShowcase,
+  UiBrandShowcase,
+  ScreenFlowDiagramShowcase,
+  AppStoreListingShowcase,
+  SubscriptionPricingShowcase,
+  SubscriptionBillShowcase,
+  TerminalSimulatorShowcase,
+  PhoneMailDropStationShowcase,
+  PromptInputBarShowcase,
+  GoogleSearchPillBarShowcase,
+  ConnectorCatalogPanelShowcase,
+  GithubRepositoryShowcase,
+  ScreenScanPhoneShowcase,
+  GoogleMapsRadarSearchShowcase,
+  AiDetectorDiagnosticShowcase,
+  TreeMindmapBlueprintShowcase,
+  ResearchScatterPlotShowcase,
+  OpenBookPortalShowcase,
+  VoiceWaveformShowcase,
+  BrollCenterFloatShowcase,
+  BrollFadeInCaptionsShowcase,
+  MotionBuildAppShowcase,
+  StandardLandingShowcase,
+  CommerceLandingShowcase,
+  DistractionClutterCutoutShowcase,
+  AdToPageSyncShowcase,
+  CompressionShortcutShowcase,
+} from "./motion-library/Showcase";
+import {
+  Fx01NoiseShowcase,
+  Fx02LineupShowcase,
+  Fx03LockedOnShowcase,
+  Fx04OrbitShowcase,
+  Fx05LeanInShowcase,
+  Fx06BackdropWordShowcase,
+  Fx07SpotlightShowcase,
+  Fx08TheBillShowcase,
+  Fx09MoodyShowcase,
+  Fx10SwipeShowcase,
+  Fx11TodoShowcase,
+  Fx12TapShowcase,
+  Fx13PausePointShowcase,
+  Fx14UninstallShowcase,
+  Fx15ReelFrameShowcase,
+  Fx16ShortcutRainShowcase,
+  Fx17RejectStampShowcase,
+  Fx18CountdownFlipShowcase,
+  Fx19RabbitHoleShowcase,
+  Fx20CoverStarShowcase,
+  Fx21ScribbleShowcase,
+  Fx22RedCollageShowcase,
+  Fx23SplitHeadlineShowcase,
+  Fx24PastelWordShowcase,
+  Fx25CheckPillsShowcase,
+  Fx26HeadlineBoxShowcase,
+  Fx27ProfileWallShowcase,
+  Fx28TierListShowcase,
+  Fx29BrollSplitShowcase,
+  Fx30PhoneFanShowcase,
+  Fx31DotRevealShowcase,
+  Fx32HeadlineWallShowcase,
+  Fx33ChecklistShowcase,
+  Fx34GlassWidgetsShowcase,
+  Fx35TimelineShowcase,
+  Fx36CommentBoxShowcase,
+  Fx37LiquidGlassGraphShowcase,
+  Fx38CarouselSpinShowcase,
+  Fx39MatchCutShowcase,
+  Fx40AppleTogglesShowcase,
+  Fx41LedSignShowcase,
+  Fx42SlowPushShowcase,
+  Fx43OverTheShoulderShowcase,
+  Fx44MessagesShowcase,
+  Fx45PlaceInGridShowcase,
+  Fx46TapeLabelShowcase,
+  Fx47SelectResizeShowcase,
+  Fx48WaveTrimShowcase,
+  Fx49HugeStrikeShowcase,
+  Fx50CrayonWriteShowcase,
+  Fx51FanBuildShowcase,
+} from "./motion-library/talking-head";
+import {
+  CodeAccordion,
+  CodeDiffWipe,
+  CodeReveal,
+  CommitGraph,
+  FileTreeReveal,
+  TerminalSimulator,
+} from "./motion-library/code-terminal";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       {/* ========================================================
-          THƯ VIỆN PAPER MOTION GRAPHICS ENGINE (CHUYỂN ĐỘNG THẬT 60FPS)
+          DỰ ÁN VIDEO THỰC TẾ THEO LOẠI & NGÀY THÁNG
          ======================================================== */}
-      <Folder name="Paper-Engine-Library">
-        {/* 1. Flagship Motion.dev Suite */}
-        <Folder name="Motion-Dev-Flagship">
+
+      {/* Long-Video (16:9 YouTube) */}
+      <Folder name="Long-Video">
+        <Composition
+          id="long-2026-12-04"
+          component={LongVideo1204}
+          durationInFrames={TOTAL_DURATION_LONG_1204}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
+        <Composition
+          id="long-2026-12-26"
+          component={LongVideo1226}
+          durationInFrames={TOTAL_DURATION_LONG_1226}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
+        <Composition
+          id="long-2026-11-24"
+          component={LongVideo1124}
+          durationInFrames={TOTAL_DURATION_LONG_1124}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
+      </Folder>
+
+      {/* Talking-Head Projects (Current Active) */}
+      <Folder name="Talking-Head">
+        <Composition
+          id="talking-head-2026-12-01"
+          component={TalkingHeadVideo1201}
+          durationInFrames={TOTAL_DURATION_TH_1201}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="talking-head-2026-11-25"
+          component={TalkingHeadVideo1125}
+          durationInFrames={TOTAL_DURATION_1125}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="talking-head-2026-11-24"
+          component={Hook1Video1124}
+          durationInFrames={TOTAL_DURATION_HOOK1_1124}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="talking-head-2026-11-22"
+          component={Hook1Video}
+          durationInFrames={TOTAL_DURATION_HOOK1}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      {/* Explainer */}
+      <Folder name="Explainer">
+        <Composition
+          id="explainer-2026-11-09"
+          component={TechExplainerClaudeSalesVideo}
+          durationInFrames={1497}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="explainer-2026-11-06"
+          component={TechExplainerGoogleMapsVideo}
+          durationInFrames={1056}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="explainer-2026-11-05"
+          component={TechExplainerReplicaVideo}
+          durationInFrames={1417}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="explainer-2026-11-04"
+          component={ScrapeGraphAiVideo}
+          durationInFrames={971}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="Paper-Editorial">
+        <Composition
+          id="paper-2026-11-28"
+          component={PaperVideo1128}
+          durationInFrames={TOTAL_DURATION_PAPER_1128}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="paper-2026-12-24"
+          component={PaperVideo1224}
+          durationInFrames={TOTAL_DURATION_PAPER_1224}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="paper-2026-12-21"
+          component={Hook2PaperSplitVideo1124}
+          durationInFrames={TOTAL_DURATION_HOOK2_1124}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="paper-2026-11-30"
+          component={Hook1PaperSplitVideo}
+          durationInFrames={TOTAL_DURATION_HOOK1}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="paper-2026-11-16"
+          component={PaperVideo1116}
+          durationInFrames={2091}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="paper-2026-11-03"
+          component={PaperVideo0311}
+          durationInFrames={1200}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="paper-2026-10-29"
+          component={PaperVideo1029}
+          durationInFrames={1319}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="paper-2026-10-26"
+          component={PaperVideo1026}
+          durationInFrames={1565}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      {/* Paper Editorial */}
+
+      {/* Ranking Video */}
+      <Folder name="Ranking">
+        <Composition
+          id="ranking-2026-10-25"
+          component={CrmRankingVideo}
+          durationInFrames={907}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="ranking-2026-10-23"
+          component={RankingVideo}
+          durationInFrames={1081}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      {/* Vox & Cutout Collage */}
+      <Folder name="Vox">
+        <Composition
+          id="vox-2026-10-24"
+          component={DarwinCutoutVideo}
+          durationInFrames={855}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+      {/* B-Roll */}
+      <Folder name="B-Roll">
+        <Composition
+          id="b-roll-2026-11-30"
+          component={BRollVideo1130}
+          durationInFrames={TOTAL_DURATION_BROLL_1130}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-12-09"
+          component={BRollVideo1207}
+          durationInFrames={TOTAL_DURATION_BROLL_1207}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-11-26"
+          component={BRollVideo1106}
+          durationInFrames={TOTAL_DURATION_BROLL_1106}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-12-18"
+          component={BRollVideo1218}
+          durationInFrames={TOTAL_DURATION_BROLL_1218}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-12-28"
+          component={Hook1BRollVideo1124}
+          durationInFrames={TOTAL_DURATION_HOOK1_1124}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-12-07"
+          component={Hook2BRollVideo}
+          durationInFrames={TOTAL_DURATION_HOOK2}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-11-13"
+          component={BRollVideo1113}
+          durationInFrames={1565}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-11-22"
+          component={BRollVideo1122}
+          durationInFrames={2091}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-11-17"
+          component={BRollVideo1117}
+          durationInFrames={1737}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="b-roll-2026-11-19"
+          component={BRollVideo1119}
+          durationInFrames={1451}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+
+
+      {/* ========================================================
+          THƯ VIỆN MOTION GRAPHICS HỢP NHẤT (UNIFIED MOTION LIBRARY)
+         ======================================================== */}
+      <Folder name="Motion-Library">
+        {/* /paper */}
+        <Folder name="paper">
           <Composition
-            id="motion-dev-all-10"
-            component={MotionDev10Showcase}
-            durationInFrames={900}
+            id="motion-folder-popup"
+            component={IsometricFolderShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
           />
-          <Folder name="10-Components-Single">
-            <Composition
-              id="01-gavel-deal"
-              component={Scene01_AuctionGavelDeal}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="02-ram-snap"
-              component={Scene02_ServerRamSnap}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="03-toggle-switch"
-              component={Scene03_IndustrialToggleSwitch}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="04-vernier-caliper"
-              component={Scene04_PrecisionVernierCaliper}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="05-receipt-pos"
-              component={Scene05_ThermalReceiptPos}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="06-pressure-gauge"
-              component={Scene06_PressureGaugeBoil}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="07-vault-door"
-              component={Scene07_VaultDoorUnlocking}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="08-padlock-auth"
-              component={Scene08_BrassPadlockAuth}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="09-lead-magnet"
-              component={Scene09_LeadMagnetHorseshoe}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-            <Composition
-              id="10-rocket-launch"
-              component={Scene10_SlingshotRocketLaunch}
-              durationInFrames={90}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-          </Folder>
+          <Composition
+            id="motion-phone-notifications"
+            component={PhoneNotificationShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-stacked-questions"
+            component={StackedQueryCardsShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-prompt-vault"
+            component={PromptVaultShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-customer-dossier"
+            component={CustomerDossierShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-typewriter-paper-printer"
+            component={TypewriterPaperPrinterShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-claude-chat-input"
+            component={ClaudeChatInputBarShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-pencil-drafting-sheet"
+            component={PencilDraftingSheetShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-agent-ecosystem-hub"
+            component={AgentEcosystemHubShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-draft-iteration-compare"
+            component={DraftIterationCompareShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-build-app"
+            component={MotionBuildAppShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-standard-landing"
+            component={StandardLandingShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-commerce-landing"
+            component={CommerceLandingShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-distraction-cutout"
+            component={DistractionClutterCutoutShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-ad-to-page-sync"
+            component={AdToPageSyncShowcase}
+            durationInFrames={180}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-compression-shortcut"
+            component={CompressionShortcutShowcase}
+            durationInFrames={180}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-eleven-skills"
+            component={ElevenSkillsShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-phone-mail-drop"
+            component={PhoneMailDropStationShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-prompt-input-bar"
+            component={PromptInputBarShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-bill-subscription"
+            component={SubscriptionBillShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-ai-detector-diagnostic"
+            component={AiDetectorDiagnosticShowcase}
+            durationInFrames={140}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-tree-mindmap-blueprint"
+            component={TreeMindmapBlueprintShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-research-scatter-plot"
+            component={ResearchScatterPlotShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-open-book-portal"
+            component={OpenBookPortalShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
         </Folder>
 
-        {/* 2. Business, Marketing & Finance */}
-        <Folder name="Business-Marketing-Finance">
+        {/* /talking-head showcases */}
+        <Folder name="talking-head">
           <Composition
-            id="paper-gallery-seo-ads"
-            component={SeoAdsShowcase}
-            durationInFrames={1980}
+            id="talking-head-01-noise"
+            component={Fx01NoiseShowcase}
+            durationInFrames={150}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-social-growth"
-            component={SocialGrowthShowcase}
-            durationInFrames={900}
+            id="talking-head-02-lineup"
+            component={Fx02LineupShowcase}
+            durationInFrames={150}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-finance-charts"
-            component={FinanceChartsShowcase}
-            durationInFrames={720}
+            id="talking-head-03-locked-on"
+            component={Fx03LockedOnShowcase}
+            durationInFrames={150}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-tech-business"
-            component={TechBusinessMetaphorsShowcase}
-            durationInFrames={720}
+            id="talking-head-04-orbit"
+            component={Fx04OrbitShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-05-lean-in"
+            component={Fx05LeanInShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-06-backdrop-word"
+            component={Fx06BackdropWordShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-07-spotlight"
+            component={Fx07SpotlightShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-08-the-bill"
+            component={Fx08TheBillShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-09-moody"
+            component={Fx09MoodyShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-10-swipe"
+            component={Fx10SwipeShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-11-todo"
+            component={Fx11TodoShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-12-tap"
+            component={Fx12TapShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-13-pause-point"
+            component={Fx13PausePointShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-14-uninstall"
+            component={Fx14UninstallShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-15-reel-frame"
+            component={Fx15ReelFrameShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-16-shortcut-rain"
+            component={Fx16ShortcutRainShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-17-reject-stamp"
+            component={Fx17RejectStampShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-18-countdown-flip"
+            component={Fx18CountdownFlipShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-19-rabbit-hole"
+            component={Fx19RabbitHoleShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-20-cover-star"
+            component={Fx20CoverStarShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-21-scribble"
+            component={Fx21ScribbleShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-22-red-collage"
+            component={Fx22RedCollageShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-23-split-headline"
+            component={Fx23SplitHeadlineShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-24-pastel-word"
+            component={Fx24PastelWordShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-25-check-pills"
+            component={Fx25CheckPillsShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-26-headline-box"
+            component={Fx26HeadlineBoxShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-27-profile-wall"
+            component={Fx27ProfileWallShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-28-tier-list"
+            component={Fx28TierListShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-29-broll-split"
+            component={Fx29BrollSplitShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-30-phone-fan"
+            component={Fx30PhoneFanShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-31-dot-reveal"
+            component={Fx31DotRevealShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-32-headline-wall"
+            component={Fx32HeadlineWallShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-33-checklist"
+            component={Fx33ChecklistShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-34-glass-widgets"
+            component={Fx34GlassWidgetsShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-35-timeline"
+            component={Fx35TimelineShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-36-comment-box"
+            component={Fx36CommentBoxShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-37-liquid-glass-graph"
+            component={Fx37LiquidGlassGraphShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-38-carousel-spin"
+            component={Fx38CarouselSpinShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-39-match-cut"
+            component={Fx39MatchCutShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-40-apple-toggles"
+            component={Fx40AppleTogglesShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-41-led-sign"
+            component={Fx41LedSignShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-42-slow-push"
+            component={Fx42SlowPushShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-43-over-the-shoulder"
+            component={Fx43OverTheShoulderShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-44-messages"
+            component={Fx44MessagesShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-45-place-in-grid"
+            component={Fx45PlaceInGridShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-46-tape-label"
+            component={Fx46TapeLabelShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-47-select-resize"
+            component={Fx47SelectResizeShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-48-wave-trim"
+            component={Fx48WaveTrimShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-49-huge-strike"
+            component={Fx49HugeStrikeShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-50-crayon-write"
+            component={Fx50CrayonWriteShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="talking-head-51-fan-build"
+            component={Fx51FanBuildShowcase}
+            durationInFrames={150}
             fps={30}
             width={1080}
             height={1920}
           />
         </Folder>
 
-        {/* 3. Tech, AI & Workflows */}
-        <Folder name="Tech-AI-Workflows">
+        {/* /b-roll */}
+        <Folder name="b-roll">
           <Composition
-            id="paper-gallery-ai-agents"
-            component={AiAgentsShowcase}
-            durationInFrames={720}
+            id="motion-broll-center-float-card"
+            component={BrollCenterFloatShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-workflows"
-            component={WorkflowsShowcase}
-            durationInFrames={720}
-            fps={30}
-            width={1080}
-            height={1920}
-          />
-          <Composition
-            id="paper-gallery-macos-devices"
-            component={DevicesShowcase}
-            durationInFrames={720}
+            id="motion-broll-fade-in-captions"
+            component={BrollFadeInCaptionsShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
           />
         </Folder>
 
-        {/* 4. Tactile Paper, Editorial & Motion */}
-        <Folder name="Tactile-Editorial-Motion">
+        {/* /tech-explainer */}
+        <Folder name="tech-explainer">
           <Composition
-            id="paper-gallery-physical-metaphors"
-            component={PhysicalMetaphorsShowcase}
-            durationInFrames={1620}
+            id="motion-mac-finder"
+            component={MacFinderWindowShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-tactile-paper"
-            component={TactilePaperShowcase}
-            durationInFrames={1260}
+            id="motion-ui-brand"
+            component={UiBrandShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-kinetic-text"
-            component={KineticTextShowcase}
-            durationInFrames={720}
+            id="motion-screen-flow"
+            component={ScreenFlowDiagramShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-media-audio"
-            component={MediaAudioShowcase}
-            durationInFrames={630}
+            id="motion-app-store-listing"
+            component={AppStoreListingShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
           />
           <Composition
-            id="paper-gallery-core-brand"
-            component={CoreBrandShowcase}
-            durationInFrames={450}
+            id="motion-subscription-pricing"
+            component={SubscriptionPricingShowcase}
+            durationInFrames={120}
             fps={30}
             width={1080}
             height={1920}
+          />
+          <Composition
+            id="motion-terminal-simulator"
+            component={TerminalSimulatorShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-google-search-pill"
+            component={GoogleSearchPillBarShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-connector-catalog"
+            component={ConnectorCatalogPanelShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-github-repo-folder"
+            component={GithubRepositoryShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-screen-scan"
+            component={ScreenScanPhoneShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-google-maps-radar"
+            component={GoogleMapsRadarSearchShowcase}
+            durationInFrames={150}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="motion-voice-waveform"
+            component={VoiceWaveformShowcase}
+            durationInFrames={120}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+          <Composition
+            id="remotionui-code-accordion"
+            component={CodeAccordion}
+            durationInFrames={180}
+            fps={30}
+            width={1920}
+            height={1080}
+          />
+          <Composition
+            id="remotionui-code-diff-wipe"
+            component={CodeDiffWipe}
+            durationInFrames={150}
+            fps={30}
+            width={1920}
+            height={1080}
+          />
+          <Composition
+            id="remotionui-code-reveal"
+            component={CodeReveal}
+            durationInFrames={150}
+            fps={30}
+            width={1920}
+            height={1080}
+          />
+          <Composition
+            id="remotionui-commit-graph"
+            component={CommitGraph}
+            durationInFrames={150}
+            fps={30}
+            width={1920}
+            height={1080}
+          />
+          <Composition
+            id="remotionui-file-tree-reveal"
+            component={FileTreeReveal}
+            durationInFrames={150}
+            fps={30}
+            width={1920}
+            height={1080}
+          />
+          <Composition
+            id="remotionui-terminal-simulator"
+            component={TerminalSimulator}
+            durationInFrames={180}
+            fps={30}
+            width={1920}
+            height={1080}
           />
         </Folder>
       </Folder>
-
-      {/* Showcase Thư viện Paper Motion Graphics Chuẩn */}
-      <Composition
-        id="paper-showcase"
-        component={PaperShowcase}
-        durationInFrames={750}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-
-      {/* Video chính theo cấu hình active hiện tại */}
-      <VideoComposition />
-      <Composition
-        id="paper-2026-11-03"
-        component={PaperVideo0311}
-        durationInFrames={1200}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Composition
-        id="paper-2026-11-02"
-        component={PaperVideo0211}
-        durationInFrames={1535}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Composition
-        id="paper-2026-10-29"
-        component={PaperVideo1029}
-        durationInFrames={1319}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Composition
-        id="paper-10-26-26"
-        component={PaperVideo1026}
-        durationInFrames={1565}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Composition
-        id="paper-2026-10-26-ai-agent-4-buoc"
-        component={PaperVideo1026}
-        durationInFrames={1565}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Folder name="CRM-10-25-26">
-        <Composition id="ranking-10-25-26" component={CrmRankingVideo} durationInFrames={907} fps={30} width={1080} height={1920} />
-        <Composition id="crm-zalo" component={ZaloScene} durationInFrames={134} fps={30} width={1080} height={1920} />
-        <Composition id="crm-sheet" component={SheetScene} durationInFrames={170} fps={30} width={1080} height={1920} />
-        <Composition id="crm-hubspot" component={HubSpotScene} durationInFrames={159} fps={30} width={1080} height={1920} />
-        <Composition id="crm-notion" component={NotionScene} durationInFrames={143} fps={30} width={1080} height={1920} />
-        <Composition id="crm-odoo" component={OdooScene} durationInFrames={222} fps={30} width={1080} height={1920} />
-        <Composition id="crm-outro" component={OutroScene} durationInFrames={79} fps={30} width={1080} height={1920} />
-      </Folder>
-
-      {/* Composition cho dự án Ranking Video */}
-      <Composition
-        id="ranking"
-        component={RankingVideo}
-        durationInFrames={1081}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-
-      {/* Compositions riêng biệt cho từng dự án & hệ hình để xem trước độc lập */}
-      <Composition
-        id="darwin-cutout"
-        component={DarwinCutoutVideo}
-        durationInFrames={855}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Composition
-        id="darwin-paper"
-        component={DarwinPaperVideo}
-        durationInFrames={855}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-
-      {/* Các composition kiểm thử linh kiện dùng chung */}
-      <Composition
-        id="CutoutTest"
-        component={CutoutTest}
-        durationInFrames={90}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
-      <Composition
-        id="TimelineTest"
-        component={TimelineTest}
-        durationInFrames={90}
-        fps={30}
-        width={1080}
-        height={1920}
-      />
     </>
   );
 };

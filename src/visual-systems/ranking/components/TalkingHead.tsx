@@ -32,6 +32,7 @@ export const TalkingHead: React.FC<TalkingHeadProps> = ({
     >
       <OffthreadVideo
         src={staticFile(videoSrc)}
+        onError={(err) => console.warn('TalkingHead video error:', err)}
         style={{
           width: 1080,
           height: 1920,

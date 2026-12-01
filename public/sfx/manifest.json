@@ -1,0 +1,218 @@
+[
+  {
+    "category": "transitions",
+    "filename": "whoosh-fast.wav",
+    "path": "sfx/transitions/whoosh-fast.wav",
+    "description": "Card trượt vào, chuyển cảnh lướt",
+    "under_voiceover_db": -14,
+    "size_kb": 70.9
+  },
+  {
+    "category": "transitions",
+    "filename": "whoosh-soft.wav",
+    "path": "sfx/transitions/whoosh-soft.wav",
+    "description": "Chuyển động icon/text êm ái",
+    "under_voiceover_db": -16,
+    "size_kb": 70.5
+  },
+  {
+    "category": "transitions",
+    "filename": "reverse-whoosh.wav",
+    "path": "sfx/transitions/reverse-whoosh.wav",
+    "description": "Dồn lực nén trước cú cut",
+    "under_voiceover_db": -14,
+    "size_kb": 140.4
+  },
+  {
+    "category": "transitions",
+    "filename": "zip-in.wav",
+    "path": "sfx/transitions/zip-in.wav",
+    "description": "Zoom in nhanh, whip pan",
+    "under_voiceover_db": -15,
+    "size_kb": 116.6
+  },
+  {
+    "category": "pops",
+    "filename": "pop-clean.wav",
+    "path": "sfx/pops/pop-clean.wav",
+    "description": "Icon pop-in, badge nảy ra",
+    "under_voiceover_db": -12,
+    "size_kb": 8.6
+  },
+  {
+    "category": "pops",
+    "filename": "pop-bubble.wav",
+    "path": "sfx/pops/pop-bubble.wav",
+    "description": "Số liệu nhảy, bong bóng nổi",
+    "under_voiceover_db": -14,
+    "size_kb": 17.9
+  },
+  {
+    "category": "ui",
+    "filename": "mouse-click.wav",
+    "path": "sfx/ui/mouse-click.wav",
+    "description": "Click chuột UI",
+    "under_voiceover_db": -12,
+    "size_kb": 14.1
+  },
+  {
+    "category": "ui",
+    "filename": "switch-toggle.wav",
+    "path": "sfx/ui/switch-toggle.wav",
+    "description": "Gạt công tắc on/off",
+    "under_voiceover_db": -13,
+    "size_kb": 6.4
+  },
+  {
+    "category": "ui",
+    "filename": "keyboard-typing.wav",
+    "path": "sfx/ui/keyboard-typing.wav",
+    "description": "Gõ phím lách cách",
+    "under_voiceover_db": -16,
+    "size_kb": 102.8
+  },
+  {
+    "category": "ui",
+    "filename": "camera-shutter.wav",
+    "path": "sfx/ui/camera-shutter.wav",
+    "description": "Chụp ảnh màn hình, bằng chứng",
+    "under_voiceover_db": -12,
+    "size_kb": 15.7
+  },
+  {
+    "category": "paper",
+    "filename": "paper-slide.wav",
+    "path": "sfx/paper/paper-slide.wav",
+    "description": "Giấy trượt trên bàn",
+    "under_voiceover_db": -14,
+    "size_kb": 69.3
+  },
+  {
+    "category": "paper",
+    "filename": "card-slide.wav",
+    "path": "sfx/paper/card-slide.wav",
+    "description": "Thẻ card lướt",
+    "under_voiceover_db": -14,
+    "size_kb": 51.0
+  },
+  {
+    "category": "paper",
+    "filename": "page-turn.wav",
+    "path": "sfx/paper/page-turn.wav",
+    "description": "Lật trang tài liệu",
+    "under_voiceover_db": -14,
+    "size_kb": 76.1
+  },
+  {
+    "category": "paper",
+    "filename": "marker-highlight.wav",
+    "path": "sfx/paper/marker-highlight.wav",
+    "description": "Bút dạ quẹt gạch chân highlight",
+    "under_voiceover_db": -12,
+    "size_kb": 53.7
+  },
+  {
+    "category": "paper",
+    "filename": "marker-tick.wav",
+    "path": "sfx/paper/marker-tick.wav",
+    "description": "Tích chọn checklist",
+    "under_voiceover_db": -12,
+    "size_kb": 34.3
+  },
+  {
+    "category": "impacts",
+    "filename": "sub-boom.wav",
+    "path": "sfx/impacts/sub-boom.wav",
+    "description": "Bass drop đục cho 3s đầu hook, câu chốt",
+    "under_voiceover_db": -10,
+    "size_kb": 303.0
+  },
+  {
+    "category": "impacts",
+    "filename": "drop-impact.wav",
+    "path": "sfx/impacts/drop-impact.wav",
+    "description": "Card tiếp đất va đập đàn hồi (dropRecoil)",
+    "under_voiceover_db": -12,
+    "size_kb": 29.7
+  },
+  {
+    "category": "alerts",
+    "filename": "success-ting.wav",
+    "path": "sfx/alerts/success-ting.wav",
+    "description": "Chuông ting hoàn thành / kết quả",
+    "under_voiceover_db": -12,
+    "size_kb": 135.6
+  },
+  {
+    "category": "alerts",
+    "filename": "cash-register.wav",
+    "path": "sfx/alerts/cash-register.wav",
+    "description": "Ka-ching tiền / chi phí / doanh thu",
+    "under_voiceover_db": -14,
+    "size_kb": 128.4
+  },
+  {
+    "category": "alerts",
+    "filename": "error-buzz.wav",
+    "path": "sfx/alerts/error-buzz.wav",
+    "description": "Lỗi / cảnh báo / dấu X đỏ",
+    "under_voiceover_db": -12,
+    "size_kb": 79.9
+  },
+  {
+    "category": "alerts",
+    "filename": "riser-tension.wav",
+    "path": "sfx/alerts/riser-tension.wav",
+    "description": "Tạo kịch tính trước khi mở kết quả",
+    "under_voiceover_db": -16,
+    "size_kb": 342.1
+  },
+  {
+    "category": "alerts",
+    "filename": "glitch.wav",
+    "path": "sfx/alerts/glitch.wav",
+    "description": "Lỗi glitch màn hình / nhiễu sóng",
+    "under_voiceover_db": -14,
+    "size_kb": 23.3
+  },
+  {
+    "category": "alerts",
+    "filename": "record-scratch.wav",
+    "path": "sfx/alerts/record-scratch.wav",
+    "description": "Đĩa than xước (khoảnh khắc ngơ ngác, bất ngờ, bẻ lái)",
+    "under_voiceover_db": -12,
+    "size_kb": 14.0
+  },
+  {
+    "category": "paper",
+    "filename": "paper-tear.wav",
+    "path": "sfx/paper/paper-tear.wav",
+    "description": "Tiếng xé giấy dứt khoát (Vox collage, bóc mở tài liệu)",
+    "under_voiceover_db": -12,
+    "size_kb": 342.5
+  },
+  {
+    "category": "impacts",
+    "filename": "vine-boom.wav",
+    "path": "sfx/impacts/vine-boom.wav",
+    "description": "Bass boom meme kịch tính / giật gân (plot twist, sốc)",
+    "under_voiceover_db": -10,
+    "size_kb": 884.2
+  },
+  {
+    "category": "alerts",
+    "filename": "bell-ding.wav",
+    "path": "sfx/alerts/bell-ding.wav",
+    "description": "Tiếng chuông ding thanh gọn (chỉ điểm, điểm nhấn nhẹ)",
+    "under_voiceover_db": -14,
+    "size_kb": 149.7
+  },
+  {
+    "category": "transitions",
+    "filename": "tape-rip.wav",
+    "path": "sfx/transitions/tape-rip.wav",
+    "description": "Bóc băng dính / bóc sticker nhanh (dán nhãn note)",
+    "under_voiceover_db": -14,
+    "size_kb": 85.6
+  }
+]

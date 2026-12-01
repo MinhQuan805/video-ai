@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pass 1 of facecammaxxing: turn a talking-head clip into the layers the Remotion comp needs.
+"""Pass 1 of Talking Head Video Pipeline: turn a talking-head clip into the layers the Remotion comp needs.
 
 usage: track.py <video> <job-dir> [--width 1080] [--matte auto|rvm|mediapipe] [--max-fps 30]
 
@@ -15,8 +15,8 @@ import argparse, json, math, os, subprocess, sys, time
 import numpy as np
 import cv2
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MODELS = os.path.join(ROOT, 'models')
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+MODELS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'models')
 
 
 def run(cmd): return subprocess.run(cmd, capture_output=True, text=True, check=True).stdout

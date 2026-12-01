@@ -1,0 +1,8 @@
+# Timing Breakdown for tech-explainer/2026-11-6 (30 fps)
+
+[   0 -  198] (6.60s) Seg_01 : "Công cụ AI miễn phí này giúp bạn quét tìm khách hàng tiềm năng không giới hạn tại bất kỳ khu vực nào mà chẳng tố một xung."
+[ 203 -  386] (6.10s) Seg_02 : "Nó có tên là Google Maps Scrap Kit, một công cụ cài dự liệu mạng ngu mỡ hoàn tài miễn phí chạy trên máy tính của bạn."
+[ 391 -  584] (6.44s) Seg_03 : "Kết hợp cùng Claw để tự động hóa toàn bộ quy trình, bạn chỉ cần nhập tên thành phố và lĩnh vực kinh doanh muốn nhắm tới."
+[ 590 -  757] (5.56s) Seg_04 : "Nó sẽ trả về danh sách chuẩn chỉnh gồm tên, số điện thoại, email, website và cả địa chỉ."
+[ 757 -  907] (5.00s) Seg_05 : "Chưa hết, nó còn tự quét luôn các tài khoản mạng xã hội từ trên website để bạn dễ dàng liên hệ."
+[ 913 - 1053] (4.68s) Seg_06 : "Nếu muốn tự mình trải nghiệm, hãy bình luận Google bên dưới, mình sẽ gửi ngay link, call lưu trưởng cho bạn nhé."

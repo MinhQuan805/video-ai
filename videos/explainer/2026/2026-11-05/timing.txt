@@ -1,0 +1,13 @@
+# Timing Breakdown for tech-explainer/2026-11-5 (30 fps)
+# Format: [START_FRAME - END_FRAME] (DURATION_SEC) SCENE_NAME : SCRIPT_CUE
+
+[   0 -  176] (5.86s) Seg_01 : "Giờ đây bạn đã có thể nhân bản bất kỳ ứng dụng nào bằng Claude Code, chấm dứt hoàn toàn cảnh phải chi tiền thuê bao hàng tháng."
+[ 180 -  301] (4.02s) Seg_02 : "Công cụ này có tên là Replica, không chỉ là một kho mã nguồn dịch ngược thông thường,"
+[ 305 -  484] (5.96s) Seg_03 : "mà là bộ sưu tập 11 kỹ năng giúp bạn xây dựng phiên bản tốt hơn của bất kỳ app trả phí nào, hoàn toàn miễn phí."
+[ 491 -  586] (3.18s) Seg_04 : "Bạn chỉ cần cài đặt vào Claude Code rồi trỏ nó tới ứng dụng mục tiêu."
+[ 591 -  665] (2.48s) Seg_05 : "Đầu tiên, nó sẽ vẽ lại toàn bộ màn hình và tính năng."
+[ 665 -  860] (6.48s) Seg_06 : "Sau đó, nó tự đọc các đánh giá trên App Store, Google Play và cả Reddit để biết người dùng không thích điểm nào mà khắc phục."
+[ 863 - 1037] (5.80s) Seg_07 : "Tiếp theo, hệ thống bắt đầu dựng lại từng màn hình một, vừa tái tạo vừa tối ưu giải quyết tận gốc các vấn đề đó."
+[1043 - 1184] (4.72s) Seg_08 : "Thêm vào đó, nó còn thiết lập phần backend và kiểm thử mọi luồng hoạt động để sạch bóng lỗi."
+[1203 - 1319] (3.88s) Seg_09 : "Cuối cùng, công cụ sẽ tự tạo bộ nhận diện thương hiệu riêng và đóng gói hoàn chỉnh,"
+[1322 - 1412] (3.00s) Seg_10 : "mang đến cho bạn một ứng dụng tốt hơn và mang đậm dấu ấn của riêng mình."

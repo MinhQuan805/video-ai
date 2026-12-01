@@ -1,0 +1,1000 @@
+If the server it contained was not encrypted, it could possibly lead the
+FBI to the Dread Pirate Roberts.
+     When the FBI had opened the official investigation into the Silk
+Road a couple of months earlier, Tarbell and his small team of federal
+agents were already a thousand steps ahead of every other government
+group working the case. The cybercrime agents had, after all, spent years
+hunting for and arresting people on the Dark Web, taking down hackers,
+pedophiles, identity thieves, and even terrorists, many of whom had
+adopted these technologies as silent weapons.
+     The FBI agents also knew that, more often than not, the malevolent
+people they hunted made mistakes. Sometimes small and seemingly
+innocuous blunders, but mistakes nonetheless. Often all the agents
+needed to do to crack open a case was to find one of these.
+     Which was what Tarbell had recently done.
+     Given his background in computer forensics, Tarbell could scour
+technical forums online that discussed the code that held the Silk Road
+together and actually understand what people were saying. Soon after
+opening his investigation, Tarbell noticed something that other
+
+experienced programmers had seen online: that a recent update to the
+Silk Road server had left a small but potentially fateful mistake open on
+the site’s log-in page. The error appeared to leak the server’s IP address,
+a series of numbers that was akin to a home address but, rather than
+pointing at a house, pointed at a server, even a hidden one on the Dark
+Web.
+     Upon investigation, it turned out the mistake was a real clue, and
+after a few hours running software that took advantage of the error,
+Tarbell was able to pinpoint the IP address that housed the server that
+stored the Silk Road, which was, it turned out, in Iceland. (Hours after he
+found the error, the Dread Pirate Roberts saw it too and patched the
+hole.) It was a huge break in the case, but it was unclear what, if
+anything, was on that machine. In one scenario the server could tell the
+FBI the who, what, when, and where about the people who ran the site.
+But if the server was encrypted, which it likely was, or even deleted by
+the time they reached it, the clue could amount to absolutely nothing.
+     It had taken several weeks, a quick trip overseas, some legal
+wrangling, and a few beers with some Icelandic cops to get Iceland to
+hand over all of the information on the server. And then in mid-June a
+copy had arrived by mail at the U.S. Attorney’s Office on a gray thumb
+drive (likely swimming alongside some drugs that had been purchased
+on the Silk Road).
+     Tarbell, now holding that drive in his hand, swept past the security
+guards at the FBI building. He clicked his key card and charged toward
+the twenty-third floor, looking for Thom Kiernan, the computer scientist
+he worked with in the cybercrime group.
+     “I got it,” Tarbell said gleefully when he found Thom in lab 1A.
+     The computer station in the lab was a long bench with monitors,
+keyboards, and hard drives in every direction. The two men pulled up
+chairs in front of one of the machines as Tarbell handed Thom the drive,
+watching with rapt anticipation as he placed it in the computer. Thom’s
+fingers started rapidly dancing on the keyboard, opening the folders and
+delving into its content. The two men were anxiously excited at the
+possibility of what it might hold. And then Thom’s expression crumpled.
+He turned to Tarbell despondently and said the last two words on earth
+that either of them wanted to hear: “It’s encrypted.”
+     On the screen in front of them was an endless string of random
+characters, numbers, and letters that looked like complete gobbledygook.
+
+Thousands of lines of unintelligible garbage.
+     Tarbell was deflated as he picked up the phone and called Serrin
+Turner at the U.S. Attorney’s Office, the man who had just handed him
+the drive, leaving a voice mail that said to “call me back as soon as
+possible; there’s a big problem.”
+     “Fuck!” Tarbell blurted out as he slammed the phone down. “It’s
+game over.”
+     After a few pointless attempts at unlocking the folders (which was
+akin to trying to break into Fort Knox with a paperclip) Tarbell
+reluctantly wandered back to his desk, dejected. In the afternoon Serrin
+called him back.
+     “What are we going to do now?” Serrin asked.
+     “I honestly have no idea,” Tarbell replied. “I’m not sure there is
+anything we can do.” As far as they were concerned, it really was game
+over. He hung up, crushed.
+     A couple of days went by, and Tarbell called Serrin again to discuss
+something else. At the end of the call, Serrin asked if they had made any
+headway on the Silk Road server.
+     “Nothing,” Tarbell said.
+     “And the pass code didn’t work?”
+     “What pass code?”
+     “The Iceland guys sent a pass code along with the thumb drive,”
+Serrin explained.
+     “You never gave me the pass code!” Tarbell responded, shocked that
+this was the first he was hearing about this, as the excitement from days
+earlier returned.
+     “I’m pretty sure I did? Here, let me get it,” Serrin said, rustling some
+papers on his desk. “It’s ‘try to crack this NSA’ with no spaces.” It was a
+jab at the NSA from the Icelandic authorities after Edward Snowden had
+leaked a slew of top secret information to the press a few months earlier.
+When Thom typed the password into the files on the gray thumb drive,
+they opened like magic, and there, in front of Tarbell’s eyes, was the
+entire Silk Road server, unencrypted and as plain as day.
+     “Holy shit!” Tarbell yelled.
+     “Holy shit is right.”
+     “It’s open. It’s wide open,” Tarbell said to Serrin over the phone.
+     “Hell, yes!” Serrin squealed. “Hell. Yes!”
+
+     As Thom got to work with the other agents, rebuilding the database
+and setting up a virtual computer that would house the Silk Road, Chris
+Tarbell wandered into the back room and pulled a giant piece of butcher
+paper, about eight feet long, from a plotter printer. With the long sheet of
+paper in hand, he taped it to the wall of lab 1A. He then pulled out a
+black marker and wrote the words “silk road“ across the top, followed by
+a series of boxes and numbers below.
+     In the same way that the organized-crime FBI agents who had
+worked out of the Pit decades earlier used to create charts on that same
+wall noting where mobsters sat in a crime family they were hunting,
+Tarbell was going to create a chart full of numbers and IP addresses that
+noted where the servers that belonged to the Silk Road were hidden. And
+just as in times past when lower-level mobsters would lead the Feds to
+the Don, the hope was that one of those servers would lead them directly
+to the Dread Pirate Roberts.
+
+Chapter 52
+
+THE FAKE IDS, PART ONE
+
+
+J    uly 10, 2013, was a particularly windy day at San Francisco
+     International Airport. Powerful gusts of air rattled planes as they
+came in over the bay. On some passenger flights the luggage in the hold
+was jostled around, and on the mail carrier planes, packages and
+envelopes were shuffled to and fro. But when a Canadian mail flight
+came in for landing, the wind gusts seemed to stop for a brief moment
+and the wheels touched down smoothly on the tarmac.
+     The plane came to a stop and the cardboard boxes in the hull, filled
+with envelopes, made their way to the Customs Mail Center at SFO.
+Inspectors unloaded the boxes one by one and unloaded their contents
+onto different conveyor belts, all destined for small towns or big cities
+across the United States.
+     The mail handler on duty that day unpacked one of the boxes,
+reaching for a pile of square envelopes that had remained close together
+throughout the journey from Canada. Individually each of those square
+envelopes was not suspect, but together, as a group, something wasn’t
+right about them.
+     What stood out to the mail handler was that the envelopes were
+exactly the same shape and size, and the handwriting on their fronts was
+definitively the same, a jagged scribble that had been hastily carved into
+the labels. But, curiously, the return addresses and names on the
+envelopes were all slightly and strangely different.
+     One was sent from a “Cole Harris” who lived in Vancouver. Another
+was sent from “Arnold Harris” at a different address in Vancouver. And a
+third was from “Burt Harris” in still another corner of Vancouver. Three
+Harrises, all from different areas of Vancouver, all with the same
+handwriting on the same size envelopes was not only strange; it was
+suspect. To top off this curiosity, the letters were all addressed to
+different people in America, including one being sent to an “Andrew
+Ford,” who lived at 2260 Fifteenth Avenue, right there in San Francisco.
+     The mail handler grabbed a seizure form, filled out the appropriate
+boxes, and then sliced open the envelopes to see what was inside.
+
+                                     •••
+
+Ross had been working around the clock on the site, trying to manage all
+of the new issues that kept arising, some from disgruntled customers,
+others related to employees who still weren’t working to their full
+potential, hackers, dealers who were being arrested by the Feds, and
+packages that were being seized or stolen somewhere along their routes.
+He was also gathering anti–law enforcement intelligence from someone
+called Kevin, who told him that the Feds were starting to arrest some of
+the biggest vendors on the site.
+      Luckily, Ross was safe from all of this chaos, hiding out as Josh in
+his sublet near the Outer Sunset and able to work around the clock
+without any questions from his roommates. (Though he did take a few
+breaks to watch Louis C.K. comedy clips and V for Vendetta again and to
+read books with libertarian messages that reminded him of his mission.)
+      With the confidence Ross now felt, he had started to become stricter
+with his employees, constantly lecturing some of them to work more
+productively. “I can do better,” one underling nervously acknowledged
+after a recent lecture.
+      To which Ross replied, “I’m sure you can.”
+      Ross, behind the elusive and fearsome mask of the Dread Pirate
+Roberts, had also decided to do his first interview, hosting a Q&A
+session with an intrepid reporter from Forbes, Andy Greenberg, who
+asked DPR questions about the site and its mission. Ross decided to do
+the Q&A as a text chat so he could run every question by Variety Jones
+and the two could answer them together. It was the perfect opportunity to
+spread Ross’s libertarian message and, more important, it was an
+opportunity to implement VJ’s plan to suggest that there could be more
+than one Dread Pirate Roberts.
+      When Greenberg asked, “What inspired you to start the Silk Road?”
+Ross cleverly noted, “I didn’t start the Silk Road, my predecessor did,”
+and then he explained that “everything was in place, he just put the
+pieces together.”
+      “Oh, apologies, I didn’t know you had a predecessor,” Greenberg
+replied. “When did you take over the Road from him? Before you
+announced yourself as the Dread Pirate Roberts?”
+      Ross continued to spin the tale. “It’s ok,” he wrote back. “This is the
+first time I’ve stated that publicly.” He told Greenberg that the original
+creator of the Silk Road was “compensated and happy with our
+
+arrangement” and that “it was his idea to pass the torch in fact.” The
+interview lasted four hours and was the perfect rallying cry for DPR’s
+mission.
+     When Ross wasn’t holed up at home on his laptop, barking orders at
+his underlings, he would go for long walks in the nearby parks, or hang
+out with his old Austin friends and new San Francisco pals, a nice
+reprieve from his other worlds.
+                                   •••
+
+Agent Ramirez had worked for the Department of Homeland Security in
+San Francisco for more than a decade and was by all accounts a seasoned
+veteran. He always paid attention to the details and always knew the
+right questions to ask the nefarious people who came across his path.
+     In July 2013 he was working several cases and had just received an
+e-mail from someone at SFO Customs and Border Protection about a
+group of square envelopes they had intercepted from Canada. The mail,
+the e-mail said, had all contained fake IDs, or at least what appeared to
+be fake.
+     Agent Ramirez knew that most of the time customs officials at SFO
+simply destroyed packages with drugs or fake documents; it was just
+easier than passing them off to Homeland Security agents. But one of the
+envelopes had contained nine—nine!—fake IDs. This was a major red
+flag. Who needs nine fake IDs? One, sure. Two the agent could
+understand. But nine? The addressee on the particular envelope that was
+supposed to receive the IDs was an “Andrew Ford,” who apparently
+lived at 2260 Fifteenth Avenue in San Francisco.
+     While the IDs were perfect copies of driver’s licenses from New
+York, California, Colorado, and the United Kingdom, they all appeared
+to have a variation of the same person’s face on them: a white man with
+hazel eyes who stood six feet two inches tall and was born on March 27,
+1984. In some pictures the man had a thick beard that had been
+Photoshopped on, and in others he was clean shaven.
+     This was very unusual, Agent Ramirez thought, and after inspecting
+the documents further, he decided he would go out to the Fifteenth
+Avenue address and try to find Andrew Ford to question him about the
+fake licenses.
+                                   •••
+
+While months earlier Ross had sworn off Julia, vowing never to speak to
+her again for telling Erica his secret, he was still undeniably attracted to
+her. So after they reconnected, he invited her out to visit—a weekend of
+romance and diversion that Ross needed to take the edge off things. It
+was at least a month before she’d fly out to San Francisco, so he had
+time to work out the details, but it was highly unlikely that he’d bring her
+to his sublet.
+     The home along Fifteenth Avenue where Ross was subletting wasn’t
+much to look at. It was a medley of Spanish elements, with a white
+exterior and brown terra-cotta roof combined with five whatever-was-on-
+sale-at-Home-Depot-that-week windows in the front of the house. The
+front door was glass, and the front yard was a pathetic patch of stark
+green plants that stood about six inches tall.
+     Ross, being Ross, didn’t care how things looked. For him it was all
+about the privacy of the house, which was close to the edge of the city,
+near the beach.
+                                    •••
+
+Agent Ramirez looked at the map on his phone as he pulled up to 2260
+Fifteenth Street in San Francisco. He parked and then scanned the
+building, wondering if “Andrew Ford” was home.
+     The house was situated in Duboce Triangle, smack in the middle of
+the city, and was a long rectangular shape, painted blue and gray on the
+outside. There was no yard in the front, and the entrance to the house
+was a thick wooden door. Agent Ramirez spent several hours staking out
+the place, waiting to see if the man in the fake IDs would walk outside to
+check his mailbox so they could talk to him. But he never showed up.
+     So the agent got out of his cruiser and knocked on the bright blue
+door with one hand as he held a photo of the fake IDs in the other.
+                                    •••
+
+The packages Ross had been waiting for should have arrived days
+earlier, but they still weren’t there. He had walked down the orange brick
+steps to check the mailbox daily. But nothing. Of course, he wasn’t
+looking for mail that had his name on it but rather anything that had been
+sent to Andrew Ford, the man Ross was subletting his room from, and
+that had come from Vancouver.
+
+     The Canada Post Web site wasn’t much help, either. When Ross
+typed in the tracking number he had been given for the packages of fake
+IDs he had bought, all he could see was that the envelope was “still in
+transit.”
+                                   •••
+
+After Agent Ramirez waited for a few minutes, the door to 2260
+Fifteenth Street opened and an older Asian man stepped outside.
+     “Hi, my name is Agent Ramirez,” the officer said. “Is Andrew Ford
+home?”
+     The older Asian man looked at Agent Ramirez, assuming that he
+was trying to sell him something, and tried to shoo him away. “No!” the
+Asian man yelled angrily. “No! He no live here!”
+     The agent asked again. “Andrew Ford?” This time holding up a
+photo of nine fake IDs, each of which had a picture of Ross Ulbricht on
+the front. “Is there an Andrew Ford who lives here?”
+     “No!” the Asian man vehemently responded, quickly closing the
+door in his face. “Now go away!”
+                                   •••
+
+Just as Ross didn’t talk to his roommates, he chose not to talk to his
+neighbors, either. He just stayed in his room working on his laptop. If he
+had talked to the people who lived next to him on Fifteenth Avenue, he
+would have heard the horror stories about packages getting muddled up
+in the mail. He might have even heard the tale about the history of the
+street he lived on: the story about how in the late spring of 1909, the
+mayor of San Francisco had set up a commission to renumber the houses
+and roads of the city after years of confusion over the similarity between
+the streets and avenues. While the commission was started with noble
+goals, it set entire neighborhoods into feuds with one another, with
+residents arguing over which streets would be renamed and which would
+not.
+     In the end the numbered streets and the numbered avenues remained
+unchanged.
+     As a result, packages that were being sent to Fifteenth Avenue
+sometimes ended up at addresses on Fifteenth Street, and envelopes that
+were mailed to people on Fifteenth Street sometimes ended up at homes
+along Fifteenth Avenue.
+
+     And in mid-July 2013 an agent from the Department of Homeland
+Security ended up at the wrong address too, accidentally searching for
+the man who had purchased nine fake IDs at 2260 Fifteenth Street
+instead of the address that had been written on the envelope: 2260
+Fifteenth Avenue. The address where Ross Ulbricht lived.
+
+Chapter 53
+THE DECONFLICTION
+MEETING
+
+
+E      very year around this time, Gary took the day off from work to
+       celebrate the week in 1977 when the lights went out in New York
+City—the day he was born. But this year, just a couple of days before his
+birthday, he was asked to go down to a classified location near
+Washington, DC, to attend a highly classified and incredibly important
+meeting. Possibly the most important of his career.
+     The gathering, he was told, was a “deconfliction meeting” about the
+Silk Road, and it would be held by the highest brass at the Department of
+Justice, the top echelon of the legal system in the United States.
+Apparently the DOJ had called the meeting because all of the factions of
+government that were investigating the Silk Road (which included
+almost all the factions of government) were not playing well together.
+Agents weren’t sharing evidence. Government resources, aka people’s
+tax dollars, were being squandered on the investigation. Even people
+within the same agencies weren’t communicating, with DEA agents in
+Baltimore not sharing their findings with those in New York and HSI
+agents in San Francisco not talking to those in Chicago or Baltimore.
+     There was also relentless bickering among agencies. These
+squabbles were routine within any big investigation, but with the Silk
+Road they were monumentally worse. Everyone wanted the fame and
+glory of bringing down the big target.
+     Hence the deconfliction meeting.
+     Gary woke up the morning of his birthday, kissed his wife good-bye,
+and got into his Ford Explorer to begin the five-hour drive to DC, where
+
+he would present his findings so far on the case.
+     As the road signs zipped by and the clouds in the sky darkened,
+Gary was somewhat giddy that he would be able to stand up in the
+meeting, in front of all of these big and important people, and explain
+that he had found a few people who might have been involved in the Silk
+Road from the beginning. It was unclear if any of them was the Dread
+Pirate Roberts, but he could lay out his cards and at least have a
+discussion about them. Among these clues, he would be able to talk
+about “Altoid,” the moniker that Gary had determined through a few
+subpoenas belonged to a man named Ross Ulbricht.
+                                   •••
+
+Chris Tarbell had decided he wouldn’t travel down to the deconfliction
+meeting the Department of Justice was setting up. He knew he was being
+a prima donna, but he also knew he “didn’t have time for that shit.”
+     The FBI agents in the Pit didn’t have time for much these days.
+They were, after all, sifting through the biggest bounty anyone could
+ever hope for on this case: the Silk Road servers.
+     “We’ll conference in from New York,” Tarbell told Serrin Turner,
+the assistant U.S. attorney from the Southern District of New York.
+“Plus, you’ll be there.” There wasn’t much of a discussion about it;
+Tarbell had made up his mind. But to ensure they didn’t piss off anyone
+at the DOJ, they decided to send down two other agents on the case.
+                                   •••
+
+The door to Jared’s hotel room clicked shut behind him as he wandered
+down the hall of the Hilton in downtown Washington, DC, walking
+toward the elevator. His mind was spinning, trying to figure out what he
+was going to say at the deconfliction meeting that had been organized by
+the DOJ.
+     He had been warned by the agents on the Baltimore task force that
+he shouldn’t say anything at all. The reason for this, they told him, was
+that there were rumors floating around that the FBI would be in the
+meeting, and “everyone knows how shady those FBI fuckers can be.” If
+Jared stood up and named one of his own suspects in the investigation,
+and someone from the Bureau was indeed in the room, they could run off
+and use that name in their own probe. “They are the worst snakes in the
+
+world,” the Baltimore team warned him. “Don’t say anything in the
+meeting.”
+      But Jared wasn’t so sure that was true; maybe the best way forward
+was to collaborate. Baltimore was no help at all, but there could be other
+agents out there whom he could pool resources with. His go-it-alone
+attitude had gotten him far in the case, but he was starting to question if
+it could get him all the way.
+      As Jared drove toward the secret facility in DC where the meeting
+would be held, he couldn’t figure out what to do. He didn’t know if he
+should tell everyone about his recent arrests, or about the other accounts
+he had taken over on the Silk Road, or about the more than 3,500
+seizures that now took up every crevice in his office, piled from floor to
+ceiling.
+      Fuck, he thought. What am I supposed to do?
+                                    •••
+
+The conference room was massive, with enough seating for more than
+thirty-five people. In one corner Gary sat, staring at the morass of
+people, most of whom he had never seen before. In another corner Jared
+inspected the screen on the wall, which displayed the faces of two men,
+both in another location, who were staring down at everyone. And from
+that screen Tarbell looked out at the sea of government employees who
+were now taking their seats.
+     Wow, there are a lot of people in this meeting, Tarbell thought. Sure
+is a good use of government money.
+     “Okay, let’s get started,” a man said as the room quieted down.
+“Let’s go around and introduce ourselves. I’ll start. I’m Luke Dembosky
+with the Department of Justice.” The room went quiet instantly, as if
+someone had pressed a mute button somewhere. Luke Dembosky was
+high, high, high up in the U.S. government. He was someone you didn’t
+interrupt or fuck with. Everyone knew that.
+     The ground rules of the meeting, Dembosky explained, were that
+everyone needed to be open and honest about where they were in their
+investigation. Then the DOJ would decide who got to lead the case going
+forward.
+     “Shall we begin?” Dembosky said, looking directly at the Baltimore
+investigators in the room.
+
+      A woman from the Baltimore task force stood up, introduced
+herself, and began presenting the evidence the Marco Polo task force had
+gathered over the past year and a half. She read off a few bullet points
+that were mostly negligible about a couple of informants the team had
+arrested and then wrapped up almost as soon as she had begun.
+      “What about the undercover account you have?” Luke Dembosky
+asked, referring to the undercover drug smuggler persona Nob, which
+Carl Force from the DEA (a man who was, curiously, not present at this
+meeting) had been managing for the past year and everyone at the DOJ
+was very aware of.
+      “We can’t talk about that,” she replied. Then she said, “That’s 6E.”
+      People in the room looked around in shock. Every member of
+government there knew that “6E” meant part of a current grand jury
+hearing, which was a way of keeping the investigation sealed. But it
+made no sense to pull 6E in a meeting with the DOJ.
+      “The whole purpose of this meeting is to put your cards on the
+table,” Dembosky declared when he heard this.
+      “It’s 6E,” the woman said again, nervous yet defiant. She didn’t
+want to talk about the case, not because she was protecting someone in
+that grand jury investigation but because she didn’t want the other people
+in the room to steal any of Baltimore’s work.
+      In a matter of minutes a screaming match erupted, with the DOJ
+attorneys demanding information on the Baltimore investigation and the
+Baltimore task force petulantly reiterating “6E” over and over.
+      Dembosky, losing his patience, said it was time to take a break.
+      When everyone returned to the room, it was Jared’s turn to speak.
+He was anxious. While he had walked into the room that morning
+determined that he wouldn’t share much about his investigation, fearing
+the FBI would steal all the work he had done, Jared had just changed his
+mind. After that debacle he had just witnessed, with Luke Dembosky
+telling the Baltimore task force that their behavior was “completely
+improper,” Jared decided he was going to take a chance and tell the room
+everything.
+      He stood up and spoke for more than forty minutes, explaining that
+he had seized almost 3,500 packages of drugs. He shared the techniques
+he had developed to spot this incoming mail and how he knew which
+drugs had been purchased from the Silk Road by matching package
+contents to photos and locations on the site. He talked about dealers he
+
+had arrested or questioned, including people from the Netherlands, and
+others from all over the United States. He described the vendor accounts
+he had taken over on the site, and he explained the inner workings of the
+Silk Road, with charts and illustrations showing who was whom. Finally
+he talked about a recent account he had commandeered that had
+belonged to a high-level employee on the Silk Road and showed how the
+account had allowed Jared to be a fly on the wall in the meetings DPR
+held with his underlings.
+      Back in New York, in the middle of Jared’s presentation, Tarbell
+looked at the lead attorney sitting next to him and said, “I want to work
+with that guy.” The attorney nodded his head in complete agreement.
+      By the end of Jared’s presentation, everyone was in awe at the work
+he had done. His choice to speak had worked to his benefit, and the
+Baltimore agents, by comparison, looked worse than they had forty
+minutes earlier.
+      But the grand finale was about to begin.
+      When it was the FBI’s turn to speak, Tarbell and his crew had
+decided that the assistant U.S. attorney from New York would explain
+the FBI’s investigation thus far. And yet, as he stood up in the conference
+room and began speaking, no one had any clue what they were about to
+hear.
+      “We have the server,” Serrin Turner declared abruptly.
+      The room fell silent. Not a single word was uttered. In New York
+Tarbell sat in the conference room looking at the screen with a giant shit-
+eating grin on his face.
+      In a matter of seconds, as people realized what they had just heard,
+agents from all corners of the room began to speak, asking when they
+could get access to the server.
+      “We don’t know what we have yet,” Serrin said. “Let us take a look
+at it first.” He noted that they had gotten their hands on the server only a
+couple of weeks earlier, and their computer scientists were still
+rebuilding it so they could search through its content.
+      After a discussion about this major revelation, Luke Dembosky said
+the meeting would be coming to a close and he would be in touch with
+people individually to figure out how to move forward. Until then, he
+instructed all of the agents in the room to keep pushing forward with
+their individual cases.
+
+     “Anyone have anything else?” Dembosky asked as he peered around
+the room.
+     No one said anything. Including Gary Alford of the IRS.
+     “Okay, thanks for coming, everyone,” Dembosky said. “We’ll be in
+touch about next steps.”
+                                   •••
+
+The rain started with small sprinkles on Gary’s car window. A few drops
+here, a few there. The wipers made them disappear. Then there were
+more. Hundreds, millions, maybe. The windshield wipers thrashed back
+and forth but did nothing. Absolutely fucking nothing. All the cars on the
+freeway just stopped, unable to see a few feet in front of them, and Gary
+pulled his SUV over to the side of the road.
+     Happy friggin’ birthday, Gary, he thought as he looked out the
+window and contemplated the deconfliction meeting he had just left. A
+meeting that had left him crestfallen.
+     When he had been assigned to the Silk Road case, Gary had thought
+he was the star young agent the government was bringing in to help take
+down the online drug empire. And yet in the middle of the meeting with
+the DOJ, he had realized there were other stars too. An entire
+constellation of them. Sure, he knew about the task forces in Chicago
+and Baltimore, but no one had told him about the FBI. The same FBI that
+worked a few blocks away from his office. When Serrin Turner had
+stood up and said, “We have the server,” Gary had felt a punch to his gut.
+No one had told him that this wasn’t a collaboration but rather a
+competition.
+     So why was Gary wasting all of his time reading the discussions on
+the site’s forums (each three times) and studying the language of the
+Dread Pirate Roberts (also three times) and spending his birthday—the
+one day of the year when Gary had made the city go dark!—driving
+down to a meeting in Washington, DC?
+     That’s it, Gary thought as the rain pounded against the window, I’m
+done. The FBI has the servers; they obviously know about all of the
+suspects in the case, and their names. What do they need me for?
+     A few minutes later, as the skies turned blue and the rain washed
+away, Gary pulled his car back onto the road, heading north toward New
+York City. He decided that, going forward, he would focus on people
+who were laundering money on the site, as he had been assigned. What
+
+had he been thinking, anyway? That a number-crunching black man
+from the projects who worked in the least-respected ranks of criminal
+investigations in government, and who knew nothing about coding or
+drugs, could take down the most notorious criminal drug enterprise of
+our time? Fuck that! As he sped up the freeway Gary decided he was
+done looking for the Dread Pirate Roberts, even if he had already found
+him.
+
+Chapter 54
+JARED BECOMES CIRRUS
+
+
+W          hen Jared Der-Yeghiayan was a freshman in high school, his
+           math teacher would walk into class each day with a Rubik’s
+Cube in hand. Young Jared would watch as the teacher passed the
+colored square cube around the room, instructing every student to jumble
+it as much as possible. “If I can solve this Rubik’s Cube in under a
+minute, you all get homework,” the teacher said to the class each day. “If
+I can’t, you don’t get any homework.” Sure enough, every single class
+ended with students trudging home with a complicated math assignment.
+      After witnessing this spectacle several times, Jared was plagued by a
+desire to figure out how his teacher could always solve the riddle of the
+cube. He ran out and picked up his own Rubik’s Cube and spent weeks
+trying to solve the puzzle. With a lot of tenacity and a smidgen of help
+from the teacher, he was finally able to do the same thing. Over the
+years, Jared had collected dozens of different Rubik’s Cubes, now
+scattered all over his home and office. They hung from key chains and
+fell unexpectedly out of backpacks. To this day Jared had never met a
+cube he couldn’t solve in less than a minute.
+      The Silk Road case had proved to be an altogether different
+challenge, and it had become apparent to Jared that he wasn’t going to
+figure this one out alone. But he had no idea who he could collaborate
+with. Thankfully, after the deconfliction meeting in Washington, DC, that
+was about to change rapidly. The presentation Jared had given, showing
+all the work he had done so far on the case, had impressed the top
+lawyers at the Department of Justice so much that the New York FBI
+agents said they wanted to work with him in their quest to find the Dread
+
+Pirate Roberts. (This in itself was compliment enough, as the FBI didn’t
+like to work with anyone whose last name was not “of the FBI.”)
+      Jared had flown back to Chicago, stopped in to see his wife and son,
+and, as usual, fallen asleep while watching Antiques Roadshow. Though
+now when he passed out on the couch, his son, Tyrus, would curl up next
+to him. It had been difficult for Tyrus to be away from his dad so much,
+but Jared had explained that this was all temporary, and the travel was
+important because “I’m trying to catch a pirate who is doing bad things.”
+(Tyrus, hearing this, accepted his father’s quest. Pirates, after all, were
+bad characters in the storybooks he read, and needed to be caught.) But
+Tyrus had one request, that Jared Skype with him each night before bed.
+      “Of course,” Jared replied as they both curled up on the couch and
+fell asleep.
+      The next morning Jared woke up and left for work again. As he
+pulled his car into the parking lot of the HSI offices in Chicago and it
+chugged to a stop, his phone rang with a New York phone number.
+      “Agent Der-Yeghiayan here.”
+      “Hey, Jared,” a voice said, “this is Serrin Turner with the U.S.
+Attorney’s Office for the Southern District of New York, and I have
+Chris Tarbell, the lead investigator for the FBI on the Silk Road case.”
+      Jared immediately sat up in his seat, greeting the two men with
+respect.
+      “We really appreciated your honesty yesterday at the meeting,” a
+voice, clearly Chris Tarbell’s, said into the phone. He then explained that
+the FBI had so much evidence—Tarbell referred to the server as “the
+holy grail”—and given that the Bureau hadn’t been on the case long,
+agents were not sure where to begin. “We’d really love to get you out
+here to work with us.”
+      Jared was flattered and joked, “I’m on my way!” Then, in a more
+serious tone, he explained that he was wrapping up a new important part
+of his case and that he would arrange to fly out to New York City within
+a week.
+      They exchanged a few cordial comments and hung up. Jared sat
+there elated. The kid with no college degree who couldn’t get a job at the
+FBI years earlier was now being asked to work with what many
+considered the top men in law enforcement on one of the most important
+cybercrime cases of his generation.
+
+     But first Jared needed to deal with that “new important part of his
+case” he had mentioned to Tarbell on the phone. Though Jared didn’t
+know yet how important it would be.
+     A few days after the call, Jared drove the Pervert Car to Chicago
+O’Hare International Airport, as he had done ten thousand times before.
+But this time he wasn’t retrieving mail with drugs inside; he was picking
+up a passenger who was landing on a flight from Texas.
+     “Excuse me,” Jared said as he brushed by people at the airport,
+holding his Homeland Security badge in the air. As he approached the jet
+bridge, there, waiting for him, was a young, timid woman from Texas
+with dark hair, whom Jared had held at gunpoint a few weeks earlier. The
+woman worked as a volunteer moderator for the Silk Road, and over the
+past few weeks Jared had managed to befriend her on the site, and had
+tracked her down by saying he wanted to send her a gift in the mail. This
+led to a guns-drawn knock on her door in Texas (with some agents from
+Baltimore), where Jared gave her a choice to work with him or have to
+deal with someone else in government who wouldn’t be as nice.
+     Since that encounter they had spoken on the phone, and the woman
+from Texas had agreed to help Jared take over her account on the Silk
+Road. At around the same time, she explained to him that the Dread
+Pirate Roberts had contacted her, asking if she wanted a paid gig
+moderating the site’s forums and being a sort-of assistant doing trivial
+tasks for DPR. The pay would be $1,000 a week. Now the hope was that
+Jared would assume her identity and take the job as her.
+     He drove her to the hotel, apologizing the entire time for how messy
+his car was, and explained that in the morning they would meet at the
+HSI offices to get to work. “Don’t forget your computer,” he joked.
+     The conference room at HSI headquarters in Chicago was as drab as
+Jared’s personal office. There were no windows, the carpet was old and
+gritty, and the plants in the room were all made of plastic. When the
+woman from Texas arrived, he led her inside, handed her a tall cup of
+coffee, and then they sat down and began speaking.
+     “So,” Jared said as he flipped open a notepad and took the cap off
+his pen. “I need you to tell me everything: Tell me about the forums; tell
+me what your daily routine is. When do you log on? When do you log
+off? How often do you stay online for? Where do you post? What do you
+post about?”
+
+     Jared was going to become her. And he wanted to make sure, in his
+obsessive manner, that he knew every single detail about her account that
+others on the Silk Road would be aware of. Over the next two days he
+learned how to write like her, to capitalize inflections, to repeat
+important points twice, and even how to use emojis and smiley faces as
+she did.
+     She handed Jared dozens of screenshots she had taken of previous
+chats with DPR and his three deputies, SameSameButDifferent, Libertas,
+and Inigo, all of whom were incredibly powerful on the site and, as she
+warned, not to be fucked with.
+     Jared purchased a MacBook laptop that was identical to hers, and
+they spent the second day downloading all of the same applications she
+used to access the site, ensuring that his avatars matched hers (she had
+chosen to make her Silk Road avatar an image of Spider-Man eating a
+taco) and that the versions of the programs they used were
+indistinguishable from each other. He set his username to hers, which
+was Cirrus.
+     Then, at the end of the two days, the woman from Texas gave Jared
+her log-in credentials for the Silk Road. As he typed the username and
+password into his computer, she voiced her concern about what could
+happen if things went awry.
+     “I’m really worried DPR is going to find me,” she said. There were,
+after all, rumors floating around the Dark Web that the merciless Dread
+Pirate Roberts had recently had some people killed. The last thing the
+woman from Texas wanted was to get a knock on her door and . . . Well,
+the thought terrified her.
+     Jared assured her that she had nothing to worry about and said he
+was available day and night if anything happened. “Most of the people
+on this site are just nerds,” he said. “They’re not ruthless drug lords.”
+From all of his investigations, it seemed that the Silk Road was less like
+The Godfather and more like Lord of the Flies. Were these people
+capable of ruthless acts? Yes, absolutely. But with a caveat: many of
+them were capable only from behind the safety of a keyboard. “My
+advice,” he said to her, “is to just get off the grid for a while. Don’t go on
+social media. Don’t go to the site. Just lay low.”
+     The people on the Silk Road would still see her online under her
+pseudonym, Cirrus. Only a handful of people in the federal government
+would know that Cirrus was really Jared, undercover.
+
+      DPR had asked Cirrus to provide a driver’s license if she wanted to
+work for him, so Jared had the undercover team at HSI put together a
+fake license with a photograph of a female agent, which he sent to
+Dread.
+      “Hey I’m willing to do anything you need me to do on the site,”
+Jared told the Dread Pirate Roberts in his first interaction with the man
+he had been hunting for two years. “I’m here to help.”
+      DPR responded with a list of mundane tasks to complete and told
+Cirrus to get to work. There would be no small talk here.
+      Maybe this puzzle would be solvable after all, Jared reasoned.
+      As he dropped the woman from Texas back off at O’Hare, Jared was
+invigorated by the fact that he was no longer just an employee with the
+Department of Homeland Security; he was now also undercover as a
+worker for the Silk Road. And his boss wasn’t just any underling on the
+site, but rather the most ruthless pirate of them all.
+
+Chapter 55
+JULIA IS SAVED!
+HALLELUJAH!
+
+
+J    esus told me I need to pray for you,” the Spanish lady said as she
+     placed her coffee cup on the table next to a slew of images of mostly
+naked women. “So I’ve been praying for you—just as Jesus told me to.”
+     Julia looked back at the lady and began to weep. A stream of black
+mascara flowed down her cheeks as she buried her face in her hands.
+     To anyone who hadn’t seen her in a while, Julia appeared much
+thinner than usual, and her eyes were welted with worry. Life hadn’t
+been easy over the past year. First there was the depression, and the
+alcohol. Then came the older man with money who could protect her. He
+liked skinny girls, so Julia became skinnier, developing an eating
+disorder to placate her new boyfriend. Then it became apparent that the
+protector had a drinking problem. Before long he threw her against a
+wall in one of his drunken rages.
+     Soon afterward a Spanish woman stopped by Julia’s studio to pick
+up some books, then explained why she was really there. “Jesus told me
+I need to pray for you.”
+     Julia wept.
+     Her life goals were not that far-fetched. Julia hadn’t wanted to
+change the world; she had just wanted her world to be changed. Was it so
+difficult to find a good man to marry, who would give her a child or two,
+a white picket fence, and, most important, see that those children grew
+up differently from how she had? There was a dream in her mind where
+that good man was Ross Ulbricht, and it ended with them both living
+happily ever after.
+
+     Sadly, that fairy tale had never materialized.
+     After the Spanish woman who knew Jesus arrived at her studio, the
+kind lady invited Julia to church.
+     Later that morning Julia sat at the back of the congregation and
+heard angels in her ears. She was mesmerized by the place. The rays of
+light streaming in through the windows, the answers everyone else
+seemed to have. The pews in the church were filled with Bibles, and the
+people who read them sang hymns about the Lord. As she listened to the
+messages from the church’s preacher, Julia felt like this could be her
+white picket fence, that Jesus could be that good man she had always
+been looking for. That afternoon she canceled her client meetings and
+went back to the church again.
+     But this time things were different. Unlike in the morning, when
+Julia had arrived at the chapel sad and gloomy, she was now glowing.
+The pews were packed that afternoon, brimming with more than 150
+churchgoers. As she stood listening to the sermon, and as people waved
+their hands in the air and screamed to the heavens, “Praise the Lord!”
+and “Amen! Jesus!” a group approached Julia and asked, “Have you
+been baptized?”
+     No. But can I? Will you? Jesus recently told someone to pray for me.
+     The group gently led Julia to a tub in the middle of the chapel. They
+wrapped her in a black robe, and the entire congregation started to chant.
+“You pass through death and into life!” But then something went wrong.
+The tub in the middle of the church was broken and there was no holy
+water to fill it. Everyone continued chanting as they stood there, trying to
+figure out what to do. Out of the crowd someone cried out that they
+should take the unbaptized girl to a nearby apartment and baptize her in a
+bathtub.
+     The congregation streamed out of the wide front door, leading Julia
+through Austin’s streets, the chants growing louder as Julia, in the black
+robe, was summoned into a small apartment nearby.
+     “In the name of the Lord Jesus Christ, you will live forever!” they
+yelled in unison as they walked with her through a dark and dingy living
+room into an even smaller bathroom.
+     The bath was filled with water, and Julia wandered past the two
+dozen chanting churchgoers who now surrounded her inside a bathroom
+that was big enough for one. They placed young Julia in the tub as the
+water continued to rise like an ocean tide.
+
+      “In the name of the Lord Jesus Christ . . .”
+      They pushed her backward, her head sinking under the water as the
+liquid surrounded her face and muffled the sound of the sermon.
+      “. . . you will live forever!”
+      When a hand lifted Julia’s head out of the water, she was saved. She
+felt a sense of relief that she had never experienced before. A hope of a
+future that was different from the past. She was elated.
+      And then, as Julia wandered outside, she looked up at the open and
+tranquil sky and wondered if she would ever have the opportunity to see
+Ross again in person. And if so, was there a chance that he could be
+saved too?
+
+Chapter 56
+
+THE FAKE IDS, PART TWO
+
+
+T       he gray Jeep Commander drove along California Street in San
+        Francisco, weaving in and out of traffic. Inside the big SUV one
+man steered the vehicle while the other studied the map on his
+smartphone, offering instructions to go left here and right there.
+     It was late afternoon on July 26, 2013, when the Jeep pulled up to
+2260 Fifteenth Avenue in San Francisco. Pulling the Jeep to a stop,
+Dylan Critten, an agent with the Department of Homeland Security,
+reached for his bag and a printout of a California driver’s license.
+     Dylan looked like he was born to work in law enforcement. He had
+a cop’s buzz cut, broad shoulders, and a face that could easily have been
+hammered out from a single cinder block. As he got out of the SUV, he
+looked up at the house in front of him, a sort of Spanish-style place with
+a white exterior and brown terra-cotta roof.
+     A day earlier Dylan had been asked by his old buddy from the
+Department of Homeland Security, Agent Ramirez, to follow up on a
+lead about nine fake IDs that had come in from customs agents at San
+Francisco International Airport’s mail center. Agent Ramirez had almost
+given up on the IDs before he realized that he had gone to the wrong
+home two weeks earlier to do a knock-and-talk, driving to 2260 Fifteenth
+Street instead of 2260 Fifteenth Avenue.
+     Now it was Dylan’s turn to go to the right place. With his partner by
+his side, Dylan ascended the front steps and looked through the glass
+front door down a long hallway. At the exact moment he lifted his fist to
+knock on the door, he saw a man, wearing nothing but a pair of shorts,
+appear in the hall in front of him. Dylan froze, his fist a mere inch from
+the door, stopping before it touched the glass.
+     Ross Ulbricht froze too.
+     Dylan looked down at the piece of paper in his hand, then back at
+the man now standing half naked in the hallway. Without any question,
+they were the same person. The man on the nine fake IDs was now
+walking toward the front door, turning the handle, and pulling it open.
+There Ross stood, no shirt, no shoes, just a pair of dirty khaki shorts,
+
+looking at the strangers in front of him and seemingly assuming—
+hoping, even—that they were at the wrong house.
+     “Hello, my name is Agent Critten,” Dylan said as he turned to look
+at his partner. “And this is Agent Taylor.” Ross’s facial expression
+started to look strained. “And we’re from the Department of Homeland
+Security.” As those words hung in the air between the three men, Ross’s
+demeanor morphed into one of terror. “Can you step outside so we can
+talk to you?” Dylan asked.
+     Oh, dear God. This is it. The end.
+     Ross took a few steps outside, and Dylan raised the printout of the
+fake IDs so Ross could see it. “We’re here to talk to you about these
+counterfeit documents that were set to be delivered here,” Dylan said,
+watching as Ross’s grimace turned stark white with dread.
+     This is it. Fudge!
+     Dylan waited for Ross to respond, but instead he just looked back,
+petrified. His hands were now visibly starting to shake. The agents could
+see how scared Ross was, so they began speaking quickly back and forth,
+both playing good cop to try to put him at ease—the last thing they
+wanted was someone who wouldn’t cooperate with them. “We’re not
+here to arrest you for having fake documents,” they began. “We just want
+to talk to you a little about the IDs.” As they spoke, assuring him that
+they were just there to talk, Ross’s hands stopped shaking and the color
+started to return to his face.
+     “So you’re not going to arrest me?” Ross muttered, his voice brittle.
+     “No, no,” the agents said. “But we will need to see your real ID to
+know who you are.”
+     Ross hesitated but, knowing he didn’t have much of a choice, he
+went to his bedroom, returning with his real Texas ID. Again, he asked,
+“So you’re not here to arrest me?”
+     “No,” Dylan explained as he scrutinized the license with Ross
+Ulbricht’s name on it. “We just want to talk about these IDs and to make
+sure you are who you say are so we know you’re not a fugitive.” Dylan
+also explained that, as agents, their job was to find the people who made
+fake IDs, not necessarily those who purchased them.
+     Hearing this, Ross realized that his worst fears were simply fears.
+These agents were completely unaware of whom they were standing in
+front of. As he became aware of this reality, he started to feel confident.
+
+      “I understand that you don’t want to make a statement
+acknowledging these documents are yours, because that could
+incriminate you,” Dylan said, giving Ross an out so the agents could
+continue asking him questions. “So hypothetically, if I needed these
+kinds of documents, where would I get them from? Just tell me in
+hypotheticals.”
+      “We’re just speaking in hypotheticals?”
+      “Yes,” Dylan said, “strictly hypothetically.”
+      It was apparent to all three of the men on that stoop that day that
+Ross was the smartest of them all. His answer to Dylan’s question made
+it clear that he had the most hubris too. “So anyone,” Ross began,
+“hypothetically, could use the Tor network and can go onto a site called
+the Silk Road and buy anything they want.” He paused for a second, then
+concluded, “Including guns, drugs, or fake IDs.”
+      The two agents looked at each other, scrunching their faces, both
+unsure what the Silk Road was.
+      Ross, who a few minutes earlier had been ready to buckle at his
+knees, began playing with the agents, becoming flippant with his
+responses. The agents didn’t know this at the time, though; to them it
+appeared that the man standing in front of them with no shoes and no
+shirt was doing the government a favor by offering up this information.
+Maybe this man from Texas could even become a source for them?
+      Dylan had learned early on in his career that to get someone on your
+side in a case, you had to cultivate the relationship.
+      “How can we keep in communication with you in the future?”
+Dylan asked.
+      “Well, I don’t have a cell phone,” Ross said.
+      “Do you have an e-mail?”
+      “Sure,” Ross said. Dylan handed him a pen and a piece of paper and
+Ross wrote down “fractalform@tormail.org.” He hoped this would be
+the end of the conversation, but the agents had one last question for him.
+      “Before we go,” Dylan said, “we think you’re a smart guy—a clever
+guy—but it’s odd to us that you would order nine IDs; normal people,
+even normal criminals, don’t order nine fake driver’s licenses. It all just
+seems very odd to us.” Ross didn’t reply as Dylan kept talking. “So
+we’re going to need to talk to your roommates and your neighbors—”
+Dylan’s partner interrupted, finishing the sentence, ”To make sure there
+are no dead bodies.”
+
+      Ross’s face scrunched up again, fear returning. “Well,” Ross said,
+“that’s going to be a bit of a problem.”
+      “Why?”
+      “Because my roommates know me as Josh,” Ross replied. He
+quickly deflected suspicion about that anomaly, talking to the agents
+about his privacy, and also made it clear with his body language that he
+wanted them to leave.
+      The fact that Ross went by “Josh” wasn’t necessarily a red flag to
+Dylan. He had met plenty of people in Silicon Valley who subscribed to
+a “libertarian” philosophy and were borderline paranoid about their
+privacy. But Dylan was still hopeful that he could make Ross into a
+source and, with the goal of eventually tracking down the creator of the
+fake IDs, the agents collected the information they needed about Ross’s
+roommates.
+      “Take care,” Dylan said politely as he turned around with his partner
+and walked down the steps. As they reached the driveway, Ross closed
+the door behind them.
+      The agents then got into their Jeep and checked Ross Ulbricht’s
+name in the DHS database, which came back empty. “That guy sure was
+smart,” Dylan said to the other agent, who agreed, as he pulled away.
+“There is something to this Silk Road thing, we should really look into
+it.”
+      Inside the home on Fifteenth Avenue, Ross rushed down the hallway
+and back into his bedroom. He knew he had to do something before the
+agents realized the e-mail he had given them was fake, or before the
+Department of Homeland Security called Andrew Ford, the man he was
+subletting the apartment from, and told him that “Josh,” his tenant, was
+really Ross and that he had been ordering illegal documents from a Web
+site that sold drugs, guns, hacker tools, and fake IDs and having them
+mailed to 2260 Fifteenth Avenue in Andrew Ford’s name.
+
+Chapter 57
+ONWARD TO FEDERAL
+PLAZA
+
+
+F      rom the window of his hotel room Jared could see the two massive
+       square imprints in the ground where the two towers had once
+stood. Cranes and trucks and construction debris surrounded the holes
+now, and yet a mere decade earlier 2,606 people had lost their lives there.
+     As he looked out at the transforming landscape, a million thoughts
+climbed through Jared’s mind. He replayed the moment the planes tore
+into those towers. Explosions and fire and people left with no choice but
+to jump to their deaths. He thought of those firefighters and police
+officers who had clambered inside to help whomever they could. And
+then everyone turning to dust, right at the foot of where Jared now
+contemplated the totality of it all. He thought about the families who had
+lost their mothers and fathers and sons and daughters that day. Tears
+began welling up in his eyes as he reached for his phone to video chat
+with his son, Tyrus, to tell him he loved him and to update him on the
+hunt for the bad pirate he was searching for.
+     After Jared hung up, blowing a kiss from that New York hotel room
+to his son’s bedroom in Chicago, it was time to get back to his laptop,
+working undercover for DPR. Jared hoped that he could help stop an
+attack on America that happened not with 747s flying into buildings at
+six hundred miles per hour, but rather in slow motion through a Web site
+that wanted to topple the country’s democracy.
+     Jared feared almost daily that operatives from al Qaeda could come
+into the country legally, without any weapons at all, and then buy an
+arsenal of bombs or guns or poisons from within the United States, all
+
+from the Silk Road with a few Bitcoins and the Tor Web browser. On a
+more personal level, as he thought about his son, he worried that a
+teenager could buy a gun on the site and go on a shooting rampage in a
+preschool in Chicago. Jared was determined to do everything in his
+power to stop either of those atrocities from happening.
+      The following morning after a long night working for DPR on the
+site, managing administrative tasks, Jared walked along Church Street
+and then Broadway until he arrived at 26 Federal Plaza, the giant black
+building that was home to the Cyber Division of the FBI.
+      It was early August 2013, and Jared had come to New York City to
+work with Chris Tarbell, to delve through the servers and see if they
+could use Jared’s knowledge and his undercover account, Cirrus, to piece
+together details about who DPR might be.
+      Tarbell met Jared in the lobby and helped him negotiate getting his
+laptop and phone into the FBI offices. Under normal circumstances the
+FBI police (who protected the building) barred anyone from bringing
+devices inside—even other agents from within the government—for fear
+that a virus or some kind of surreptitious surveillance software could
+make its way onto the FBI network. But Jared wasn’t just any other
+government agent, Tarbell insisted; he was working undercover and
+needed access to his computer at all times. The FBI police relented.
+      For the past few weeks Jared had had to stay online almost
+perpetually to mimic the behavior of the woman whose identity he had
+co-opted. He had been forced to take his laptop on family outings, to
+birthday parties, and even to his son’s weekly swim meet. (Parents of
+other kids, unaware of why Jared was on his laptop all the time as Tyrus
+swam laps, were not impressed.)
+      When they reached the twenty-third floor, Jared was given a brief
+tour of the Cyber Division before Tarbell led him past the Pit and back
+into lab 1A.
+      “You can set your computer up right here,” Tarbell said, pointing at
+the table in the middle of the room where the agents often ate lunch.
+“And over here is the computer that has the Silk Road server on it.”
+      As Jared unpacked his bag of gadgets, he noticed an eight-foot-long
+piece of butcher paper that had been pasted on the wall. In black marker,
+someone had written the words “silk road” across the top. There were IP
+addresses all over the place with descriptions underneath explaining
+what each series of numbers represented. One was a server for the chat
+
+clients of the Silk Road, another for a server that stored the hundreds of
+millions of dollars in Bitcoins, and another, called a “mastermind”

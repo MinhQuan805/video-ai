@@ -229,3 +229,10 @@ Dự án cung cấp bộ kỹ năng chuyên biệt cho AI Agent và lập trình
 
 ## 📄 Bản quyền & Đóng góp
 Dự án được thiết kế dưới dạng mã nguồn mở phục vụ nghiên cứu và sản xuất nội dung tự động hóa chất lượng cao. Mọi tư liệu hình ảnh và âm thanh trong từng video tuân thủ nghiêm ngặt chính sách phạm vi công cộng (Public Domain) và giấy phép Creative Commons.
+
+### Cấu trúc project và file tạm
+
+Mỗi video giữ mã cảnh trong `src/`, asset Remotion trong `render-assets/` và bản xuất trong `output/` của project dưới `videos/`.
+`public/` giữ tài nguyên dùng chung. Remotion dùng `pipeline/render/asset-routes.json` để phục vụ asset khi chạy Studio hoặc bundle.
+Lưu review, still, crop và ảnh thử trong `temp/<ngày>/<thể-loại>/`, ví dụ `temp/2026-11-04/tech-explainer/review/review.png`.
+Đưa ảnh đã chọn vào `render-assets/` trước khi dùng trong scene. Git bỏ qua `temp/`.

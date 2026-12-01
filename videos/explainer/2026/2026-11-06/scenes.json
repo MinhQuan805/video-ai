@@ -1,0 +1,63 @@
+{
+  "visual_system": "tech-explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_frames": 1056,
+  "scenes": [
+    {
+      "id": "scene_1",
+      "name": "RadarMapHook",
+      "from": 0,
+      "to": 200,
+      "layout": "split-50-50",
+      "title": "Quét tìm khách hàng tiềm năng không giới hạn",
+      "description": "Bản đồ Google Maps có radar beam phát xung + 3 thẻ card địa điểm nha khoa pop-up có số sao & sđt"
+    },
+    {
+      "id": "scene_2",
+      "name": "GithubDarkUi",
+      "from": 200,
+      "to": 390,
+      "layout": "ui-full",
+      "title": "Google Maps Scraper Kit",
+      "description": "Toàn màn hình Dark mode GitHub repo banner, logo Pin kính lúp, badge 2.2k stars / 442 forks"
+    },
+    {
+      "id": "scene_3",
+      "name": "ClaudeTerminal",
+      "from": 390,
+      "to": 588,
+      "layout": "split-50-50",
+      "title": "Claude tự động hóa toàn bộ quy trình",
+      "description": "Terminal trắng bo góc có 2 mascot Claude pixel cam + chat box nhập lệnh /scrape Austin Dentist"
+    },
+    {
+      "id": "scene_4",
+      "name": "LeadsTableCenter",
+      "from": 588,
+      "to": 757,
+      "layout": "ui-full",
+      "title": "Danh sách khách hàng tiềm năng chuẩn chỉnh",
+      "description": "BẢNG DỮ LIỆU NẰM GIỮA TOÀN MÀN HÌNH (Ẩn người nói): 5 cột NAME, PHONE, EMAIL, WEBSITE, ADDRESS + badge 173 LEADS FOUND"
+    },
+    {
+      "id": "scene_5",
+      "name": "SocialHub",
+      "from": 757,
+      "to": 910,
+      "layout": "split-50-50",
+      "title": "Tự động quét mạng xã hội",
+      "description": "Mặt trời cam san hô ở giữa tỏa đường nét đứt ra 6 icon: TikTok, Instagram, Facebook, LinkedIn, X, YouTube"
+    },
+    {
+      "id": "scene_6",
+      "name": "CallToAction",
+      "from": 910,
+      "to": 1056,
+      "layout": "speaker-full",
+      "title": "Bình luận Google bên dưới",
+      "description": "Speaker cận cảnh direct camera + pop-up badge chữ lớn Google rung nảy trên micro"
+    }
+  ]
+}

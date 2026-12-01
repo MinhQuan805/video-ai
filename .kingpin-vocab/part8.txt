@@ -1,0 +1,969 @@
+section, for the site’s administrator. As Tarbell explained, this was all the
+information that had been gleaned from the servers. (To mess with
+Tarbell, his co–case agents had created a mock chart next to the Silk
+Road version that had pictures of all the characters from The Princess
+Bride, including Princess Buttercup, Westley, and Prince Humperdinck,
+with nonsensical arrows pointing between each.)
+     As Jared studied the Silk Road chart, he saw the name of a coffee
+shop called Momi Toby’s in San Francisco. When he asked why it was
+on the chart, Tarbell explained that one of the servers they found had
+been erased. Wiped clean of evidence like a murder scene that had been
+disinfected with bleach. But when the person who had expunged the
+drive logged out of the server, they had accidentally left one tiny clue
+behind: the IP address of the place where they had logged in to do their
+cleaning. In other words, the Dread Pirate Roberts might have wiped the
+murder scene down, but he had left the corner of a thumbprint on the
+front door when he walked out.
+     This digital fingerprint led the FBI agents to a small bistrolike café
+on Laguna Street in San Francisco called Momi Toby’s. Whoever the
+Dread Pirate Roberts was, he was either living in San Francisco or had
+spent some time there. But that was it. One measly clue that possibly
+pointed to the whereabouts of the Dread Pirate Roberts. “Not much I can
+do with it,” Tarbell said to Jared. “What am I going to do, send an FBI
+agent into a coffee shop in San Francisco and tell them to look for
+someone on a laptop?” Still, they had been scouring the Internet traffic
+from the café, looking for other leads.
+     After getting acquainted with everyone and being subject to a few of
+Tarbell’s “would you rather” jokes, Jared sat down at the computer,
+which was now an off-line replica of the Silk Road, and he began
+searching through its contents. He saw the chat logs where DPR had paid
+the Hells Angels to have people killed, and he saw other messages
+between DPR and Carl (as Nob) that were, curiously, encrypted and
+couldn’t be read.
+     “That’s strange,” Jared said to Tarbell. “You think Carl Force is
+trying to obstruct our investigation?”
+     “No clue, but something doesn’t feel right.”
+     Still, they had bigger things to worry about than a petulant and
+possibly rogue DEA agent in Baltimore. Jared spent the next few days
+with the FBI crew, working in lab 1A, delving through the server,
+listening to Tarbell’s unrelenting jokes, and then ending the evenings at
+the Whiskey Tavern a few blocks away, where Jared learned what pickle
+juice and cheap whiskey tasted like. As those nights would come to an
+end and everyone else went home to their families, Jared would plod
+back to his hotel room overlooking the sacred ground of the World Trade
+Center, and he would transform into Cirrus, the online forum moderator
+on the Silk Road, and spend the evening undercover working as an
+admin on the site.
+     A couple of days went by and Tarbell told Jared that “some guy
+from the IRS is swinging by later . . . Gary Alford or something like
+that. . . . He wants to take a look at the server.”
+     “Sounds good,” Jared replied, then looked back at his computer as
+he continued chatting with the Dread Pirate Roberts as Cirrus.
+     A few hours later Tarbell entered the lab with an African American
+man in his wake. “Jared, this is Gary Alford from IRS,” Tarbell said.
+“Gary, this is Agent Der-Yeghiayan from HSI Chicago.”
+     Jared looked up at Gary, taking in his wide figure, and as he was
+about to say hello, Gary looked back at Jared with confusion and
+frustration.
+     “Why does he get to bring his devices up here but I have to leave
+mine downstairs?” Gary asked Tarbell.
+     Tarbell had no desire to explain that Jared was working on his
+computer undercover and simply replied, “Different rules for different
+folks.” Gary didn’t like this answer and seemed even more annoyed now
+than he had been a few seconds earlier.
+     Jared then watched Gary peer up at the butcher paper on the wall
+with the words “silk road” written across the top. He was inspecting it,
+noticing all the Princess Bride jokes in the corner of the page and the IP
+addresses sprinkled everywhere. Gary seemed to be even more annoyed
+when he saw this, as if there was a party going on that he hadn’t been
+invited to.
+     Tarbell then introduced Gary to Thom Kiernan, the computer
+forensics expert, who said he would help Gary dig through the Silk Road
+server. Tarbell then sat back down at the table in the center of the room,
+unaware, or not caring, that Gary was crestfallen that he wasn’t involved
+in their investigation.
+     In a sulky mood, Gary got to work searching for people laundering
+money and Bitcoins on the Silk Road, but he kept looking over at Jared
+and Tarbell and then over at the big sheet of butcher paper. Finally Gary
+spoke up again. He had also noticed the words “Momi Toby’s café” on
+Laguna Street in San Francisco written under one of the IP addresses,
+and he asked what it was.
+     Tarbell, his head buried in his computer, explained that it was the
+one place that the Dread Pirate Roberts had logged in to the server. The
+only clue they had tying DPR to a location.
+     “Huh,” Gary replied. “I have a guy in San Francisco.”
+     “Oh yeah?” Tarbell said nonchalantly. “You’ll have to give us his
+info.” Gary seemingly didn’t like this answer, either. Jared watched this
+interaction take place, and he felt somewhat bad for Gary, who was
+visibly perturbed. But Jared also knew exactly what Tarbell was
+thinking, because Jared was thinking the same thing: A guy in San
+Francisco didn’t mean anything. There had been two dozen people
+whom agents from across the country had suspected of being the Dread
+Pirate Roberts at one time or another, and half of them were in the Bay
+Area.
+     With this retort from Tarbell, Gary peered back at the server and
+ignored Tarbell and Jared for the rest of the afternoon. A few hours later
+Gary stood up and walked out. He decided in that moment that this was
+clearly Tarbell’s investigation and there was no room for him to be any
+part of it. Based on the mountain of evidence Gary had seen on the
+server, the butcher block paper on the wall with all those IP addresses,
+and Jared’s undercover account, Gary decided that there was clearly no
+reason for him to send the FBI the name of his “guy” in San Francisco.
+Chapter 58
+JULIA COMES TO SAN
+FRANCISCO
+
+
+T      he train door slid open and Julia walked onto the platform and into
+       another world. She wasn’t sure this was the right stop until she
+saw the sign that read GLEN PARK. She made her way toward the exit,
+dragging a large wheelie suitcase behind her.
+     As she strode into the sunlight of San Francisco, she saw him
+standing on the street, waiting. His hair was as ragged as it had been the
+day they met, though he looked slightly different now. He was older? Or
+wiser? Or tougher? She didn’t know what it was, but something about
+him had changed. Still, Julia couldn’t control herself. She ran up to Ross
+and hugged him as she let out a crushing “ahhhhh.” She then stood back,
+looked him up and down, and blurted out, “Are you serious?” while
+laughing hysterically. “You’re wearing the same jeans I bought you five
+years ago!”
+     Ross looked down and smiled as he reached for her suitcase. “We
+have to hurry back to the apartment,” he said as they walked briskly
+along Diamond Street past the nail salons and coffee shops. “I’m picking
+up some new furniture today.” He explained that he had “moved into this
+new place a few days ago and—” As he spoke, she interrupted him.
+     “Let me guess,” she said. “You’ve been living without furniture,
+right?” Without giving him the opportunity to answer, she jabbed at Ross
+in a way that few people could. “You’re so cheap.”
+     As they walked, Julia seemed ready to burst at the seams with
+excitement about the weekend ahead. Ross had a slight edge to him but
+listened as Julia asked questions about San Francisco and how much he
+must love it here. “I’m not sure moving to San Francisco was the best
+idea,” he lamented, though he didn’t elaborate further.
+     After a few blocks they came upon the three-story clapboard house
+where Ross lived. They climbed to the top floor and he gave her the two-
+cent tour. Then Julia sat and watched for the next thirty minutes as Ross
+and his new roommate lugged an old dresser, a desk, and a bed frame up
+into Ross’s bedroom—all furniture he’d purchased from someone on the
+street a few hours earlier. When the move was complete, he thanked his
+roommate, closed the door, and made love to Julia on his new bed.
+     As they lay there afterward, Ross seemed distant to Julia, but she
+assumed he was just tired, or that the newness of their old relationship
+had made him nostalgic. “I’m hungry,” she said to him as she got up and
+put her clothes back on.
+     “Sushi?” he asked.
+     “That sounds great.”
+     They walked to the restaurant, a gaudy place with neon signs and an
+Asian good-luck cat hanging in the window, and they sat inside at a
+small table. She ordered a platter of rolls, and as they ate, Ross told Julia
+a story she had never heard before. He explained that as a kid, he used to
+go fishing with his family. After a long day trawling the water, he’d eat
+so much fish that he’d get sick to his stomach. But he just couldn’t stop
+himself, he said; he’d just keep eating and eating and eating because it
+tasted so good.
+     She laughed. Then (as was typical) Julia did most of the talking and
+Ross most of the listening. She told him all about her life over the past
+year or so. About her boudoir business and how it was flourishing, and
+she told him that she had recently stopped drinking.
+     “You’ve grown up so much,” Ross said to her. “You’re so much
+more mature now.”
+     “Well,” Julia said as she swallowed a piece of sushi, “that’s because
+I’ve been saved.”
+     Ross knew exactly what she was talking about. They had discussed
+religion when they were in college. Back then Ross had told Julia that he
+had been saved too when he was younger, though he had floated away
+from that faith a long time ago.
+     They sat in silence for a moment in the sushi restaurant, until Julia
+said, “Can I ask you something?”
+     “Of course,” he replied.
+     “Will you come to church with me on Sunday?”
+     “Yes,” Ross said. “I’d be happy to.”
+     With that, Julia suggested they go home and get some rest. Then,
+just like the old days, they made love again and fell asleep in each
+other’s arms, Ross spooning Julia to the sounds of San Francisco.
+     The following morning they woke up, showered, and set off about
+their day. They walked back down past the train station where Julia had
+arrived the day before, then up to a scrubby diner that sat at the edge of
+an intersection.
+     Julia stared out the window as they waited for their breakfast to
+arrive. They seemed to be in a blue-collar neighborhood, a small enclave
+on the edge of the city with an Irish pub and lots of middle-class
+families. Yet among the people walking by, heading to work or a nearby
+coffee shop, Julia observed techies in hoodies and Google T-shirts; it
+seemed gentrification was afoot.
+     “So what are we doing today?” she asked while taking a sip from
+the diner’s shitty burned coffee.
+     “Well,” Ross said, “I have some work to do, so why don’t you go
+and wander around the stores and we can meet up later?”
+     “That’s fine. I’ll do some shopping.”
+     After breakfast Ross handed her a set of keys and walked in the
+direction of Monterey Boulevard, toward his apartment. Julia turned and
+walked the other way, toward the Mission District.
+     Julia had planned to be out all morning, maybe picking up a few
+dresses or some sexy lingerie, but she wasn’t dressed for the San
+Francisco cold. Each time she left a store, a frigid wind engulfed her,
+pushing her back in the direction she had come. After an hour of this
+she’d had enough. She turned around, giving up on her shopping quest.
+     It was late morning when she returned to the apartment, placing the
+key that Ross had given her into the lock, twisting it, and then slowly
+swinging the door open.
+     She nonchalantly came up the stairs, rubbing her hands together to
+warm her skin as she turned and walked into Ross’s bedroom. When she
+entered, she saw him standing there, his back to her, his laptop open on
+his standing desk. And in a brief moment she saw something that took
+her back to their time together in Austin: a dozen black-and-white
+windows open on his computer, some with chat logs, others with code,
+and a Web site with a small green camel for a logo in the corner. In mere
+milliseconds she knew exactly what he was doing.
+     “Hi,” she said from behind him.
+     Startled, he quickly tapped a single button on his laptop that made
+the screen go dark and he turned around.
+     “What are you doing?” she asked.
+     “Nothing,” he said, flustered and nervous. “Just some work.”
+     They stood in silence for a moment. But she knew. And he knew.
+Ross hadn’t given up the site as he had once said. He was still very much
+involved in the Silk Road. Julia knew then that she had two choices: stay
+and accept him for who he was or turn around and leave.
+     Or perhaps there was a third way.
+Chapter 59
+I AM GOD
+
+
+H         ow does this look?” Julia asked Ross as she twirled around in a
+          floral yellow dress.
+      “Hot—you always look hot.”
+      She slipped on some sneakers and told him to hurry up. “We’re
+going to be late for church,” she said.
+      “We’ll be fine,” he assured her.
+      It was Sunday morning, and as they walked to the bus, Julia
+wondered if she should mention something to Ross about the Silk Road.
+She had assumed when she arrived in San Francisco that he was done
+with the site—that’s what he had told her time and again. But there had
+been so many clues in the few hours they had spent together. His
+skittishness, especially around his computer; the way he answered
+questions about work; and then catching him on the computer. Sure, he
+still lived like a pauper, renting a cheap room on the outskirts of the city
+with furniture he had bought on the street, and he still wore the same
+clothes he had worn in college. But that was Ross. His cheapness didn’t
+prove, or negate, anything.
+      On the bus ride to church, Julia explained that the congregation
+where they were heading had a belief system that everyone can talk to
+God. Therefore, she said, there wasn’t one pastor reading the sermon;
+everyone took it in turns, each reading a passage for two minutes before
+the piano dinged and someone else stood up to take the pulpit. “It’s a
+little culty,” she joked, “but it’s really quite beautiful.”
+      The church looked more like a 1980s office building that belonged
+to an obscure spy agency than a place of God. It was two stories high and
+painted a strange lime green color. Dozens of white security cameras
+pointed down from every direction. The only signifier that this was a
+place of worship was the dark lettering across the top that read MEETING
+PLACE OF THE CHURCH IN SAN FRANCISCO.
+     Services had already begun when they rushed inside, Julia ushering
+Ross into a pew in the back of the room. As they settled into the wooden
+seats, prayers were being chanted by the mostly Asian parishioners. “Oh
+Lord!” and “Jesus, praise the Lord!” ricocheted through the large room.
+Almost immediately the congregation was asked to “please rise.”
+     “We’re going to read from the Tree of Life,” the first parishioner
+said, beginning the passage in the Bible where Adam and Eve are
+deceived by a serpent.
+     The story was one that everyone in the church had heard before, one
+Ross had been told as a child, as had Julia. In it God instructs Adam and
+Eve not to eat from the tree in the middle of the garden, for if they do,
+they will die. But a snake arrives with a different message.
+     “Now the serpent was more crafty than any of the wild animals the
+Lord God had made,” the parishioner read aloud. “‘You will not certainly
+die,’ the serpent said to the woman. ‘For God knows that when you eat
+from it your eyes will be opened, and you will be like God, knowing
+good and evil.’”
+     There was a ding of the piano as the next parishioner took the pulpit.
+     “O Lord!”
+     “Hallelujah!”
+     As the story continued—a story of good and evil—Julia realized she
+didn’t have to broach the uncomfortable subject of the Silk Road with
+Ross. She believed that what the sermon was saying in that very moment
+wasn’t for the dozens of churchgoers who praised the Lord already, or
+even for her; it was a message from God, who was speaking directly to
+Ross. She reached over and grabbed his hand as they listened to the rest
+of the tale, where God explains that there will be repercussions for
+Adam’s actions.
+     “He must not be allowed to reach out his hand and take also from
+the tree of life and eat, and live forever.” Another ding! rang through the
+room. “O Lord!”
+     When the service ended, Ross and Julia walked outside and waited
+for the bus to arrive. “What did you think?” Julia asked him. “Did you
+enjoy any of the verses we read?”
+      “Yes,” Ross said. “I get the morals. I can see how for some people
+it’s really important. I really get that, but for me, I just don’t need
+something like that.”
+      “Well, how do you know what’s right and what’s wrong?” Julia
+asked.
+      “I think about it,” Ross said, then paused for a moment. “I think
+about it myself.”
+      In the distance Julia could see the bus approaching. She looked back
+at Ross and tried to press the question again. “But how do you know
+what’s good and what’s evil without a reference point? Jesus is my
+relationship that helps me decide if I’m doing good in my life.”
+      “I think a man is his own God and can decide for himself what’s
+right and wrong,” Ross said. “As a man, I decide for myself.”
+      Julia listened to him, realizing that Ross saw himself as a guiding
+light, and there was no room for another. In his eyes, he was his own
+God.
+      When the bus arrived, they got on in silence. Julia was sad that he
+hadn’t accepted the verses, but she wanted to enjoy the day and what was
+left of the weekend, so she decided to change the tone, reaching for her
+camera as they began taking selfies together, capturing a moment in time
+that she would never forget. They decided to get off the bus at a nearby
+park and then walked toward the Golden Gate Bridge. There was a sign
+at the edge of a cliff that read DO NOT ENTER.
+      “Come on,” Ross said to Julia as they scampered behind the barrier.
+She giggled with the excitement of it all. She handed him her camera and
+Ross looked through the viewfinder and began taking a rapid succession
+of photos. As his finger pressed the shutter, Julia slipped her yellow
+dress off her shoulders until it was in a crumpled pile on the grassy
+ledge. In a matter of seconds there was no dress at all, and then he
+dropped the camera on the floor and they had sex on the edge of the cliff.
+      They went home that evening with a different feeling between them.
+All Julia had wanted to hear was that he was done with his former life
+and ready to be with her, but he clearly had a different plan. That night,
+as they lay in bed together, Julia tried one last time to change his mind.
+      “Would you ever consider getting married?” Julia asked.
+      Ross laughed. “We haven’t seen each other in a long time. It’s been
+over a year.”
+      “So what? We were dating for a long time before that.”
+     “No, I’m not ready,” he said. “I still have things I need to do.”
+     She knew exactly what those things were, and she knew she
+couldn’t stop him from doing them. He would just keep eating, and
+eating, and eating.
+     Usually Ross would cuddle Julia. But tonight Ross turned around
+and stared pensively at the wall, and this time Julia cuddled him, holding
+him tight while she silently cried.
+     In the morning they woke up, she packed her things for the airport,
+and he helped her with her bags as they set off toward the train.
+     They stood there where they had greeted each other at the beginning
+of the weekend, and Ross kissed her as the cold fog swept by.
+     “I love you,” she said.
+     “I love you too.”
+     “Will you come to Austin and stay with me?”
+     “Maybe next month,” he replied.
+     They kissed again, and then they turned and walked in opposite
+directions, Julia scurrying toward the entrance to the train station. She
+started crying again as she looked back at Ross, who stood there for a
+moment, watching her. Eventually he smiled, slipped his hands in his
+pockets to shield them from the frigid air, then turned and began walking
+briskly up Diamond Street, back toward the Silk Road.
+Chapter 60
+THE PHONE CALL
+
+
+G        ary sat silently in his cubicle, growing increasingly frustrated as
+         he listened to the conversation going on around him. A
+conversation that took him back to that fateful morning exactly twelve
+years and one day earlier. The day the world changed.
+     He had been a student at Baruch College at the time, and he had
+seen the first responders charging toward the towers. Later that morning,
+as he walked home to Brooklyn across the bridge, the World Trade
+Center had crumbled behind him, leaving 2,606 people dead.
+     In the days after the attacks, as the reality of what had happened to
+New York City—to America—set in, Gary had started to learn some of
+the names and faces of those who perished. Each morning on his path to
+school he walked along Lexington Avenue past a building called the
+Armory, which was covered in flyers of the thousands of people who
+were now missing in the plume of dust. It quickly became clear that none
+of those people, whose pictures looked back at him helplessly, would
+ever go home to their loved ones.
+     As was true for all New Yorkers, the stories people told of that day
+could feel palpable to Gary. But nothing was as real as the conversation
+taking place in front of him right now, over a decade later—on
+September 10, 2013—between the two men on the task force who were
+now sitting next to him in adjacent cubicles. These two men, it appeared,
+had run toward the towers that fateful day and then spent weeks digging
+through the dust and debris for survivors, mostly finding death.
+     “You getting your medical tomorrow?” Gary overheard one of them,
+an NYPD detective, in the cubicle in front of him say to another from
+New York’s Clarkstown Police Department. As Gary listened, the two
+men talked briefly about their breathing issues and other ailments that
+still lingered twelve years later. They talked about other first responders
+they knew who had developed serious illnesses, some who had even
+died. As Gary overheard this, he grew increasingly irate as he thought
+about what terrorists had tried to do to America in 2001 and what he saw
+the Dread Pirate Roberts trying to do to America in 2013.
+      Gary had read all of DPR’s writings (three times) and had seen the
+Dread Pirate Roberts proclaiming to his legion of followers that the
+government’s time was “coming to an end”; that the state was the
+“enemy”; that people should have utter disdain for federal authorities,
+including everyone who sat in the room with Gary at that moment. The
+same men and women who had run toward the World Trade Center on
+September 11 and who tomorrow would have to go to the hospital for
+health checkups for their heroic efforts.
+      As these thoughts all piled up atop one another, Gary had had
+enough. He spun around in his chair, looked directly at another detective
+on the Silk Road task force, and with vexation in his voice proclaimed,
+“I think I’m right. You know? I think it’s him.”
+      “What are you talking about?”
+      “It’s him. Ross Ulbricht,” Gary said.
+      “You really think you’re going to find him from a Google search?”
+Gary’s coworker said.
+      Gary had suspected that Ross Ulbricht might be in some way
+involved with the Silk Road and had mentioned it to his coworkers
+months earlier, but the lead had gone nowhere. They couldn’t pursue a
+case against someone based on the mere fact that they had posted about
+the Silk Road on the Internet. But after Gary had seen the IP address
+from a café in San Francisco on the wall at the FBI office, the city where
+this Ross Ulbricht character apparently lived, he had become convinced
+that he was at least involved, if not actually the Dread Pirate Roberts.
+      “Yes!” Gary said, his hands animated, his voice growing louder.
+“I’m right. I’m telling you, I’m right.”
+      After a few minutes laying out the facts again, Gary stood up and
+announced that he was going to go back through the case again, starting
+from the beginning. Just as he had read every e-mail, blog post, news
+article, and forum posting three times, Gary was going to go back
+through his investigation three times, from start to finish. Maybe, he
+reasoned, he had missed something.
+     He wandered away from his cubicle and around the corner to a
+woman nearby who worked for the Department of Homeland Security. “I
+need you to run Ross Ulbricht’s name,” Gary told her as he sat down in
+an empty seat nearby, requesting the same background check he had
+done on Ross months earlier. Gary didn’t expect the woman would find
+anything new. He just wanted to see if some small detail had floated by
+unnoticed. A speck of DNA, a parking ticket, anything.
+     After a minute the records loaded onto her screen. The woman first
+reviewed Ross’s travel record, noting that he had gone to Dominica, a
+data point that Gary knew about and that he thought was suspect, as
+criminals often hid money in the Caribbean. She kept going through
+Ross’s file and then she stopped suddenly. “You know there’s a hit on
+this guy?” the woman said.
+     “What?” Gary asked, confused.
+     “Yeah, there’s a hit on this guy from a few weeks ago.”
+     Gary was in shock as he heard the word “hit.” He was simply trying
+to dot his i’s and cross his t’s three times over.
+     “You want me to read it?” the woman asked.
+     “Yes!”
+     She read aloud, explaining that Customs and Border Protection had
+“seized counterfeit identity documents” and a Dylan Critten from DHS
+had visited Ross Ulbricht at his house on Fifteenth Avenue in San
+Francisco. The file she read from noted that Ross’s roommates had said
+his name was Josh, not Ross, and that Josh paid for his room in cash. She
+paused, looking over at Gary for a moment, and said, “You want me to
+keep reading? Is this helpful?”
+     Gary’s brow furrowed. What he was hearing was surreal. “Yes!” he
+blurted out. “Keep reading! Keep reading!”
+     She turned back to her computer and continued. In addition to the
+Fifteenth Avenue address, it appeared that Ross had lived on Hickory
+Street in the center of San Francisco. And then she began reading the
+report Dylan had written, verbatim. “Ulbricht generally refused to
+answer any questions pertaining to the purchase of this or other
+counterfeit identity documents,” she read. And then, like some sort of
+practical joke, she read the following sentence: “However‚ Ulbricht
+volunteered that hypothetically anyone could go onto a Web site named
+‘Silk Road’ on ‘Tor’ and purchase any drugs or IDs.”
+      Gary’s heart began thudding in his ears. It didn’t add up. This was
+all too much for it to be a coincidence. Gary immediately charged toward
+his supervisor’s office and burst into the room, adrenaline coursing
+through his veins.
+      “It’s him!” Gary bellowed. “It’s him!”
+      The supervisor told him to calm down and then listened to Gary
+make the case for why it was Ross Ulbricht—a case that was now more
+convincing than before, yet the supervisor cautioned that there were still
+many details that didn’t make sense. Still, Gary was told to take a deep
+breath and to call the U.S. Attorney’s Office to explain.
+                                    •••
+
+When Serrin Turner answered the phone, he didn’t expect to hear an
+agitated IRS agent on the other end of the line. “Slow down,” he said as
+Gary jumped right into his tirade. “Which guy are you talking about?”
+      “The guy who I think has been running the site,” Gary said.
+      “What about him?”
+      Gary began a convoluted speech, laying out everything from the
+Google search results to the travel to Dominica—all of which he’d
+mentioned to Serrin a few weeks earlier while Gary had gone through a
+list of other potential suspects, but this time he added the details from the
+DHS report, noting the story of the fake IDs, the phony name “Josh,” and
+the mention of the Silk Road Web site.
+      Serrin wasn’t sold by the evidence Gary had just delivered, but he
+was intrigued. “And this guy lives in San Francisco?” Serrin asked.
+“What’s his address?”
+      As Gary read the address from the DHS report, Serrin began typing
+it into Google Maps. The map on his screen zoomed across the United
+States into the jagged protrusion of San Francisco, then down to Hickory
+Street, which sat almost in the middle of the seven-mile-square city. As
+Gary spoke in the background, Serrin clicked on the address on the map
+and then entered the only other piece of evidence that tied the Silk Road
+Web site to a person or place: Momi Toby’s café on Laguna Street in San
+Francisco.
+      “Holy shit!” Serrin blurted aloud. “It’s around the fucking corner
+from Momi Toby’s café, where we found the IP address.”
+      Gary leaned back in his chair as Serrin leaned forward in his.
+     To Serrin it made no sense that a kid with no programming
+background, whose Facebook photos were mostly moments of him
+camping, kite-boarding with suburban friends, and hugging his mother,
+was responsible for creating what authorities now believed was a
+multibillion-dollar drug empire. And what made even less sense was that
+this kid had ordered the cold-blooded murders of almost half a dozen
+people. Nope. It simply didn’t add up. But it also didn’t add up that this
+kid lived a block away from Momi Toby’s café, that he was the first
+person on the Internet who had ever written about the Silk Road, and that
+he had been caught buying nine fake IDs.
+     “I’m going to send out an e-mail to Jared and Tarbell,” Serrin said.
+“I want to get us all on a conference call.”
+                                   •••
+
+The office in the Dirksen Federal Building, where Jared sat, was
+completely sparse. There were no computers or books in the room, just a
+solid oak desk and a phone that Jared was now reaching for.
+     He looked at the e-mail he had received from Serrin a few minutes
+earlier and began dialing the number for the conference call. As the
+phone rang, Jared sat back in his chair, slouching exhaustedly as he
+blankly stared out the window at Chicago’s skyline.
+                                   •••
+
+Tarbell walked into his house in New York, greeted his wife, Sabrina,
+and the kids, and said he had to hop on a quick conference call. He
+walked into his bedroom and began his evening ritual, kicking off his
+dress shoes and suit and replacing them with a stained pair of Adidas
+shorts and a T-shirt. He then belly flopped onto the bed with a thud. He
+was so tired he could have closed his eyes at that moment and slept for a
+month. But instead he let out a deep, exhausted sigh and reached for the
+devices in his bag.
+     Like a casino dealer fanning out a deck of cards, Tarbell placed his
+laptop, iPad, and phone out in front of him. He then dialed the
+conference-call number from Serrin’s e-mail and stared blankly at his
+iPad, which lay in between the two other devices, displaying the map
+Serrin had sent out an hour earlier.
+                                   •••
+     “Gary.”
+     “Serrin.”
+     “Tarbell.”
+     “Jared.”
+     “We all here?”
+     “Yes.”
+     Serrin began speaking, giving Jared and Tarbell a recap of the
+conversation he had wrapped up with Gary a few minutes earlier. He
+then asked Gary to tell them what he had found.
+     Gary began talking with a sense of urgency in his voice. He
+explained about the Google search and how the very first reference to the
+Silk Road online originated in a forum post on the Shroomery Web site
+in late January 2011, from a person with the username Altoid.
+     Tarbell and Jared were somewhat nonchalant about the evidence
+Gary was presenting. Maybe Altoid was just an early user on the site.
+And coincidences were easy to find in a case this large. God knew there
+had been dozens of coincidences with other people. Agencies had
+ruminated over the leader of the Silk Road being the CEO of a Bitcoin
+exchange, a Google engineer, or even a professor at a U.S. university.
+Others had believed it was an inner-city drug dealer or possibly the
+Mexican cartels now working with programmers. And some had
+surmised that it was Russian hackers or Chinese cybercriminals. Yet here
+was Gary Alford, insinuating that the ruthless, deriding, and wealthy
+Dread Pirate Roberts was a twenty-nine-year-old kid from Austin, Texas,
+who had no programming background and who was living in a $1,200-a-
+month apartment in San Francisco.
+     Jared wasn’t sold. Tarbell wasn’t, either. And Serrin knew that if
+they weren’t, he certainly wasn’t. Jared, after all, had spent the most time
+with DPR, working for him for months undercover and chatting with him
+extensively online. Plus, Jared had an entire office full of fake IDs and
+people admitting they had gotten them from the Silk Road, and they
+certainly weren’t DPR.
+     But Gary continued to talk.
+     “And then I found a question posted on Stack Overflow, where a
+user by the name of Ross Ulbricht had asked about coding help with Tor.
+You know?” Gary said. “And then, a minute after he had posted the
+question on Stack Overflow, he went in and changed his username from
+Ross Ulbricht to Frosty, and then—”
+     “What did you say?” Tarbell interrupted, sitting up in his bed.
+     Gary was caught off guard by the question but answered anyway.
+“Stack Overflow. It’s a site where you can post programming questions
+—”
+     “No, not that,” Tarbell said, his tone coming across as aggressive.
+“What did you say after that?”
+     Gary explained that Ross Ulbricht had signed up for an account on
+Stack Overflow with his real e-mail as his username, but a minute after
+asking a question on the site, he had changed the username to Frosty.
+     Jared and Serrin listened silently, unsure of what this all meant.
+     “Frosty?” Tarbell said, now sounding amped. “Are you sure?” He
+then impatiently spelled out each letter: “F-R-O-S-T-Y—as in ‘frosty’?”
+     “Yes! Frosty!” Gary replied, growing annoyed that Tarbell was
+being so rude. “And he later changed his e-mail address to
+frosty@frosty.com. What’s the deal? Why do you keep asking that?”
+     “Because,” Chris said, taking a deep breath, “when we got the server
+from Iceland”—he took another breath—“we saw that the server and the
+computer that belonged to the Dread Pirate Roberts were both called
+‘Frosty.’”
+     The phone line was dead silent, just a hush of air as the four men sat
+contemplating what they had all just heard.
+     Finally the speechlessness broke. “Well,” Serrin said. “That’s
+interesting.”
+     As this settled in, Jared looked up “Ross Ulbricht” online, and came
+across his YouTube page, where, amid a dozen videos about
+libertarianism, was the title that Ross had given his YouTube account:
+“OhYeaRoss.” There it was, the word that DPR used all the time in his
+chats with Cirrus: “yea.”
+     No h at the end, just “yea.”
+Chapter 61
+THE GOOD-BYE PARTY
+
+
+T       he beach was eerily dark and quiet as the white pickup truck
+        pulled into the parking lot. Specks of yellow from the streetlights
+hung in the air, trying desperately to bleed through the San Francisco
+fog. Waves crashed rhythmically into the sand. As Ross stepped out of
+the truck, he pulled his thick black jacket tight to stay warm. The air was
+salty and wet.
+     He looked out at the dark horizon, and while there wasn’t much to
+see, it was the beach, and it was beautiful.
+     If only time could have stood still in that instant, these next few
+hours could have lasted forever. But that wasn’t possible. The laws of
+time, like gravity, are nonnegotiable. And time for Ross was running out.
+     But still, the San Francisco night was willing to offer up something
+special for Ross as a last hurrah. A night of revelry. Out of the darkness
+behind him, a friend yelled, “Let’s build a bonfire!”
+     They began unloading the pickup truck, which Ross had helped fill
+two beds high with dead logs and scraps of wood, all scavenged from
+Glen Canyon Park, a few blocks from Ross’s home.
+     His new roommate, Alex, was there. René and Selena too. Other
+friends were in town from Austin, a dozen people in all. The fire was lit
+and soon began to roar. Champagne was popped open. Beers too. A joint
+was passed around. Ross grabbed his djembe drum, his hands slapping
+the goblet-shaped leather as loud thuds hit the air.
+     The sounds were reminiscent of his days in college when he had
+joined the NOMMO group at Penn State. If it hadn’t been for that drum
+circle, he might never have met Julia in a nondescript basement at
+school. If it hadn’t been for the libertarian club he had joined, he might
+never have become who he was today.
+     He had sailed a million miles since then and helped a million people
+along the way. The Ross of back then had been an idealistic lost soul;
+this Ross had changed the world. The other Ross had been worth a few
+hundred dollars; this one was valued at a few hundred million. That guy
+had read the works of influential libertarians like Rothbard, Mises, and
+Block; and yet now Ross Ulbricht was a ghostwriter for the most
+influential libertarian of them all: the Dread Pirate Roberts.
+     Or maybe it was Ross alone penning those words. In many respects
+the two of them were now indistinguishable. Sweet Ross was still in
+there somewhere. He had recently seen a piece of trash caught in a tree
+in the park and had climbed the branches, higher and higher, to rid the
+park of the dangerous plastic bag. But his kindness had come with
+consequences. “I have poison oak rash from head to toe,” he had e-
+mailed Julia a few days later. “I wish you were here to comfort me :(.”
+     Still, the ointment that could fix the pain would come soon enough,
+when Ross would be able to see Julia again. He had booked a flight to
+Austin, planning to leave in a couple of weeks. He was done with San
+Francisco. What choice did he have? The city knew too much. He would
+go to Austin first, find another hiding place. Probably somewhere far, far
+away, where he could see his vision through. Maybe it would all be a
+new beginning.
+     The site was making more money than he knew what to do with. He
+had tens of millions of dollars on thumb drives scattered around his
+apartment. The problems, though abounding, had simply become daily
+work obstacles for Ross. When he wrote in his diary that he had loaned a
+dealer half a million dollars, or had Variety Jones deploy one of his
+soldiers to deal with another problem, or paid hackers or informants
+$100,000 apiece, it was just a day in the office for Ross. Murders,
+extortion, reprisals, and attacks had all just become the job. Sure, it was
+stressful at times, but in Ross’s alternate universe he was king.
+     On the beach, as the fire roared, a massive fireworks display began
+exploding in the distance like a magical, colorful rain. Boom! Boom!
+Boom! The thuds of the drum mixed with the sound of fireworks bursting
+overhead, their burning embers sprinkling into the ocean.
+     At around midnight two new visitors joined the group, though not
+the kind that Ross wanted to see: two San Francisco police officers
+walked up, inquiring into what was going on. But they weren’t here for
+him. They politely said it was time to put out the fire; the beach was
+closing. One minute red sparks shot violently into the sky, the next sand
+was being kicked over the embers as darkness returned to the beach.
+     The troupe of friends gathered their things and walked back toward
+the parking lot, in the direction of the white pickup truck.
+     The party, it seemed, was over.
+     As Ross slipped his black jacket back on and looked out into the
+darkness, he had no idea that a team of undercover FBI agents were
+looking back at him, and that for the past two weeks they had been
+watching his every move.
+PART V
+Chapter 62
+THE PINK SUNSET
+
+
+P     ink.
+            That’s what it was. Vast and pink and endless.
+     A magnificently surreal pink sunset that covered San Francisco from
+above. Jared couldn’t take his eyes off it. He gazed down from the
+window of the plane, and for a moment he was reminded of just how
+insignificant we can all feel sometimes, plodding through our lives,
+working our menial jobs, and thinking we don’t really matter—and yet
+from a different viewpoint we get to see that we all do.
+     As the plane banked to the left, preparing to land, Jared pulled out
+his smartphone and snapped a picture to preserve the moment. A
+memory to capture the pink sky before he, Jared Der-Yeghiayan, helped
+capture the Dread Pirate Roberts. That was, if they were actually able to
+catch him. According to Tarbell, there was a problem, and Jared had to
+get to the hotel as soon as possible to discuss the issue with the FBI team
+on the ground.
+     At almost the second the United Airlines flight’s wheels screeched
+onto the tarmac of the airport, Jared reached for his laptop and a Wi-Fi
+hub and logged on to the Silk Road. He hadn’t wanted to take a chance
+that DPR would try to contact Cirrus while he was in the sky, so Jared
+had an HSI agent in Chicago pretending to be Jared, who was in turn
+pretending to be a woman from Texas, while Jared flew into San
+Francisco. It was complicated, but when he landed, he saw that the
+handoff had, thankfully, gone unnoticed.
+     The undercover account had proved more useful than Jared could
+ever have imagined to ensure that Ross Ulbricht really was DPR. It was
+one thing to have a suspect; it was something entirely different to gather
+enough evidence to convict him.
+     Shortly after the phone call among Gary, Tarbell, Jared, and Serrin,
+the FBI had assigned a team of undercover agents to trail Ross. For two
+weeks they followed Ross as he went for a walk in the park, peered over
+his shoulder as he was on a date with a girl at a restaurant in the Mission,
+or while he was out for a drink with his friends. But it was when he
+wasn’t doing those things that Jared’s account had become invaluable.
+     Whenever Jared saw the Dread Pirate Roberts log on to the Silk
+Road, he would let the undercover FBI team on the ground know, and
+they would confirm that at that very moment, Ross had opened his laptop
+too. Then, when DPR logged off the site, the undercovers would confirm
+that Ross had closed his laptop. So ensuring Jared was online all the time
+was imperative to the investigation.
+     He got off the plane at SFO, his laptop in one hand, his bags in the
+other, and he set off to the hotel, utterly exhausted. He hadn’t slept more
+than a couple of hours at a time since the phone call three weeks earlier,
+and there was no sign that was going to let up anytime soon.
+     Jared checked into his room at the hotel and made plans with Tarbell
+to meet at the steak restaurant in the lobby to go over the logistics of the
+coming days. Tarbell introduced Jared to a large ex-marine called
+Brophy, who was a “badass” special agent with the New York FBI and
+had come out to San Francisco to assist with the actual arrest. Thom, the
+computer scientist from the New York office, whom Jared had met
+before in New York City, was there too. Thom had one job, which was to
+keep Ross’s computer powered on and logged in if they captured him
+with his hands on the keyboard. But there was a problem with that part
+of the operation. As they ordered beers, Tarbell explained that the local
+FBI team in San Francisco was going to be responsible for the arrest, as
+this was in their jurisdiction (this was standard FBI procedure) and that
+the local agents wanted to go into Ross Ulbricht’s house with a SWAT
+team.
+     “Oh, fuck.”
+     “Yeah.”
+     Tarbell had made this mistake before during his LulzSec bust, and
+he knew that they could arrest Ross Ulbricht ten thousand times over, but
+unless they caught him with his hands on his laptop, they might not be
+able to prove that they had captured the Dread Pirate Roberts. All it
+would take was a glimpse of a Fed or the sound of a footstep, and Ross
+could touch his keyboard, encrypting the evidence on it. Sure, they could
+tie him to the site with the log-ins from Momi Toby’s café and the
+surveillance the Feds and Jared were building together. But a good
+lawyer could say that was all coincidence.
+     “What are we going to do?” Jared asked.
+     “I’m going down to the local FBI office tomorrow to try to talk them
+out of going in with SWAT,” Tarbell replied.
+     “You think it’ll work?”
+     “It has to.”
+     But Tarbell knew it would be a tough sell. As the FBI briefing
+reports noted, the Dread Pirate Roberts was dangerous. From what
+Tarbell and his crew had pulled from the servers, it appeared that DPR
+had had people murdered—several people—and that he had ties to the
+Hells Angels and other hit men. For all they knew, DPR was going to go
+down with a fight. Maybe a fight to the death. And the higher-ups at the
+Bureau weren’t going to risk losing a single FBI agent if that proved to
+be true. To top it off, the director of the FBI had briefed the White House
+about the sting, which meant the president of the United States would
+know if the operation was a success.
+     Brophy, the gruff agent, interrupted. “I should’ve grabbed him
+today.”
+     “Whaddaya mean?” Jared asked.
+     Earlier that day, Brophy explained, the undercover team had tracked
+Ross to a nearby coffee shop, where he sat on his computer for a couple
+of hours. Brophy walked into the café and sat right next to him, and
+while Brophy was big enough that he could have taken him right there
+and then, there was a chance that Ross wasn’t logged in to the Silk Road,
+and they would have captured him simply checking his e-mail. If Jared
+had not been on that plane, they might have been able to check if DPR
+was logged in to the site and arrested him if he was, but they couldn’t
+take that chance, so Brophy let him go.
+     “No shit?!”
+     “Yep.”
+     “Well,” Jared sighed as he observed his laptop, “he’s logged in
+now.” He then asked, “So what are we going to do?”
+     “I’m not sure. Let’s see what the ASAC says tomorrow,” Tarbell
+said, referring to the local assistant special agent in charge. Tarbell
+swallowed a gulp of his beer the way someone downs a shucked oyster,
+and as he did, he was reminded of something he had forgotten to share
+with Jared. “You wouldn’t believe who fucking called me before I flew
+out!”
+     “Who?” Jared queried as he took a bite of his burger.
+     “Carl Force! And he was being adamant that he wanted to see the
+server; he was almost defiant about it, acting like a real dick. I told him if
+he wanted to see it he had to go through my ASAC.”
+     “The Baltimore guys are so fucking unprofessional,” Jared said as
+he shook his head. “I swear something’s up with Carl; something doesn’t
+feel right.”
+     The agents spent the next forty-five minutes telling stories about just
+how unprofessional Carl and the team in Baltimore had acted toward
+them during the investigation, with Brophy and Thom listening in shock.
+Though none of them had any idea yet just how unprofessional.
+     “I have to get to work for DPR,” Jared said as he stood up to leave
+the bar, knowing full well that he had a long night ahead of him. Tarbell
+had his own work cut out for him. The next day he would have to head
+down to the local FBI office and somehow try to persuade them not to go
+into Ross Ulbricht’s house with a SWAT team.
+Chapter 63
+CARLA SOPHIA
+
+
+C       arl read the e-mail from the group supervisor on the Baltimore
+        task force.
+     “Baltimore is to stand down on all SR activity for 1 week pending
+outcome of FBI NY takedown(s) next week,” the message said. It was
+soon followed by more severe instructions. “For right now, the important
+thing is that we not do anything that could in any way possible interfere
+with the arrest of DPR and the collection of evidence in the course of
+that arrest and search. Therefore, please stand down on all investigative
+activities, including logging onto Silk Road, it’s forums, or any UC
+communications.”
+     This is bad. So very, very bad.
+     Rumors had already traveled from New York via Washington, DC,
+to Carl’s small desk in his mauve-colored cubicle in Baltimore that the
+FBI and some other agents might have found the Dread Pirate Roberts.
+Now this confirmed it. It was the worst news Carl could ever imagine
+hearing. This was a problem not just for DPR but also for Carl and his
+secret online identities who were feeding information to the man he was
+supposed to be hunting.
+     Until now Carl’s plan had been working seamlessly. He would chat
+by day as Nob, and the conversations would be saved and logged in to a
+DEA investigation report. Then he would send those very thorough and
+detailed reports to Nick and the other agents on the Marco Polo task
+force.
+     A job well done. Good work, Carl!
+     Yet as dusk turned to dark, Carl would log on to his computer as
+Kevin, the government agent, and, for a fee, surreptitiously send Dread
+messages that were not recorded and put into a report.
+     When the two lines crossed, and the Dread Pirate Roberts (unaware
+of what was going on at the other end of the connection) discussed
+payments for information, Carl would scold Dread, reminding him to
+“Use PGP!” the highly secure messaging platform. In the few instances
+that DPR slipped up, Carl would pretend that there had been a technical
+glitch in his daily report. “AGENT’S NOTE: SA Force was unable to
+make several video recordings of the above messages due to problems
+with the SR site.”
+     It had all worked perfectly, until the lies started to pile up atop one
+another and Carl started to mix up who he was supposed to be and when
+he was supposed to be them. Rather than slow down, or even stop
+crossing the line, Carl decided to move that line even further away and
+he started creating more fake accounts and machinations to take more
+money.
+     Before the e-mail came in telling him to stand down, Carl decided to
+create another fictitious online persona, one that wasn’t Nob, the drug
+smuggler, or Kevin, the dirty DOJ employee, but a new character called
+French Maid. Under this new guise, Carl sent DPR another message,
+offering to sell more information about the investigation into the site. “I
+have received important information that you need to know asap. Please
+provide me with your public key for PGP.” This was the point where
+Carl’s lies were too complicated to track, and everything he was saying
+became jumbled in his own mind. As a result, Carl was about to make an
+irreversible mistake.
+     In a message to DPR, while pretending to be French Maid, he
+accidentally signed the message with his own name, Carl.
+     A short while later, when Carl realized what he had done, he quickly
+followed up with another message to Dread. “Whoops! I am sorry about
+that. My name is Carla Sophia and I have many boyfriends and
+girlfriends on the market place. DPR will want to hear what I have to say
+;) xoxoxo.”
+     Luckily for Carl, the Dread Pirate Roberts could care less who Carl
+or Carla was; Dread just wanted the information that was for sale and
+gladly handed more than $100,000 to French Maid for more information
+that could help him keep the Feds at bay.
+     Carl thought he’d gotten away with his exploits, but in mid-
+September 2013 he heard that the Feds had fingered DPR. This was
+followed by the e-mail from his bosses to stand down. Carl was in a
+panic. If the FBI got Dread on his computer, then there might be more
+records of the conversations between the mendacious DEA agent and the
+Dread Pirate Roberts.
+     As Nob, he messaged DPR and told him: “My informant (Kevin) is
+certain that you are going to be identified and caught. You are like one of
+my family. but I have to tell you that I have had several people killed
+who were sent to jail. it is very easy and cheap,” Carl said, and then
+concluded the threat implied in that previous message. “I trust that you
+have destroyed all messages, chats, etc between us.”
+     But what if Dread didn’t delete the messages? After thinking all of
+this through, Carl knew that the only way to find out what the FBI knew,
+or would know if they captured Dread, was to see the servers that the
+Feds had apparently found. So he came up with another idea—another
+lie—and he called Chris Tarbell from the FBI, whom he had never
+spoken to before.
+     “Hi, this is Special Agent Carl Force from the DEA in Baltimore,”
+he barked at Tarbell. “When can I come up and look at the server?”
+     “Who is this?” Tarbell replied.
+     “Special Agent Carl Force from the— Look, you know, I really need
+to see that server.”
+     Tarbell was immediately combative in his response to Carl. “Did
+you get approval from the ASAC?”
+     “Yes, yes, yes, I did,” Carl stuttered, obviously not telling the truth,
+“When can I come up? What day is best for you?”
+     “There’s no time. If you want to see it, then you’ll have to go
+through ASAC.” And then Tarbell abruptly hung up.
+     After this interaction Carl was out of ideas. All he could hope was
+that DPR had done what Nob had requested and wiped the messages
+from his computer. Or maybe they would both be lucky and the Dread
+Pirate Roberts would get away, taking all of Carl’s secrets with him.
+Chapter 64
+FeLiNa
+
+
+T       he last day of Ross’s life as a free man began just like any other.
+        He woke up in his Monterey Boulevard apartment and slipped on
+his blue jeans and long-sleeved red T-shirt. Then he got to work on the
+Silk Road, unaware that by 3:16 p.m. that day, he would be sitting in the
+back of a police car in handcuffs.
+     He had been blue for the past few days, as things had not been going
+his way. First one of his government informants, who went by the
+moniker “French Maid,” told him that the Feds had a new name to add to
+the list of people who could potentially be the Dread Pirate Roberts, and
+French Maid (who had said her real name was Carla Sophia) would
+happily share the name in exchange for $100,000. So DPR had paid and
+was still waiting for a response. Then another employee, to whom he had
+loaned $500,000, had disappeared. To top it all off, his poison oak rash
+hadn’t gone away.
+     But there were things to be grateful for.
+     Ross was soon going to Austin, where he would see Julia. She had
+told him in an e-mail she would pick him up from the airport, and he
+could stay with her. Just like old times. They had been having romantic
+Skype sessions a lot too and sending long, dirty e-mails back and forth
+about what they would do to each other in person. Ross had also had an
+epiphany over the weekend. After the bonfire and the fireworks on
+Ocean Beach, he had written in his diary (alongside his travails on the
+Silk Road and an explanation for how he got the poison oak rash) that he
+needed to “eat well, get good sleep, and meditate so I can stay positive.”
+12:15 p.m.
+
+The houses along Monterey Boulevard were mostly two- and three-story
+wood frames. They were painted all different colors, some white, others
+blue or green. The apartment where Ross Ulbricht now lived was in a
+three-story beige building in the middle of the block. Every once in a
+while a large Suburban SUV with dark tinted windows would drive by.
+The SUV would make a right down Baden Street, then another right and
+another, until it found itself back in front of the beige building on
+Monterey Boulevard.
+     Even if anyone had noticed the SUV as it swirled around the blocks
+that morning, no one would have guessed what was inside the vehicle.
+
+
+2:42 p.m.
+
+Tarbell paced in front of a coffee shop on Diamond Street, staring down
+at his phone, trying desperately to figure out what to do. He had gone to
+the local FBI offices and made his case that they shouldn’t use a SWAT
+team, but the supervisor in charge of the local Bureau had issued a flat-
+out “no.” The supervisor said he wasn’t going to risk losing an agent
+over an open laptop. Clearly he didn’t know how important that
+computer was. Tarbell called everyone he knew in government, trying to
+persuade them not to go into Ross’s house with a battering ram and guns
+drawn, but all he could get out of the local FBI office was an agreement
+to delay the SWAT team raid by one day.
+     Jared, Thom, and Brophy stood in front of the café near Ross’s
+house, listening to Tarbell explain this, unsure what they were going to
+do. They knew that Ross was at home on his laptop because the FBI had
+an undercover SUV circling his block and monitoring his Wi-Fi traffic.
+The system they were using would check the signal strength of the Wi-Fi
+on his computer and then, by triangulating that data from three different
+points they had captured as they drove around the block, they were able
+to figure out Ross’s exact location, which at this very moment was his
+bedroom, on the third floor of his Monterey Boulevard apartment.
+     As the agents stood outside the café discussing their conundrum,
+Jared looked at his computer to check his battery level, now in the red
+and quickly falling past 18 percent. In that moment he noticed that the
+icon next to the Dread Pirate Roberts vanished from the chat window.
+“DPR just logged off,” Jared said. “I’m going to go into Bello Coffee
+and charge my shit and get a coffee.”
+     Thom followed him, leaving Brophy and Tarbell outside.
+     The coffee shop was bustling and every seat was occupied by a
+laptop-toting patron. A few moms sipped tea with a hand on their
+strollers, and others stared at their phones. Jared found a single free
+power outlet along the wall, plugged in his computer, and ordered a
+coffee.
+     After two years of slogging up a mountain of shit, they were so
+close to DPR they could practically hear him breathing, and yet they had

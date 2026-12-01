@@ -14,7 +14,7 @@ Khi đọc một câu trong kịch bản, **tuyệt đối không vẽ lại cá
 | **Dài dòng / Phức tạp / Quá tải**<br>*(vd: Câu lệnh dài cả trang, mega-prompt 1000 từ)* | Vẽ một khối văn bản dài chữ nhỏ li ti | **Trục in / Thước cuộn / Đồng hồ đo áp suất (Industrial Roll / Caliper / Gauge)** | Trục lăn cơ học quay tròn tuôn cuộn giấy dài bất tận trồi từ dưới lên; thước kỹ thuật số bên cạnh có kim trượt leo thang theo mét; giấy có độ rung phấp phới (`flutter`). |
 | **Thủ công / Lặp đi lặp lại / Nỗi đau**<br>*(vd: Copy-paste hàng ngày, sửa đi sửa lại)* | Viết chữ "Nỗi đau lặp lại" kèm icon mặt buồn | **Cần gắp cơ khí / Thao tác chuột vector / Bút chì cơ học tracking thời gian thực** | Tay gắp / con trỏ chuột gắp file thả vào ô nhập liệu (`dropRecoil`), bút chì nghiêng 38° di chuyển sub-pixel bám sát ngòi mực đang tuôn ra kèm độ rung nhẹ của tay viết (`writingJitter`). |
 | **Đóng gói / Chuẩn hóa / Biến thành Skill**<br>*(vd: Gói tri thức vào skill, module hóa)* | Vẽ 3 ô card con nằm trong 1 card to | **Lõi Vi Mạch / Băng từ / Hộp Cartridge Tri Thức (Knowledge Core Assembly)** | Các khối linh kiện đặc thù (Quy trình, Bài mẫu, Tiêu chí) bay từ các hướng ráp khớp vào thân mạch chính (`magneticSnap`), phát xung sáng lan tỏa (`shockwave`), ray khóa dập chốt kim loại dứt khoát. |
-| **Đầu vào tối giản -> Đầu ra tự động**<br>*(vd: Chỉ cần 1 dòng lệnh ra bài viết hoàn chỉnh)* | Vẽ mũi tên trỏ từ ô A sang ô B | **Băng chuyền cơ khí / Phễu nén chiết xuất / Dập khuôn ấn phẩm (Factory Conveyor)** | 2 viên nang nguyên liệu thô rơi vào buồng xử lý -> Lõi Skill xoay kích hoạt nén thủy lực -> Băng chuyền đẩy ấn phẩm ra ngoài, con dấu sáp đóng mạnh xuống dập nổi dòng chữ đỏ `100% CHUẨN GU`. |
+| **Đầu vào tối giản -> Đầu ra tự động**<br>*(vd: Chỉ cần 1 dòng lệnh ra bài viết hoàn chỉnh)* | Vẽ mũi tên trỏ từ ô A sang ô B | **Băng chuyền cơ khí / Phễu nén chiết xuất / Dập khuôn ấn phẩm (Factory Conveyor)** | 2 viên nang nguyên liệu thô rơi vào buồng xử lý -> Lõi Skill xoay kích hoạt nén thủy lực -> Băng chuyền đẩy ấn phẩm ra ngoài, con dấu đóng dứt khoát nhãn `HOÀN TẤT` (màu nhấn duy nhất). |
 | **Định hướng vs Thực thi / Prompt vs Skill**<br>*(vd: Prompt chỉ là vô lăng, Skill là động cơ)* | Vẽ biểu đồ so sánh 2 cột văn bản | **Bánh lái tàu bằng đồng & Cụm bánh răng cơ khí liên động** | Bánh lái xoay góc $\theta$ truyền động lực qua dây curoa/xung lực sang cụm bánh răng ăn khớp quay ngược chiều $-\theta \times \text{ratio}$, truyền cơ năng làm sáng bóng đèn công suất. |
 | **Kêu gọi hành động (CTA) / Bắt đầu ngay**<br>*(vd: Hãy tạo skill đầu tiên hôm nay)* | Nút bấm "Click here" phẳng lì | **Cầu dao công nghiệp / Nút bấm hạt nhân / Bàn đạp khởi động** | Cần gạt kim loại dập mạnh xuống điểm đáy (`spring: heavy`), đèn báo chuyển từ đỏ sang xanh lục rực rỡ, phát sóng xung kích rung chấn toàn màn hình và bật tung huy hiệu vàng. |
 
@@ -29,10 +29,11 @@ Trong khung hình dọc **1080 × 1920 (9:16)** có người nói chia màn hìn
            │ LỀ TRÊN AN TOÀN (Top Buffer)                 │ y: 0 - 160px
            ├──────────────────────────────────────────────┤
            │ TẦNG 1: MOTION GRAPHIC HERO (35% Canvas)     │ y: 160 - 750px
-           │ - Eyebrow Header: y = 200px                  │
-           │ - Fraunces Headline: y = 260 - 340px         │
-           │ - Hero Graphic Stage: y = 360 - 720px        │
-           │   (Chiều rộng: 800-880px, Chiều cao: 420px)  │
+           │ - (Tùy chọn) Nhãn tối giản: 1-3 từ định danh  │ y = 200 - 240px
+           │ - Hero Graphic Stage: y = 260 - 720px        │
+           │   (Chiều rộng: 800-880px, Chiều cao: 460px)  │
+           │   (LƯU Ý ANTI-SLOP: Tuyệt đối không thêm     │
+           │    Headline lặp lại phụ đề ở dưới!)          │
            │   (Kết thúc TUYỆT ĐỐI trước y = 750px)       │
            ├──────────────────────────────────────────────┤
            │ KHOẢNG ĐỆM TRÊN PHỤ ĐỀ (200px)               │ y: 750 - 920px

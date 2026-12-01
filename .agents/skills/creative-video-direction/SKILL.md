@@ -35,32 +35,31 @@ uncovered speaker beats remain intentional parts of the rhythm.
 
 ---
 
-## 0. The Anti-Pattern Manifesto: 5 Lỗi Chí Mạng Cần Tuyệt Đối Tránh
+## 0. The Anti-Pattern Manifesto: 6 Lỗi "AI Slop" Cần Triệt Tiêu Tuyệt Đối
+*(Kế thừa từ Taste-Skill 2.5 và Triết lý Impeccable Design)*
 
-Khi lên ý tưởng và thiết kế motion graphic, trợ lý AI thường mắc 5 lỗi lớn khiến video trông nghiệp dư, nhàm chán hoặc giống "slide bài giảng Powerpoint":
+Khi lên ý tưởng và thiết kế motion graphic, trợ lý AI thường mắc 6 lỗi chí mạng tạo ra "AI Slop" khiến video trông rẻ tiền, lòe loẹt hoặc giống slide bài giảng:
 
-### Lỗi 1: Thiết Kế Xấu, Thô Thiển & Tỷ Lệ Lệch Lạc (Ugly & Disproportional Layout)
-- **Biểu hiện**: Card quá nhỏ lọt thỏm giữa khoảng trống bao la, hoặc phóng quá to chèn sát mép màn hình; viền nét dày cộp thô kệch; màu sắc lòe loẹt không theo bảng màu chủ đạo; icon bị bóp méo tỷ lệ.
-- **Quy chuẩn sửa lỗi**:
+### Lỗi 1: Thiết Kế Xấu, Thô Thiển & Màu Mè Cầu Vồng (Rainbow Slop & Disproportional Layout)
+- **Biểu hiện**: Card quá nhỏ hoặc quá to; màu sắc lòe loẹt (xanh, đỏ, vàng, tím tranh chấp nhau); viền quá dày; glow neon phát sáng mù mịt.
+- **Quy chuẩn sửa lỗi (Taste-Skill Restraint)**:
+  - **Quy tắc 2-3 màu**: 1 màu nền trung tính (`#FAF8F5` hoặc `#0F172A`), 1 màu mực carbon (`#1A1816` hoặc `#F8FAFC`), và **tối đa 1 màu nhấn accent duy nhất** (`#C6532A` cam đất hoặc `#0071E3` xanh Apple).
   - Tỷ lệ stage chuẩn: Đồ họa chính chiếm 75%–85% chiều rộng active canvas (780–880px trên khung 1080px).
-  - Giữ khoảng thở an toàn: Tối thiểu 80px lề hai bên, 140px lề phải (tránh icon TikTok), và lề dưới an toàn cách caption tối thiểu 120px.
-  - Tinh tế trong đường nét: Viền nét chỉ 1.5–2.5px, bo góc tự nhiên (radius 18–26px), bóng đổ 2 lớp khuếch tán mềm (`0 24px 50px rgba(0,0,0,0.12)`).
+  - Giữ khoảng thở an toàn: Tối thiểu 80px lề hai bên, 140px lề phải (tránh nút TikTok), và cách caption tối thiểu 120px. Viền chỉ 1–1.5px tinh tế, bóng đổ 2 tầng mềm mại.
 
-### Lỗi 2: Quá Nhiều Chữ – Bệnh Nhồi Nhét Văn Bản (Slide Presentation Syndrome)
-- **Biểu hiện**: Bê nguyên câu thoại, đoạn văn dài, hoặc danh sách checklist 3–4 dòng chữ vào card.
-- **Quy chuẩn sửa lỗi**:
-  - **Motion Graphics là nghệ thuật biểu đạt bằng hình ảnh và cơ chế chuyển động, KHÔNG PHẢI để đọc chữ**. Người xem đã có giọng nói (voiceover) và phụ đề (caption).
-  - **Luật 1–3 từ định danh**: Nhãn chữ trong đồ họa chỉ được phép chứa **tối đa 1 đến 3 từ** (ví dụ: `QUY TRÌNH`, `BÀI MẪU`, `TÀI LIỆU`, `CHỦ ĐỀ`, `Ý THÔ`, `PROMPT`, `SKILL`).
-  - Mọi văn bản dài phải được chuyển hóa thành:
-    - Các thanh guide rules / vạch mực biểu trưng (`<div style={{ height: 12, width: '80%', backgroundColor: '#333' }} />`).
-    - Icon Font Awesome trực quan đồng bộ màu cam đất (`COLORS.accent`).
-    - Huy hiệu, con dấu, hoặc token tối giản.
+### Lỗi 2: Nhồi Nhét Chữ & Trùng Lặp Phụ Đề (Text Slop & The Verbose Trap)
+- **Biểu hiện**: Bê nguyên câu thoại vào graphic; đẻ ra bộ 3 lặp từ vô nghĩa: **Eyebrow + Headline + Subtitle + Caption** cùng đọc lại một câu.
+- **Quy chuẩn sửa lỗi (Luật 1–3 Từ Định Danh)**:
+  - Phụ đề karaoke đã hiển thị lời nói. Graphic **KHÔNG ĐƯỢC PHÉP** lặp lại nguyên câu đó.
+  - Bỏ hoàn toàn các Eyebrow Header và Subtitle không cần thiết. Nhãn trong đồ họa chỉ được phép chứa **tối đa 1–3 từ khóa kỹ thuật** (ví dụ: `QUY TRÌNH`, `DỮ LIỆU THÔ`, `CART RIDGE`).
+  - Mọi văn bản dài phải trừu tượng hóa thành các thanh guide rules / vạch mực hoặc icon trực quan.
 
-### Lỗi 3: Không Tối Giản – Tham Lam Chi Tiết Rác (Over-Decorating Clutter)
-- **Biểu hiện**: Nhồi nhét tem dán giả tạo ("BÍ TRUYỀN", "HOT", "PROMPT VIP"), card lồng card 3-4 tầng, các đường kẻ trang trí vô nghĩa không có công năng thị giác.
-- **Quy chuẩn sửa lỗi**:
-  - Áp dụng nguyên tắc "Trừ dần đến cốt lõi" (Subtractive Design): Nếu một chi tiết không trực tiếp giải thích cơ chế câu chuyện và không tham gia vào chuyển động vật lý, **XÓA BỎ NGAY LẬP TỨC**.
-  - Ví dụ: Một tờ giấy chỉ cần nền trắng, kẹp bướm và các dòng mực viết ra. Một khung chat chỉ cần ô nhập liệu, thumbnail file và nút gửi. Càng tinh gọn, video càng sang trọng và dễ hiểu trong 1 giây.
+### Lỗi 3: Rác Thị Giác, Tem Nhãn Giả Tạo & Emoji Slop (Emoji & Decorative Clutter)
+- **Biểu hiện**: Nhồi nhét emoji (🔥, 🚀, 💡, ⏱️, 🔴) làm bullet hoặc sticker; tem nhãn giả tạo (`HOT`, `PROMPT VIP`, `BÍ TRUYỀN`); tự bịa số liệu (`+3h/ngày`, `99%`).
+- **Quy chuẩn sửa lỗi (Subtractive Design & Ban Emoji)**:
+  - **CẤM 100% EMOJI:** Tuyệt đối không dùng emoji trong code đồ họa. Dùng icon chuẩn từ Font Awesome (`<FaIcon icon="..." />`) hoặc logo vector chính thức.
+  - **Cấm tự bịa số liệu:** Không tự sáng chế số liệu giật gân nếu kịch bản không nhắc tới.
+  - **Trừ dần đến cốt lõi (Subtractive Design):** Nếu một chi tiết không trực tiếp giải thích cơ chế câu chuyện và không tham gia vào chuyển động vật lý, **XÓA BỎ NGAY LẬP TỨC**.
 
 ### Lỗi 4: Lạm Dụng Component – Lười Biếng Lặp Lại Template (Template Laziness)
 - **Biểu hiện**: Scene 1 dùng card bo góc, Scene 2 lại dùng card bo góc, Scene 3 lại 3 cột card... Khán giả sẽ cảm thấy lặp đi lặp lại như xem slide trình chiếu.
@@ -73,6 +72,18 @@ Khi lên ý tưởng và thiết kế motion graphic, trợ lý AI thường m�
     - Scene D: Khung cắm module với thanh ray thủy lực dập khóa.
     - Scene E: Bàn mixer âm thanh với núm xoay, fader trượt, công tắc gạt.
     - Scene F: Phễu nén khí dập dứt khoát 2 nguyên liệu thành thành phẩm.
+
+### Lỗi 5: Lò Xo Hề Hước & Phần Tử Bồng Bềnh Vô Tận (Clown Jitter & Sluggish Motion)
+- **Biểu hiện**: Lò xo nhún nhảy tưng bừng như đồ chơi (`damping` thấp, rung lắc kéo dài); tất cả phần tử cùng bồng bềnh lơ lửng gây rối mắt.
+- **Quy chuẩn sửa lỗi (Apple Motion Physics)**:
+  - Lò xo giảm xóc cao (*Critically Damped*): `damping: 20-24`, `mass: 0.8-1.0`, `stiffness: 140-180`, dừng dứt khoát tại đích.
+  - Đường cong dứt khoát: `appleEaseOut` (`cubic-bezier(0.16, 1, 0.3, 1)`) hoặc `mechanicalSnap`.
+  - Sau pha chuyển động chính (beat hành động), vật thể phải **dừng yên (Settled Hold)** để khán giả tiếp nhận thông tin.
+
+### Lỗi 6: Bỏ Quên Bước Lọc Tinh Giản (Skipping The Simplification Pass)
+- **Biểu hiện**: Viết code theo kiểu cộng dồn (additive), có ý tưởng gì là nhét hết vào một scene mà không kiểm duyệt lại.
+- **Quy chuẩn sửa lỗi**:
+  - Trước khi xuất file `.tsx`, bắt buộc chạy **Simplification Pass**: rà soát và cắt giảm 30%–40% các chi tiết rác (bỏ bớt 1 viền, bỏ bớt 1 badge thừa, bỏ bớt 1 màu phụ). Càng tinh gọn, video càng sang trọng.
     - Scene G: Bánh lái tàu truyền động sang cụm bánh răng ăn khớp.
     - Scene H: Cầu dao công nghiệp dập tay đỏ phát xung lực.
 

@@ -1,0 +1,91 @@
+Dread|X
+dread|(?-i:dread)
+lead|(?:lead(?= in a bust)|leads(?= from| to follow| on the| and clues)|lead(?= in (?:the|this) case))
+hit|(?:hit(?= (?:was put out|out on|on (?:this|the|[a-z0-9]+)))|(?<=for the )hit|(?<=for this )hit)
+plant|plant(?= went by the name)
+pen|penned
+flag|flagged
+course|X
+booked|(?<=been )booked(?=, processed)
+scrub|scrub(?= off)
+strain|(?:\bthe strain(?= had been)|(?<=a heavy )strain)
+frame|framed(?=\. That the truth| by the real)
+turn on|turn(?:s|ed|ing)? on(?= (?:me|him|us|them|each other)\b)
+hand over|hand(?:s|ed|ing)? (?:it |him |them )?over(?= (?:something|the|his|a|to)\b)
+reach out|reach(?:es|ed|ing)? out(?= to (?:friends|him|her|people|ask|someone)\b)
+look through|look(?:s|ed|ing)? through(?= (?:every|some|the (?:list|files|packages|contents|boxes))\b)
+send in|sent (?:in(?= (?:a |the )?(?:report|application|form|request))|in(?= for (?:review|approval)))
+hand in|hand(?:s|ed|ing)? in(?= (?:his|the|her) (?:gun|badge|report|paperwork))
+take in|(?:taking in(?= his wide )|take in(?= the (?:scene|sight|view)))
+pick up|pick(?:s|ed|ing)? up(?= the (?:narcotics|coke|package|envelope))
+back off|(?:backed off|backing off|back off)(?! at [A-Z])
+kick off|kick(?:s|ed|ing)? off(?= (?:his|her|their) (?:dress |running )?(?:shoes|sneakers))
+account for|(?:accounted for|account for(?! evidence))
+check in|check(?:s|ed|ing)? in(?= with|\.)
+check out|check(?:s|ed|ing)? (?:it |them )?out(?! of)\b
+line up|lin(?:e|es|ed|ing) up(?= to create)
+run out of|(?:run|runs|ran|running) out of(?= (?:the|his|her) (?:room|house|door|building|office|living room))
+show up|show(?:s|ed|n|ing)? up
+go by|(?:went|goes|going|go) by(?= the (?:name|nickname|alias|moniker))
+charge with|charg(?:e|es|ed|ing) (?:him |her |them |me )?with
+fall for|(?:fall|falls|fell|fallen|falling) for(?! (?:him|her|each other)\b)
+disguise|disguis(?:ed|es|e|ing)
+track down|track(?:s|ed|ing)? down
+patted down|pat(?:s|ted|ting)? (?:him |her |them |us |me )?down
+post bail|post(?:s|ed|ing)? (?:the [^.!?]{1,45} )?bail
+bail bond|bail[- ]bond(?:s)?
+milling about|mill(?:s|ed|ing)? (?:around|about)
+tip-off|tip[- ]off(?:s)?
+lead|(?:lead(?= in a bust)|leads(?= from| to follow| on the| and clues)|lead(?= in (?:the|this) case))
+blow|(?<=a line of )blow
+coast|X
+glaze|glaz(?:e|es|ed|ing) over
+come to a close|(?:come|comes|came|coming) to a close
+step up|stepp(?:ed|ing) up to the plate
+kick|X
+blurt|X
+gravity|gravity(?! of the (?:situation|matter))
+assault|assault(?! rifles?\b)
+call back|(?:call|calls|called|calling) (?:you|him|her|them|me) back
+look up|look(?:s|ed|ing)? (?:it |them )?up(?= [“"])
+scratch|(?<=from )scratch
+weed|weeds?§(?:seed|smok|loved his weed|marijuana|cannabis|grow|stoned|sell|sold|stash)
+fudge|(?<=utterly ")fudged|fudg(?:ed|ing)(?![!.])
+joint|joints?§(?:\b(?:smoking|smoked|light|lit|puff|weed|passed around|tok(e|ed|ing)|passed it|marijuana|cannabis)\b)
+add up|add up§(?:didn.t|doesn.t|don.t)
+run through|(?:run|runs|ran|running) through(?= the bramble)
+go down|(?:went|gone|goes|going|go) down§(?:site|server|website)
+Bail|bail
+clutch|(?:clutches)(?= of)
+offense|offense(?= to this)
+let off|(?:let|lets|letting) (?:him|her|them|us|me|Curtis|Carl|Shaun|someone) off
+
+fudge|(?<=say \x22)fudge|fudge(?=!)
+venturing|X
+credential|X
+raid|X
+credential|X
+hamper|hamper(?= while she does)
+plate|plates(?= and blue and red police lights)
+housing|housing(?=; chips)
+stage|stag(?:e|es|ed|ing)§(?:murder|scene|death|photograph|photo|attack)
+line with|lin(?:e|es|ed|ing) with
+minding one's own business|minding 
+(?:his|her|my|your|their|one's) own business
+strong-willed|strong(?:est)?[- ]willed
+swap out|swapp(?:ed|ing) out|swap(?:s)? out
+knock someone over with a feather|knock (?:me|you|him|her|them) over with a feather
+lap up|lapp(?:ed|ing) up|lap(?:s)? up
+cog|cogs(?= being swapped)
+stake|stake§(?:at stake|stake in)
+waste away|wast(?:e|es|ed|ing) away
+come by|com(?:e|es|ing) by|came by
+run out|(?:run|runs|running|ran) out(?! of the\b)§\btime\b
+crossfire|crossfire
+blasphemy|X
+minding one's own business|minding (?:his|her|my|your|their|one's) own business
+outlet|outlet§(?:power|plug|socket|cord)
+supervisor|supervisors?
+confront|confront(?:s|ed|ing)?
+loose ends|loose ends
+fudge|fudge(?=[\u201D!])

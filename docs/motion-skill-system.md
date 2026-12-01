@@ -41,6 +41,8 @@ AI mới render và kiểm output. Duyệt bộ skill không thay thế duyệt 
 | Quay web/dẫn mắt trong demo | [screen-recording-motion](../.agents/skills/screen-recording-motion/SKILL.md) | Capture thật hoặc mockup có nhãn rõ |
 | Fact/evidence/asset | [research-and-asset-sourcing](../.agents/skills/research-and-asset-sourcing/SKILL.md) | Nguồn ngoài chỉ khi giúp ý |
 | Xử lý cutout/alpha/material | [cutout-image-processing](../.agents/skills/cutout-image-processing/SKILL.md) | Không áp halftone/viền rách lên mọi ảnh |
+| Talking Head Curated | [curated-talking-head-and-broll](curated-talking-head-and-broll.md) | Lower-chest pill cards, không che mặt người nói, motion chọn lọc |
+| Multi-Cam B-Roll Curated | [curated-talking-head-and-broll](curated-talking-head-and-broll.md) | Đổi góc cam đa dạng, center float cards, caption chữ trắng fade-in keyword vàng |
 | Tự nghiên cứu, tải, dependency và học | [autonomous-skill-and-asset-evolution](../.agents/skills/autonomous-skill-and-asset-evolution/SKILL.md) | Low-risk tự làm; tôn trọng quyền, chi phí và cổng render |
 
 Không nạp toàn bộ reference cho một sửa nhỏ. Đọc entrypoint và đúng reference theo nhu cầu cảnh.

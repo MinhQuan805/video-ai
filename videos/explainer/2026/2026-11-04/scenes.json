@@ -1,0 +1,101 @@
+[
+  {
+    "scene_id": "scene_01",
+    "name": "Cào mọi dữ liệu miễn phí",
+    "start_frame": 0,
+    "end_frame": 146,
+    "duration_frames": 146,
+    "layout": "split_paper_speaker",
+    "component": "SpiderMascot"
+  },
+  {
+    "scene_id": "scene_02",
+    "name": "Tên là ScrapeGraphAI",
+    "start_frame": 146,
+    "end_frame": 240,
+    "duration_frames": 94,
+    "layout": "split_paper_speaker",
+    "component": "BrandRevealScreen"
+  },
+  {
+    "scene_id": "scene_03",
+    "name": "Thư viện Python mã nguồn mở",
+    "start_frame": 240,
+    "end_frame": 295,
+    "duration_frames": 55,
+    "layout": "split_paper_speaker",
+    "component": "FeaturesDualCardScreen"
+  },
+  {
+    "scene_id": "scene_04",
+    "name": "Hơn 30.000 sao trên GitHub",
+    "start_frame": 295,
+    "end_frame": 348,
+    "duration_frames": 53,
+    "layout": "split_paper_speaker",
+    "component": "GithubStarsCard"
+  },
+  {
+    "scene_id": "scene_05",
+    "name": "Đưa link web và mô tả tự nhiên",
+    "start_frame": 348,
+    "end_frame": 460,
+    "duration_frames": 112,
+    "layout": "split_paper_speaker",
+    "component": "WebDemoScreen"
+  },
+  {
+    "scene_id": "scene_06",
+    "name": "Chỉ 1 phút trả về danh sách gọn gàng",
+    "start_frame": 460,
+    "end_frame": 595,
+    "duration_frames": 135,
+    "layout": "split_paper_speaker",
+    "component": "CodeDocScreen"
+  },
+  {
+    "scene_id": "scene_07",
+    "name": "Tìm kiếm khách hàng trên LinkedIn",
+    "start_frame": 595,
+    "end_frame": 679,
+    "duration_frames": 84,
+    "layout": "split_paper_speaker",
+    "component": "LinkedInAndAdsCard"
+  },
+  {
+    "scene_id": "scene_08",
+    "name": "Theo dõi đối thủ cùng các chiến dịch",
+    "start_frame": 679,
+    "end_frame": 770,
+    "duration_frames": 91,
+    "layout": "split_paper_speaker",
+    "component": "CompetitorScrapeDemo"
+  },
+  {
+    "scene_id": "scene_09",
+    "name": "Hoàn toàn miễn phí mã nguồn mở",
+    "start_frame": 770,
+    "end_frame": 840,
+    "duration_frames": 70,
+    "layout": "split_paper_speaker",
+    "component": "GithubReadmeTableScreen"
+  },
+  {
+    "scene_id": "scene_10",
+    "name": "Tương thích mượt mà Claude Code & AI",
+    "start_frame": 840,
+    "end_frame": 900,
+    "duration_frames": 60,
+    "layout": "split_paper_speaker",
+    "component": "AiCodingIcons"
+  },
+  {
+    "scene_id": "scene_11",
+    "name": "Bình luận Claude trải nghiệm trực tiếp",
+    "start_frame": 900,
+    "end_frame": 971,
+    "duration_frames": 71,
+    "layout": "split_paper_speaker",
+    "component": "BrandRevealScreen"
+  }
+]

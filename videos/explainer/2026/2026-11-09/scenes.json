@@ -1,0 +1,88 @@
+{
+  "visual_system": "tech-explainer",
+  "background": "background/white-gradient-background.jpg",
+  "fps": 30,
+  "total_frames": 1497,
+  "scenes": [
+    {
+      "id": "Scene1_SalesHook",
+      "name": "Claude Code Is Now Your Sales Rep",
+      "from": 0,
+      "duration": 100,
+      "layout": "split",
+      "description": "Tiêu đề lớn 'Claude Code Giờ Là Chuyên Gia Sales' + terminal giả lập khởi động agent sales"
+    },
+    {
+      "id": "Scene2_FreeValueProp",
+      "name": "100% Completely Free",
+      "from": 100,
+      "duration": 118,
+      "layout": "speaker-full",
+      "description": "Người nói toàn màn hình + huy hiệu nổi bật 100% Miễn Phí / 0đ tìm khách hàng"
+    },
+    {
+      "id": "Scene3_IcpBuilder",
+      "name": "Claude Setup & Ideal Customer Profile",
+      "from": 218,
+      "duration": 187,
+      "layout": "ui-full",
+      "description": "Terminal cài đặt Harvey + Thẻ chân dung khách hàng lý tưởng (ICP: Ngành nghề, Thành phố, Quy mô)"
+    },
+    {
+      "id": "Scene4_MapsListings",
+      "name": "Scraping Business Listings by City",
+      "from": 405,
+      "duration": 120,
+      "layout": "split",
+      "description": "Giao diện quét danh sách doanh nghiệp theo thành phố và lĩnh vực trên Google Maps"
+    },
+    {
+      "id": "Scene5_CohortQualification",
+      "name": "Ad Library & Scout Cohort Filter",
+      "from": 525,
+      "duration": 280,
+      "layout": "ui-full",
+      "description": "Thư viện quảng cáo Meta Ads + Bảng tuyển trạch viên Cohort Builder chọn lọc đúng 4 đối tượng vàng"
+    },
+    {
+      "id": "Scene6_VerifiedContacts",
+      "name": "Owner Name & Verified Email Enrichment",
+      "from": 805,
+      "duration": 105,
+      "layout": "ui-full",
+      "description": "Bảng danh bạ chủ doanh nghiệp kèm huy hiệu tick xanh Đã xác thực email"
+    },
+    {
+      "id": "Scene7_PersonalizedEmail",
+      "name": "Outbox & Hyper-Personalized Cold Email",
+      "from": 910,
+      "duration": 125,
+      "layout": "ui-full",
+      "description": "Hộp thư Outbox Đã duyệt + Email cá nhân hóa bối cảnh kinh doanh riêng biệt"
+    },
+    {
+      "id": "Scene8_ConversationBooking",
+      "name": "AI Conversation & Calendar Call Booked",
+      "from": 1035,
+      "duration": 135,
+      "layout": "split",
+      "description": "Đoạn hội thoại chat tự động chốt lịch hẹn + Thẻ Google Calendar đặt hẹn 15 phút"
+    },
+    {
+      "id": "Scene9_AutoFollowUp",
+      "name": "Automated Follow-Up & Inbox Zero",
+      "from": 1170,
+      "duration": 175,
+      "layout": "split",
+      "description": "Thông báo Không phản hồi 2 ngày -> Tự động gửi tin nhắn follow-up giữ chân khách hàng"
+    },
+    {
+      "id": "Scene10_OpenSourceOutro",
+      "name": "100% Free Open Source & Claude/Cursor CTA",
+      "from": 1345,
+      "duration": 152,
+      "layout": "ui-full",
+      "description": "Icon Claude Code + Cursor IDE + Thẻ GitHub repo mã nguồn mở + Kêu gọi comment nhận tool"
+    }
+  ]
+}

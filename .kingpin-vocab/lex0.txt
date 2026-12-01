@@ -1,0 +1,167 @@
+lawmaker|n4|nhà lập pháp|an elected official who makes laws
+legality|n5|tính hợp pháp|the condition of being permitted by law
+regulator|n5|cơ quan hoặc người giám sát theo quy định|an authority responsible for enforcing rules
+petition|n5|đơn kiến nghị|a formal written request for action
+detention|n5|tình trạng bị giữ lại theo thẩm quyền|the state of being held by authorities
+prohibition|n5|lệnh cấm bằng pháp luật|an official ban on an action or substance
+anonymous tip|s5|tin báo mà người cung cấp giấu tên|information provided without identifying the source
+complicity|n6|sự đồng lõa|involvement in another person's wrongdoing
+proceeds|n5|tiền thu được từ hoạt động hoặc giao dịch|money obtained from an activity or sale
+discretion|n5|quyền tự quyết hoặc sự kín đáo|freedom to make an official decision or act discreetly
+deprive|v5|tước đi điều ai đó cần hoặc có quyền có|take away something needed or entitled
+immunity|n5|quyền miễn trừ trách nhiệm pháp lý|protection from a legal obligation or prosecution
+imprison|v5|bỏ tù|put someone in prison
+eviction|n5|việc buộc người thuê rời nơi ở|the legal removal of a tenant
+appoint|v4|chỉ định vào một vai trò|officially assign a person to a position
+counselor|n5|người cố vấn, tư vấn|a person who gives professional guidance
+colleague|n3|đồng nghiệp|someone who works with another person
+supervisor|n4|người giám sát trực tiếp|a person in charge of others' work
+official|n4|nhân viên hoặc người có chức trách|a person holding an authorized position
+aggression|n5|hành vi gây hấn|hostile or violent behavior
+provoke|v5|khiêu khích, làm bùng phản ứng|cause a strong reaction
+reluctantly|r4|một cách miễn cưỡng|with unwillingness
+suppression|n5|việc trấn áp hoặc ngăn không cho lộ ra|forcible restraint or prevention
+captive|n5|người bị bắt và giữ lại|a person who is held and cannot leave
+captive audience|s6|nhóm người buộc phải nghe hoặc xem|people unable to leave a presentation
+bystander|n5|người đứng gần chứng kiến sự việc|someone present but not directly involved
+passerby|n5|người đi ngang qua|a person passing a place on foot
+willingly|r4|một cách tự nguyện|by choice, without being forced
+deception|n5|sự lừa dối|an attempt to make someone believe something false
+manipulation|n5|việc thao túng người khác|unfair control of another person's behavior
+contemptuous|a6|tỏ vẻ khinh miệt|showing an attitude of contempt
+sympathetic|a4|thông cảm, chia sẻ khó khăn|showing understanding for another's trouble
+suspicious|a4|đáng ngờ hoặc có vẻ nghi ngờ|causing or showing suspicion
+thrilled|a4|vui phấn khởi|very pleased and excited
+conflicted|a5|giằng co giữa các ý muốn|having incompatible feelings or choices
+scared stiff|s5|sợ đến cứng người|extremely frightened
+unaware|a4|không hay biết|not knowing something is happening
+discreetly|r6|kín đáo, tránh bị chú ý|in a quiet and unobtrusive way
+discreet|a5|kín đáo, biết giữ ý|careful not to draw attention or reveal information
+uncomfortable|a4|khó chịu, không thoải mái|uneasy physically or emotionally
+disturbing|a4|gây bất an|causing worry or emotional distress
+haunt|v5|ám ảnh, dai dẳng trong tâm trí|return repeatedly as an upsetting memory
+miserable|a4|khổ sở, rất buồn|extremely unhappy or uncomfortable
+encounter|v4|gặp hoặc chạm mặt bất ngờ|meet or come across someone or something
+exhaustion|n5|tình trạng kiệt sức|extreme physical or mental tiredness
+inconvenience|n5|sự bất tiện|difficulty or trouble that disrupts plans
+consequence|n4|hậu quả hoặc hệ quả|a result of an action or event
+routine|n4|nếp làm việc lặp lại thường xuyên|a regular sequence of activities
+disassemble|v5|tháo ra từng bộ phận|take an object apart
+backup|n4|bản sao dự phòng hoặc phương án dự phòng|an extra copy or alternative kept in reserve
+workaround|n6|cách vòng qua chỗ vướng|an alternate way around a problem
+cache|n6|kho lưu tạm hoặc đồ giấu để dùng sau|a stored supply or temporary data store
+archive|n5|kho lưu hồ sơ hoặc dữ liệu cũ|a collection of preserved records or data
+administrator account|s5|tài khoản có quyền quản trị|an account with system management privileges
+outlet|n5|ổ cắm điện|a socket supplying electrical power
+adapter|n5|bộ chuyển đổi để kết nối thiết bị|a device that allows different hardware to connect
+plug in|s4|cắm thiết bị vào nguồn điện|connect a device to a power socket
+unplug|v4|rút phích ra khỏi nguồn điện|disconnect a device from its power socket
+shortcut|n4|đường tắt hoặc cách làm nhanh hơn|a shorter route or quicker method
+replicate|v5|sao chép, làm lại giống hệt|reproduce something closely
+retrieve|v5|lấy lại hoặc thu hồi|get something back from a place or system
+redirect|v5|chuyển sang địa chỉ hoặc hướng khác|send something to a different destination
+disconnect|v4|ngắt kết nối|stop a device from being connected
+malfunction|n5|sự cố khiến thiết bị không chạy đúng|a failure to work properly
+infiltrate|v6|thâm nhập bí mật|enter a group or place without being noticed
+verify|v4|xác minh là đúng|check whether something is accurate
+validate|v5|xác nhận tính hợp lệ|check or confirm that something is valid
+reveal|v4|làm lộ thông tin hoặc danh tính|make something previously hidden known
+identification|n4|giấy tờ chứng minh danh tính|documents used to establish who someone is
+identifiable|a5|có thể nhận diện được|capable of being recognized or identified
+correlate|v6|cho thấy hai dấu hiệu có liên hệ|show a connection between things
+compile|v5|gom và sắp xếp thông tin|collect information into an organized whole
+meticulously|r6|một cách tỉ mỉ|with very close attention to detail
+surreptitious|a6|được làm lén lút|done secretly to escape notice
+vigilant|a6|luôn cảnh giác|watchful for trouble or danger
+confront|v4|đối mặt trực tiếp|deal with or challenge someone directly
+intimidate|v5|đe dọa làm ai chùn bước|make someone afraid in order to influence them
+evacuation|n5|việc sơ tán|the movement of people away from danger
+escape route|s5|đường dùng để thoát đi|a route by which someone can escape
+compartment|n5|ngăn tách riêng để chứa đồ|a separate section of a larger space
+container|n3|vật hoặc thùng dùng để đựng|an object that holds or transports things
+conceal|v5|giấu đi, không cho ai thấy|hide something from sight or knowledge
+stash away|s5|cất giấu để dành|hide or save something for later
+deposit|v4|gửi, đặt tiền hoặc vật vào một chỗ|place money or an item somewhere for safekeeping
+withdrawal|n5|việc rút tiền khỏi tài khoản|the removal of money from an account
+compensation|n5|khoản bù đắp hoặc tiền công|money paid for work or to make up for loss
+revenues|n4|doanh thu trước khi trừ chi phí|the money a business takes in
+expenditure|n5|khoản chi tiêu|money spent on something
+expenses|n4|các khoản chi phí|money paid out for goods or activities
+ownership stake|s5|phần vốn sở hữu|a share of ownership in a business
+affiliate|n5|đơn vị hoặc người có liên kết|a person or organization officially connected to another
+subscription|n4|gói hoặc khoản phí đăng ký định kỳ|an arrangement for regular access or delivery
+supplier|n4|nhà cung cấp|a person or business providing goods
+retailer|n4|bên bán lẻ|a seller who sells directly to consumers
+wholesale|a5|bán buôn theo số lượng lớn|sold in large quantities, typically to retailers
+distributor|n5|đơn vị phân phối hàng|a person or company that supplies products onward
+revenue stream|s5|nguồn thu đều đặn|a continuing source of income
+demand|n4|nhu cầu mua hàng|the amount people want to buy
+fluctuate|v5|tăng giảm thất thường|rise and fall irregularly
+surplus|n5|phần dư so với nhu cầu|an amount above what is needed
+scarce|a5|khan hiếm|in short supply
+accrue|v6|tích lũy dần theo thời gian|increase gradually over time
+refund|n4|tiền được hoàn lại|money returned to a buyer
+escrow|n6|cơ chế bên trung gian giữ tiền chờ đủ điều kiện|an arrangement where a third party holds funds until conditions are met
+Bitcoin wallet|s5|ví dùng để giữ và quản lý Bitcoin|a digital tool for managing Bitcoin
+cryptocurrency|n5|tiền mã hóa|digital money secured by cryptography
+cryptography|n6|việc dùng kỹ thuật mã hóa để bảo vệ dữ liệu|the study or use of codes to secure information
+verification|n5|bước xác minh|the process of checking that something is genuine
+timestamp|n5|mốc thời gian ghi vào hệ thống|a record of when something occurred
+disclaimer|n5|lời tuyên bố giới hạn trách nhiệm|a statement limiting responsibility
+reputation|n4|danh tiếng, mức độ người khác tin cậy|what people generally think about someone
+endorse|v5|lên tiếng ủng hộ|express public approval of someone or something
+endorsement|n5|sự công khai ủng hộ|public approval or support
+defiance|n5|sự công khai chống đối|bold refusal to submit to authority
+stunt|n5|trò mạo hiểm hoặc màn gây chú ý|a bold act designed to attract attention
+expedition|n5|chuyến đi có nhiệm vụ cụ thể|a trip undertaken for a particular purpose
+coordinator|n4|người điều phối các bên|someone who organizes related people or tasks
+assistance|n4|sự hỗ trợ|help provided in doing something
+dedicated|a4|chuyên trách cho một việc|set aside for a particular task or purpose
+speculate|v5|suy đoán khi chưa đủ thông tin|form ideas without firm evidence
+intrigue|v5|khơi gợi sự tò mò|make someone curious or interested
+anticipate|v5|dự liệu điều sắp xảy ra|expect something before it happens
+aftermath|n5|hậu quả và tình hình sau biến cố|the period and effects following a major event
+onslaught|n6|đợt dồn dập khó chống đỡ|an overwhelming rush or attack
+accountability|n5|trách nhiệm giải trình|the duty to answer for one's actions
+traceable|a5|có thể truy về nguồn|able to be followed back to its source
+leak|v4|làm rò rỉ thông tin|expose information that should be kept private
+overwhelmed|a4|quá tải, choáng ngợp|unable to cope with everything happening
+coincidental|a5|xảy ra trùng hợp tình cờ|occurring together by chance
+ordinance|n6|quy định do địa phương ban hành|a rule enacted by a local authority
+discrepancy|n6|chênh lệch hoặc điểm không khớp|a difference between things that should agree
+friction|n5|mâu thuẫn, sự cọ xát giữa người với người|tension caused by disagreement
+abruptly|r5|đột ngột, không báo trước|suddenly and unexpectedly
+abrupt|a5|đột ngột hoặc cộc lốc|sudden or unexpectedly direct
+skepticism|n5|sự hoài nghi trước một tuyên bố|doubt about whether a claim is true
+skeptical|a5|hoài nghi|not easily convinced something is true
+speculation|n5|tin suy đoán chưa có chứng cứ|guesses made without solid evidence
+uncertainty|n4|sự không chắc chắn|the condition of not knowing what will happen
+unforeseen|a6|không lường trước được|not predicted ahead of time
+reassure|v4|trấn an|make someone feel less worried
+testify against|s5|ra làm chứng bất lợi cho một người|give evidence against someone in court
+under oath|s5|sau khi tuyên thệ nói thật|having sworn to tell the truth
+go to trial|s5|đưa vụ việc ra xét xử|proceed to a formal court trial
+jury|n4|bồi thẩm đoàn|a group that hears evidence and reaches a verdict
+convicted felon|s5|người đã bị kết án trọng tội|someone found guilty of a serious crime
+life term|s5|án tù chung thân|imprisonment intended to last for life
+state of mind|s4|trạng thái tâm lý|a person's mental or emotional condition
+in retrospect|s6|khi nhìn lại chuyện đã qua|looking back on earlier events
+well aware|s4|biết rất rõ|fully conscious of a fact
+once and for all|s5|giải quyết dứt điểm một lần|finally and in a lasting way
+take the lead|s4|đứng ra dẫn đầu|go first or assume the leading role
+put a dent in|s5|làm hao hụt một phần đáng kể|reduce the size or amount of something
+not sleep a wink|s5|không chợp mắt được chút nào|fail to sleep at all
+go to great lengths|s5|bỏ công sức đáng kể để làm gì|make an unusually great effort
+no further questions|s4|hết câu hỏi; lời kết thúc phần hỏi tại tòa|a statement that questioning has finished
+sink in|s5|dần thấm và hiểu rõ|gradually become fully understood
+play dumb|s5|giả vờ không biết gì|pretend not to understand or know something
+look the other way|s5|giả vờ không thấy sai phạm|deliberately ignore wrongdoing
+in a matter of|s4|chỉ trong một khoảng thời gian ngắn|within the stated, often short, period
+be on one's way|s4|đang trên đường đi|be traveling toward a destination
+talk down to|s5|nói với người khác bằng giọng coi thường|speak to someone as if they were inferior
+go out with|s4|hẹn hò với ai|have a romantic relationship with someone
+take one's time|s4|cứ từ từ làm, không cần vội|do something without rushing
+hold one's breath|s4|nín thở hoặc hồi hộp chờ đợi|stop breathing briefly in fear or anticipation
+by trial and error|s5|thử rồi sửa qua từng lần|by testing different methods and learning from mistakes
+muddle through|s6|xoay xở cho qua dù chưa rõ cách|manage despite confusion or limited skill
+make ends meet|s5|xoay sở đủ tiền sinh hoạt|earn enough to cover basic expenses

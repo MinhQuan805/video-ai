@@ -27,6 +27,7 @@ Mọi hiệu ứng talking-head tuân thủ phân lớp chiều sâu frame-deter
 > 1. **Tuyệt đối không che mặt người nói**: Mọi vật thể, thẻ card, chữ đều nằm ở Layer 2 (sau đầu), Layer 5 (dưới cằm / hai bên vai) hoặc di chuyển tránh vùng mặt.
 > 2. **Vùng an toàn UI TikTok/Reels**: Không đặt nội dung quan trọng ở Top 180px (thanh tìm kiếm/live) và Bottom 360px (caption, username, âm thanh).
 > 3. **Nhịp điệu đạo diễn (Beat Pacing)**: Mỗi câu nói quan trọng chỉ mang **1 hiệu ứng duy nhất**. Hiệu ứng xuất hiện trước từ khóa trọng tâm khoảng **2 frames**. Thời lượng lý tưởng mỗi hiệu ứng từ **1.5s đến 3.5s**.
+> 4. **Tuyệt đối không làm mờ video B-Roll (No B-Roll Blur)**: Khi sử dụng video B-roll làm nền hoặc chuyển cảnh, video B-roll phải luôn rõ nét, nguyên bản, sinh động (không dùng CSS blur, backdrop-filter toàn màn hình, hay overlay làm mất chi tiết B-roll). Nếu dùng motion graphic kính mờ (glass motion), chỉ áp blur cục bộ bên trong thẻ/card/widget kính mờ nhỏ, giữ nền video B-roll xung quanh luôn sắc nét 100%.
 
 ---
 
@@ -94,18 +95,28 @@ Các hiệu ứng trùng lặp giữa hai thư viện đã được gộp chung 
 47. **`scribble`**: Các nét vẽ nguệch ngoạc bằng phấn/bút dạ tự vẽ sinh động xung quanh cử chỉ tay người nói.
 48. **`bottom-fade`**: Phần chân của video người nói mờ dần vào nền đen hoặc nền giấy, tạo cảm giác lơ lửng liền mạch.
 
+### Nhóm G: Cắt dán & Tương tác thực tế mới bổ sung (Cutout, Tape & Handcraft)
+49. **`tape-label`**: Miếng băng dính vàng dán nhãn đè lên tiêu đề với hiệu ứng dán đập dứt khoát.
+50. **`select-resize`**: Khung viền chọn đối tượng thu nhỏ hoặc phóng to theo con trỏ chuột.
+51. **`wave-trim`**: Dạng sóng âm thanh chuyển động cắt tỉa theo giọng đọc.
+52. **`huge-strike`**: Nét gạch mực đỏ rực khổng lồ vạch ngang qua từ ngữ sai để đè chữ đúng lên.
+53. **`crayon-write`**: Nét sáp màu / phấn màu nghệ thuật tự vẽ sinh động theo cử chỉ.
+54. **`fan-build`**: Xòe bài / ảnh như nan quạt từ tâm người nói xếp tầng lên cao.
+
 ---
 
 ## 3. Kho tài nguyên tích hợp sẵn trong project
 
 - **Mô hình 3D GLB**: Đặt tại [`public/models/talking-head/`](file:///d:/Work/Project%20Work/video-ai/public/models/talking-head/):
   - `trophy.glb`, `clock.glb`, `coin.glb`, `phone.glb`, `check.glb`, `x.glb`.
+- **Bộ Font chữ đồ họa**: Đặt tại [`fonts/`](file:///d:/Work/Project%20Work/video-ai/fonts/) gồm 17 font chuẩn (`Inter`, `Montserrat`, `SpaceMono`, `Anton`, `ArchivoBlack`, `InstrumentSerif`, `PlayfairDisplay`, `PermanentMarker`).
 - **Linh kiện Remotion**: Đặt tại [`src/motion-library/talking-head/`](file:///d:/Work/Project%20Work/video-ai/src/motion-library/talking-head/):
-  - `CardRing.tsx` (Vòng xoay bài viết Orbit/Carousel), `GlassWidgets.tsx` (Bảng kính mờ), `Prop3D.tsx` (Render GLB Three.js), `kallaway.tsx` (Biểu đồ skyline), `reels.tsx` (Lưới feed).
-- **Công cụ Python AI Tracking**: Đặt tại [`pipeline/talking-head/`](file:///d:/Work/Project%20Work/video-ai/pipeline/talking-head/):
+  - `CardRing.tsx` (Vòng xoay bài viết Orbit/Carousel), `GlassWidgets.tsx` (Bảng kính mờ), `Prop3D.tsx` (Render GLB Three.js), `kallaway.tsx` (Biểu đồ skyline), `reels.tsx` (Lưới feed), `Stage.tsx` (Điều phối 6 layer), `ChatRender.tsx` (Hook mở đầu giả lập gõ lệnh).
+- **Công cụ Python AI Tracking & Dựng Offline**: Đặt tại [`pipeline/talking-head/`](file:///d:/Work/Project%20Work/video-ai/pipeline/talking-head/):
   - `track.py` (YuNet face tracking & alpha matting tách nền).
-  - `fx.py` (Script dựng 45 hiệu ứng tự động qua OpenCV/PIL).
-  - `models/yunet.onnx`, `models/selfie_segmenter.tflite`.
+  - `fx.py` (Script dựng 54 hiệu ứng tự động qua OpenCV/PIL).
+  - `blender/` (Tự động dựng 3D Props headless qua Blender).
+  - `models/yunet.onnx`, `models/selfie_segmenter.tflite`, `models/rvm_mobilenetv3_fp32.onnx`.
 
 ---
 
@@ -130,3 +141,64 @@ import { CardRing, GlassWidgets, Prop3D } from '../../../../motion-library/talki
   <GlassWidgets data={metrics} frame={frame} />
 </div>
 ```
+
+---
+
+## 5. Quy chuẩn Render Không Giật Hình (Zero-Stutter) & Chuẩn Màu WYSIWYG
+
+> [!CAUTION]
+> **LỖI PHỔ BIẾN**: Khi render Remotion, video người nói (`user_nobg.webm`) hay bị giật khung hình (stutter/jitter), đơ mặt hoặc lệch màu so với editor. Phải tuân thủ nghiêm ngặt 3 bước sau:
+
+### 1. Bắt buộc Encode Video Tách Nền All-Intra (GOP=1) & Bẫy Giải Mã Alpha FFmpeg
+Khi Puppeteer điều khiển Chromium render frame-by-frame (ideo.currentTime = f / fps), nếu file WebM dùng nén liên khung (GOP > 1, chỉ có 1 keyframe mỗi 30-60 frames), Chromium sẽ gặp độ trễ giải mã và trả về khung hình cũ/đơ hình.
+
+> [!CAUTION]
+> **BẪY GIẢI MÃ ALPHA FFMPEG (CỰC KỲ NGUY HIỂM)**:
+> FFmpeg có bộ giải mã VP9 mặc định (p9) **tự động loại bỏ kênh alpha** và biến viền matte despill màu xanh/đen thành pixel đặc (lpha: 255), tạo ra một khung chữ nhật đen/xanh nhớt che kín toàn bộ nền người nói khi render.
+> **BẮT BUỘC** phải chỉ định cờ giải mã -vcodec libvpx-vp9 **TRƯỚC** -i khi đọc file WebM alpha:
+
+- **Lệnh chuẩn hóa WebM Alpha All-Intra chuẩn 100%**:
+  `ash
+  ffmpeg -vcodec libvpx-vp9 -i user_nobg.webm -c:v libvpx-vp9 -pix_fmt yuva420p -g 1 -keyint_min 1 -deadline realtime -cpu-used 8 -crf 15 -b:v 18M -color_primaries bt709 -color_trc bt709 -colorspace bt709 -color_range tv -y user_nobg_allintra.webm
+  `
+  *(Mọi frame đều là Keyframe 1, kênh alpha giữ nguyên 100% trong suốt, tìm kiếm tức thì < 1ms, mượt không giật).*
+
+### 2. Giữ nguyên màu sắc chuẩn Editor (Không chói, không tối)
+- Thiết lập color tags `bt709` chuẩn truyền hình và không áp filter CSS tương phản/độ sáng nhân tạo lên thẻ `<Video>`.
+- Remotion render giữ `colorSpace: 'default'`, `crf: 18`, `pixelFormat: 'yuv420p'` để đảm bảo màu nền giấy `#F4EFE6` và da mặt khớp hoàn toàn giao diện Remotion Studio.
+
+### 3. Dùng <OffthreadVideo transparent /> thay vì <Video /> (Khóa chống giật frame)
+> [!IMPORTANT]
+> Thẻ <Video /> HTML5 trong Chromium khi render qua Puppeteer thường bị trễ giải mã bất đồng bộ, dẫn đến hiện tượng bỏ rơi frame (bị đơ cứng 3–10 frame liên tiếp).
+> **BẮT BUỘC**: Luôn sử dụng <OffthreadVideo transparent ... /> từ 
+emotion. Thư viện sẽ tự động kích hoạt delayRender, ép Chromium phải chờ FFmpeg giải mã xong và vẽ đủ từng khung hình lên canvas rồi mới chụp render.
+
+### 4. Tham số Render Remotion an toàn Remotion an toàn
+- **Concurrency**: Đặt `concurrency: 2` (tối đa 4). Tránh concurrency quá cao làm nhiều instance Chromium tranh chấp giải mã video trên ổ đĩa.
+- **Temp Cache**: Luôn chuyển biến môi trường `TMP`/`TEMP` sang phân vùng ổ đĩa có dung lượng lớn (`.remotion_temp`) tránh lỗi tràn đĩa C.
+
+---
+
+## 6. Quy chuẩn Above-Head Stage & Chống lỗi cơ bản (Cập nhật 2026-11-24)
+
+1. **Vùng đặt Above-Head & Khoảng cách an toàn viền TikTok**:
+   - Đặt `STAGE` gọn trên đầu người nói và giữ lề ngang an toàn TikTok tối thiểu **`>= 60px`** mỗi bên (`x: 60, width: 960` trên `1080px`); **không phóng `Stage` bằng `scale > 1.0`** làm tràn mép ngang khi render cảnh 2 bên hoặc cảnh rộng.
+   - Đồ họa chính bên trong canvas chuẩn nên chiếm `75%–80%` bề ngang để rõ nét trên điện thoại mà vẫn cách mép an toàn.
+2. **Bảng màu & Typography (Sentence-case, Không Pill Bé)**:
+   - Dùng cam nhạt **`#D87655`** + tint **`#FDF2EE`** + trắng **`#FFFFFF`** làm chủ đạo, chỉ chèn đen **`#1A1816`** làm điểm nhấn tương phản.
+   - Viết hoa chữ cái đầu (**Sentence case**), tuyệt đối tránh `ALL CAPS` ở nhãn graphic.
+   - Nhãn chữ trên stage `1280px` phải đạt **`30–32px`**, `fontWeight: 800`, bo góc `16–18px`, padding rộng (`10px 26px`); không làm pill tròn nhỏ (`24px`) gây khó đọc.
+3. **Tránh Card Tĩnh & Ưu tiên Cơ chế Động**:
+   - Không đóng 3 thẻ vuông tĩnh cạnh nhau — thay bằng **Target Hub phát tia nối cơ chế** (nam châm hút, kéo cắt nhiều vùng điều hướng, vòng lặp xoay, lookbook xòe quạt, đường ray kéo nén rút ngắn).
+   - Ở cảnh đối chiếu 2 phía cuối Hook, giữ nguyên hình thái 2 bên đã lắp sẵn (`animateParts={false}`), không lặp lại pop-up từng component.
+4. **Kỹ thuật Chống Lệch Tọa độ, Đè Chữ & Icon Fallback**:
+   - **Element bay giữa 2 khung**: Bắt buộc đặt ô nguồn & ô đích bằng **tọa độ tuyệt đối** (`position: absolute` với `x, y, w, h` tính sẵn) thay vì `flex` tự căn, đảm bảo `fly=0` khớp nguồn và `fly=1` khớp đích từng pixel.
+   - **Đường nối SVG**: Luôn tính `lineStartX = boxLeft + boxWidth + gap` và `lineEndX = targetLeft - gap` để mũi tên không đâm đè lên chữ.
+   - **Icon Font Awesome**: Kiểm tra `src/shared/FaIcon.tsx` trước khi dùng tên icon; bổ sung vào `ICON_MAP` ngay nếu thiếu, không để rơi về icon `(i)` mặc định.
+   - **Caption 1–4 từ**: Chia cụm tự nhiên trên **1 dòng**, bảo vệ nguyên cụm từ khóa (ví dụ `Landing Page`, `Landing Page Commerce`) không bị tách đôi giữa 2 caption.
+   - **Vị trí Caption Talking-Head (1080×1920)**: Tuyệt đối không đặt caption ngay miệng/cằm người nói. Với khung talking-head toàn màn hình, đặt caption thấp xuống vùng ngực/áo ở `top: 1460` (thay vì `1280` như B-Roll) để không che miệng khi nói.
+   - **Motion Graphic trên đầu & Tách màu chữ Talking-Head**:
+     - Nâng gọn khối motion graphic lên khoảng trống phía trên đỉnh đầu (`translateY(-115px) scale(0.78)`, `transformOrigin: '540px 260px'`) để không che tóc/trán.
+     - Chữ **không có nền** (trực tiếp trên nền phòng) dùng màu trắng `#FFFFFF` (`--paper-ink: #FFFFFF`) kèm `drop-shadow`; chữ **bên trong card/pill sáng** bắt buộc giữ màu đen `#1E1D1B` (`CARD_INK`), tuyệt đối không dùng chung 1 biến màu cho cả hai.
+     - Không render thanh tiến độ `01..05` (`ProgressPillBar`) hoặc nhãn `Project 01..05` trên Talking-Head — bỏ trực tiếp ở component composition thay vì ẩn gián tiếp bằng CSS variable.
+   - **Remotion Studio 404 khi thêm route mới**: `asset-routes.json` chỉ nạp lúc khởi động Studio — nếu Studio đang mở sẵn, cần hardlink/copy file mới vào `temp/_system/remotion/public-*` đang chạy hoặc reload lại Studio.

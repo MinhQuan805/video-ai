@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "files": {
+    "src/remotion/lib/chart-utils.ts": {
+      "component": "chart-utils",
+      "sha256": "8fac98981aeb6f27570acd15b627f90e0b2f2fbe69086d0339b553353b306e1f"
+    },
+    "src/remotion/lib/layout.ts": {
+      "component": "layout",
+      "sha256": "344c03c20506938f69d914e76e177e439066f73c6342c35d0b844c5b4406baae"
+    },
+    "src/remotion/lib/motion-tokens.ts": {
+      "component": "motion-tokens",
+      "sha256": "3d7f6f57a50006183aebdb62b923f5e4411a2327a60dcc653eb6c0f1047cb6af"
+    },
+    "src/remotion/lib/path-utils.ts": {
+      "component": "path-utils",
+      "sha256": "1b55a04cca8244d7307b4afba73f5da923ecd5bfa23bf90eed9ea141a569d773"
+    },
+    "src/remotion/lib/timing.ts": {
+      "component": "timing",
+      "sha256": "54b974faf4eafe45cd9195e362e602c81044286791815e0554b50bf15f2c6ae2"
+    },
+    "src/remotion/primitives/bar-chart-race.tsx": {
+      "component": "bar-chart-race",
+      "sha256": "bfee066a69952ae9908aeaf92935e59bb2711e522dce6cb801a488f560534710"
+    },
+    "src/remotion/primitives/bubble-chart-pack.tsx": {
+      "component": "bubble-chart-pack",
+      "sha256": "9f91a528a37fed9ba85768cc9ecd3cdf999324f752ff06733dba6c96535534ae"
+    },
+    "src/remotion/primitives/candlestick-chart.tsx": {
+      "component": "candlestick-chart",
+      "sha256": "11f74d433478362ed791cf742d89ab6b9681584ea46f6f0dff6ed9727f916d7a"
+    },
+    "src/remotion/primitives/comparison-bars.tsx": {
+      "component": "comparison-bars",
+      "sha256": "b260aa850ed7cff911305fe7e075ee542e47a003353d823576ef9d03293f1ba6"
+    },
+    "src/remotion/primitives/donut-chart.tsx": {
+      "component": "donut-chart",
+      "sha256": "5d6dbe3d1cbede89f7c10072e6edbbaaa472b304fc46c19d73f40bded06fc081"
+    },
+    "src/remotion/primitives/funnel-chart.tsx": {
+      "component": "funnel-chart",
+      "sha256": "247cc8edfce889fd898bf57b713759198f98f06ae9ec1b6911e07d08f871c71c"
+    },
+    "src/remotion/primitives/gantt-timeline.tsx": {
+      "component": "gantt-timeline",
+      "sha256": "6918653acb343b0ba108068626ebad5835aae374b610a3a31a7259472c45c2c9"
+    },
+    "src/remotion/primitives/gauge-dial.tsx": {
+      "component": "gauge-dial",
+      "sha256": "e6201e3263cf7f05d55ce90df6ea17a3301a8c49d3f09915ba40e33aae5a32eb"
+    },
+    "src/remotion/primitives/heatmap-grid.tsx": {
+      "component": "heatmap-grid",
+      "sha256": "695b0e66c3ef69bb14954c5692c7fc383a30f4828ef27cc1e9cde86ded4cbc9e"
+    },
+    "src/remotion/primitives/line-chart-draw.tsx": {
+      "component": "line-chart-draw",
+      "sha256": "038ec7e797309ac40bb22bf4d11762071db80fb5a0156f6c2588463a269af945"
+    },
+    "src/remotion/primitives/pie-slice-reveal.tsx": {
+      "component": "pie-slice-reveal",
+      "sha256": "8ab818388188bef9b993c1214d173fae6b4709fa9040fb8b525e9d2251c2edfb"
+    },
+    "src/remotion/primitives/radar-chart.tsx": {
+      "component": "radar-chart",
+      "sha256": "2d08ee38e9ef19228690df7338ba76199d7a51de3d3e6f6601c96b1c1450e73f"
+    },
+    "src/remotion/primitives/scatter-plot-pop.tsx": {
+      "component": "scatter-plot-pop",
+      "sha256": "10c8ec6d2b46185f4aa229b80f345e82a33687cb70191882a2446686a6493074"
+    },
+    "src/remotion/primitives/sparkline-row.tsx": {
+      "component": "sparkline-row",
+      "sha256": "a9ce892b3f6fa09540b0ee81f0396f7d5884b9f5a0314185b2640e5b818c3133"
+    },
+    "src/remotion/primitives/stacked-area-chart.tsx": {
+      "component": "stacked-area-chart",
+      "sha256": "c0c39797432de8d5b4b630974fec6943e89234f4db488918c0a69751e6ee2688"
+    },
+    "src/remotion/primitives/treemap-blocks.tsx": {
+      "component": "treemap-blocks",
+      "sha256": "f91c5adcc5aaefbec29c25cab9929ff6dd08ba4559286c61d487925f953af125"
+    },
+    "src/remotion/primitives/waterfall-chart.tsx": {
+      "component": "waterfall-chart",
+      "sha256": "90ab3275359526a6b01981500961b40f16c645a1117ac8febed6f925f96a7f1b"
+    },
+    "src/remotion/scenes/animated-bar-chart/index.tsx": {
+      "component": "animated-bar-chart",
+      "sha256": "029426a384d1b11032c15bb5c52dac13ce0bdb4f1e712478b503583a86ee9ebc"
+    },
+    "src/remotion/scenes/metric-ticker/index.tsx": {
+      "component": "metric-ticker",
+      "sha256": "02052714a6f706edeba06e54d00b7ffcbd5ff8cd6d7a8635fa830309d5d871b1"
+    }
+  }
+}

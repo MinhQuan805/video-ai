@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
-"""facecammaxxing: one entry point for the whole pipeline.
+"""Talking Head Motion Studio: one entry point for the whole pipeline.
 
-  fcm.py setup                                   install everything once (prints READY)
-  fcm.py list                                    the effects and their options
-  fcm.py track  <video> [<job-dir>] [--width 2160] [--matte mediapipe]
+  th.py setup                                   install everything once (prints READY)
+  th.py list                                    the effects and their options
+  th.py track  <video> [<job-dir>] [--width 2160] [--matte mediapipe]
                                                  pass 1: cut-out, face path, clean room (default job: ./<video>_facecam)
-  fcm.py words  <job-dir>                        word timings (words.json), for "when I say X"
-  fcm.py check  <job-dir> <plan.json> --at 1.2,3.4 [--at-mid]
+  th.py words  <job-dir>                        word timings (words.json), for "when I say X"
+  th.py check  <job-dir> <plan.json> --at 1.2,3.4 [--at-mid]
                                                  check stills + one contact sheet (look at it before rendering)
-  fcm.py render <job-dir> <plan.json> [--out out.mp4] [--draft] [--range 0.5-3.5] [--intro]
+  th.py render <job-dir> <plan.json> [--out out.mp4] [--draft] [--range 0.5-3.5] [--intro]
                                                  the final MP4 (draft = half size, fast; range = only those seconds;
                                                  intro = open with ChatRender, also set by "intro" in the plan)
-  fcm.py blender <job-dir> <prop|script.py> [--name <name>] [--color #hex]
+  th.py blender <job-dir> <prop|script.py> [--name <name>] [--color #hex]
                                                  model a 3D prop in headless Blender -> <job>/models/<name>.glb (for prop-3d)
 """
 import glob, json, os, re, shutil, subprocess, sys

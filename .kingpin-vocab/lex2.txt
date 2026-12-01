@@ -1,0 +1,239 @@
+adjacent|a5|nằm sát bên|immediately next to something
+rectangular|a4|có hình chữ nhật|shaped like a rectangle
+kingpin|n6|kẻ cầm đầu đường dây|the most powerful person in a criminal operation
+alternate|a4|khác, thay thế|available as another option
+illegitimate|a5|phi pháp|not legally authorized
+listing|n4|mẩu đăng bán hàng|an item offered for sale online
+equivalent|a4|tương đương|equal in value or effect
+anonymous marketplace|s5|chợ giao dịch ẩn danh|a marketplace with hidden participant identities
+black market|s5|chợ đen|illegal trade outside regulated markets
+Dark Web|s5|web tối|hidden online services requiring special access
+Tor|n5|Tor, mạng giúp che giấu danh tính khi truy cập|an anonymity network used to reach hidden services
+peer-to-peer|a5|ngang hàng, trực tiếp giữa các bên|operating directly between participants
+encrypt|v5|mã hóa để người không có quyền không đọc được|convert data into protected code
+encryption|n5|việc mã hóa thông tin|encoding data to protect it from others
+pseudonym|n5|tên giả, bí danh|an assumed name used instead of one's own
+alias|n5|bí danh|a different name used to conceal identity
+moniker|n6|biệt danh, tên gọi|an informal or assumed name
+domain|n4|tên miền Internet|the registered name of an online location
+online forum|s4|diễn đàn trực tuyến|a site where users post discussions
+server|n4|máy chủ|a computer that provides services to others
+source code|s5|mã nguồn|human-readable instructions that make up software
+bandwidth|n5|băng thông|the amount of data a connection can carry
+thread|n4|chuỗi bài trao đổi trên diễn đàn|a linked series of messages about one topic
+software|n3|phần mềm|programs that run on a computer
+administrator|n4|quản trị viên hệ thống|someone responsible for managing a system
+anonymity|n5|trạng thái ẩn danh|the condition of having one's identity hidden
+marketplace|n4|nơi mua bán, sàn giao dịch|a place or site where people buy and sell
+vendor|n5|người bán hàng trên sàn|a seller of goods
+upload|v4|tải dữ liệu lên mạng|send data from a device to a service
+mushroom|n3|nấm, trong truyện có nấm gây ảo giác|a fungus, sometimes used for psychoactive effects
+psychedelic|a6|gây ảo giác|producing altered perception or hallucinations
+hallucinogenic|a6|có tác dụng gây ảo giác|capable of causing hallucinations
+spore|n6|bào tử|a reproductive cell released by a fungus
+tray|n4|khay|a shallow flat container for holding things
+yield|n5|sản lượng thu được|the amount produced or harvested
+cultivate|v5|nuôi trồng|grow and care for plants or fungi
+warehouse|n4|nhà kho|a large building for storing goods
+peering|v5|chăm chú nhìn cho rõ|looking closely to see clearly
+sheer|a5|hoàn toàn, thuần túy; dùng để nhấn mạnh|used to emphasize a quality or amount
+soft-spoken|a5|nói năng nhỏ nhẹ|speaking in a quiet, gentle way
+kilo|n3|một kilôgam|one kilogram of weight
+thrill|n4|cảm giác phấn khích|a sudden feeling of intense excitement
+outlook|n5|triển vọng, cách nhìn|a view of what may happen
+empire|n4|cơ đồ, đế chế kinh doanh|a large business under one person's control
+venturing|v5|mạo hiểm đi tới|going somewhere despite uncertainty
+profit margin|s5|biên lợi nhuận|the proportion of revenue kept as profit
+perishable|a6|dễ hỏng|likely to spoil in a short time
+frustrated|a4|bực bội vì gặp trở ngại|upset at being prevented from succeeding
+hawking|v6|rao bán|offering goods for sale, often calling out
+frosty|a5|phủ sương giá, lạnh buốt|cold enough for frost
+venture|n5|dự án kinh doanh mạo hiểm|a business project involving risk
+legitimate|a5|hợp pháp, chính đáng|lawful or accepted as genuine
+transaction|n4|giao dịch|an exchange or payment between parties
+stumble upon|s5|tình cờ bắt gặp|find by chance
+urge|v4|thúc giục|strongly encourage someone to act
+utterly|r5|hoàn toàn|completely, without qualification
+arcade|n5|khu chơi máy trò chơi|a place with coin-operated games
+splendid|a5|tuyệt vời|excellent or impressive
+obstacle|n4|trở ngại|something that blocks progress
+accidentally|r3|vô tình|without meaning to
+registered|a4|đã đăng ký|officially signed up or recorded
+glory|n4|vinh quang, tiếng tăm|public praise or admiration for achievement
+spur|v5|thúc đẩy|cause someone to act or try harder
+uptick|n6|mức tăng nhẹ|a small increase in activity or numbers
+turn a profit|s5|bắt đầu có lãi|make more money than is spent
+spread the word|s4|lan truyền tin cho mọi người|tell others so information spreads
+word of mouth|s4|truyền miệng|information shared through personal conversations
+make a living|s4|kiếm sống|earn enough to support oneself
+cash out|s5|rút tiền, đổi tài sản thành tiền|convert holdings into spendable money
+exchange rate|s4|tỷ giá hối đoái|the value of one currency in another
+commission|n5|tiền hoa hồng|a share paid on a sale
+rating|n4|điểm đánh giá|a score given to a seller or product
+legit|a5|thật, đáng tin, hợp lệ|genuine or trustworthy, informally
+sales pitch|s5|lời chào hàng thuyết phục|persuasive talk intended to make a sale
+capitalize on|s5|tận dụng để hưởng lợi|use an opportunity to one's advantage
+stark|a5|rõ rệt, trơ trụi|strikingly plain or sharply apparent
+plume|n6|cột bụi hoặc khói bốc lên|a rising column of dust or smoke
+simultaneously|r5|cùng một lúc|at the same time
+immense|a5|rất lớn|extremely large
+turmoil|n5|tình trạng rối ren|severe confusion or upheaval
+elated|a6|phấn khởi tột độ|extremely happy
+complementary|a5|bổ trợ lẫn nhau|making each other more effective
+plummet|v5|lao dốc|fall rapidly and sharply
+stack|n4|chồng đồ vật|a pile of things set one above another
+shipping|n4|việc gửi hàng đi|the process of sending parcels to buyers
+inventory|n5|hàng tồn kho, danh sách hàng|goods available for sale or use
+ramp up|s5|tăng mạnh quy mô hoặc tốc độ|increase the level or amount rapidly
+chatter|n5|tiếng trò chuyện liên tục, bàn tán|ongoing informal talk
+defiant|a5|ngang ngạnh, công khai chống đối|openly resisting authority or pressure
+guise|n6|vỏ bọc, bộ dạng giả|outward appearance used to conceal the truth
+protocol|n5|giao thức hoặc quy trình chuẩn|a defined set of operating rules
+hefty|a5|khá lớn, nặng hoặc đắt|substantial in size, weight, or cost
+prescription|n4|đơn thuốc|a doctor's written order for medicine
+enclave|n6|nhóm hoặc vùng tách biệt|a distinct area or group within a larger one
+expertise|n5|chuyên môn|specialized knowledge or skill
+bazaar|n5|chợ nhiều quầy hàng|a market with many sellers
+hipster|n5|người theo phong cách hipster|someone drawn to alternative, fashionable tastes
+disguise|v4|cải trang, che giấu danh tính|change someone's appearance to avoid recognition
+scam|n5|trò lừa đảo|a dishonest scheme to get money
+username|n4|tên tài khoản|the name used to identify an account
+sign up|s3|đăng ký tài khoản|register to use a service
+sign off|s5|kết thúc buổi trò chuyện hoặc phiên làm việc|end a message or session
+flood in|s5|ồ ạt đổ vào|arrive in large numbers very quickly
+spread like wildfire|s5|lan nhanh như cháy rừng|spread extremely quickly through a group
+mainstream|a5|phổ biến, chính thống|widely recognized by the general public
+brazen|a6|trơ trẽn, ngang nhiên|boldly shameless
+bankrupt|a4|phá sản|unable to pay one's debts
+hostile|a5|thù địch|showing active opposition or dislike
+window-shop|v5|ngắm hàng mà không mua|browse goods without intending to buy
+cannabis|n5|cần sa|the plant used to produce marijuana
+albeit|j6|mặc dù|although a qualification applies
+coup|n6|cuộc lật đổ hoặc màn giành quyền|a sudden seizure of power
+bull's-eye|n5|tâm bia, điểm ngắm|the center of a target
+bull's-eye on one's back|s5|trở thành mục tiêu bị nhắm tới|being marked as someone's target
+sweep through|s5|lan qua rất nhanh|spread or move rapidly through an area
+blow up|s4|bùng nổ hoặc phát nổ|explode or experience sudden growth
+cash flow|s5|dòng tiền|money moving into and out of a business
+panic|n4|cơn hoảng loạn|sudden intense fear
+freak out|s5|hoảng hốt, mất bình tĩnh|become extremely upset or frightened
+chaos|n4|sự hỗn loạn|a state of complete disorder
+undercover|a5|nằm vùng, bí mật cải trang|working secretly under a false identity
+plead|v5|khẩn khoản cầu xin|ask in an urgent, emotional way
+legacy|n5|di sản để lại|something lasting left by past actions
+conscience|n5|lương tâm|the inner sense of right and wrong
+constitutional|a5|thuộc hoặc phù hợp với hiến pháp|relating to the constitution
+solitary|a5|đơn độc|alone or away from others
+standpoint|n5|lập trường, góc nhìn|a particular way of considering an issue
+brawl|n5|cuộc ẩu đả ồn ào|a noisy fight or quarrel
+laud|v6|tán dương|praise openly and strongly
+salient|a6|nổi bật, đáng chú ý nhất|most noticeable or relevant
+remark|v4|nhận xét|say something as a comment
+siren|n4|còi báo hiệu|a loud warning device on emergency vehicles
+sob|v4|nức nở|cry with short, uncontrolled breaths
+breach|n5|sự xâm nhập làm mất an toàn|an unauthorized intrusion into a protected space or system
+betray|v4|phản bội|break another person's trust
+storm off|s5|hầm hầm bỏ đi|leave abruptly in anger
+stern|a5|nghiêm nghị, cứng rắn|serious and strict in manner
+frantically|r5|một cách cuống cuồng|in a panicked, hurried way
+resentment|n5|sự oán giận|lasting anger over perceived unfairness
+sporadically|r6|thỉnh thoảng và không đều|at irregular intervals
+exacerbate|v6|làm trầm trọng thêm|make something already bad worse
+intrusion|n5|sự xâm nhập, xen vào|an unwelcome entry or interference
+seethe|v6|sôi sục vì giận|feel intense, often suppressed anger
+barged|v5|xộc vào|entered abruptly and rudely
+raucous|a6|ồn ào chói tai|loud and harsh in sound
+quiver|v5|run lên|shake with small rapid movements
+shriek|v5|hét chói tai|make a high, piercing cry
+remorseless|a6|không hề hối hận|showing no guilt or pity
+riddance|n6|việc thoát khỏi thứ phiền toái|relief at being free of something unwanted
+cartel|n5|tổ chức tội phạm buôn ma túy|an organized group controlling illegal trade
+intimidating|a5|đáng sợ, khiến người khác chùn bước|making someone feel afraid or inadequate
+seize|v5|thu giữ bằng thẩm quyền|take possession by legal authority
+coordinate|v4|phối hợp|organize people or actions to work together
+reiterate|v6|nhắc lại để nhấn mạnh|say something again for emphasis
+perplexed|a6|bối rối, không hiểu nổi|confused about what to think
+lucrative|a5|sinh lợi cao|bringing in a large amount of money
+motionless|a4|bất động|completely still
+utmost|a5|cao nhất, tối đa|of the greatest possible degree
+anomaly|n6|điểm bất thường|something that differs from the expected pattern
+festivities|n5|các hoạt động lễ hội|activities held in celebration
+naive|a4|ngây thơ, thiếu từng trải|too inexperienced to see possible risks
+outburst|n5|cơn bộc phát|a sudden strong expression of emotion
+nerdy|a5|mọt sách, mê công nghệ|very interested in academic or technical pursuits
+solemnly|r5|một cách trang nghiêm|seriously and without joking
+shroud|v6|bao phủ, che khuất|hide or cover completely
+mar|v6|làm hoen ố, phá hỏng phần nào|spoil the appearance or quality of something
+torment|v5|giày vò|cause prolonged suffering or distress
+vindictive|a6|hay tìm cách trả đũa|eager to hurt someone in revenge
+backtrack|v5|quay lại, rút lại lời trước đó|reverse course or retreat from a position
+blanket|v5|phủ kín|cover over a wide area
+strain|n4|sức ép, sự căng thẳng|stress or pressure on a person or relationship
+informant|n5|người cung cấp tin mật|someone who secretly gives information to authorities
+forensics|n5|nghiệp vụ giám định pháp y hoặc kỹ thuật số|scientific analysis used in an investigation
+forensic|a5|thuộc giám định phục vụ điều tra|using scientific methods to examine evidence
+trajectory|n5|quỹ đạo, hướng phát triển|the course of development over time
+amnesty|n5|lệnh ân xá|an official decision to pardon offenses
+stale|a5|cũ, mất đi độ tươi mới|no longer fresh or interesting
+barren|a5|cằn cỗi, trống trụi|empty or unable to support growth
+old-timer|n6|người lâu năm trong nghề|someone with long experience in a place or job
+jaded|a6|chai sạn, chán chường|tired and unimpressed after too much exposure
+sunken|a5|lõm sâu, trũng xuống|set noticeably below the surrounding surface
+scrub|v5|dẹp sạch, loại bỏ khỏi đường phố|remove someone or something completely
+bulletproof|a5|chống đạn|designed to resist bullets
+inspector|n4|thanh tra, nhân viên kiểm tra|an official who checks things
+booked|v5|làm thủ tục ghi nhận người vừa bị bắt|officially register an arrested person
+freeze|v4|đứng khựng lại|stop moving suddenly
+stake|n5|phần lợi ích có thể được hoặc mất|an interest at risk in an outcome
+mastermind|n5|kẻ chủ mưu|the main planner of a complicated scheme
+loom|v5|hiện ra như mối đe dọa sắp tới|appear likely and threatening
+serpent|n5|con rắn|a snake, often with ominous associations
+lieutenant|n5|cấp phó, người thân tín|a trusted deputy serving a leader
+faction|n5|phe phái|a group within a larger organization
+conviction|n5|việc bị kết tội|a formal finding of guilt for a crime
+mandatory|a5|bắt buộc|required by a rule or authority
+trafficking|n5|hoạt động buôn bán phi pháp|illegal trade in prohibited goods
+vulnerable|a4|dễ bị tấn công hoặc lợi dụng|open to harm or attack
+collaboration|n4|sự hợp tác|working together toward a shared result
+mentor|n4|người cố vấn|an experienced adviser who offers guidance
+handful|n4|một nhúm, một số ít|a small number of things
+stake out|s5|mai phục để theo dõi|secretly watch a place for police work
+burner|n5|thiết bị liên lạc dùng tạm để che danh tính|a disposable device used to avoid identification
+hit man|s5|sát thủ đánh thuê|a person hired to kill someone
+hit|n5|vụ giết người theo hợp đồng|a killing arranged in advance for payment
+synthetic|a5|được tổng hợp nhân tạo|produced chemically rather than naturally
+higher-ups|n5|cấp trên|people with greater authority in an organization
+invigorate|v6|tiếp thêm sinh lực hoặc hứng thú|make someone feel energized
+tackle|v4|bắt tay xử lý|deal actively with a problem
+paperwork|n4|thủ tục giấy tờ|official forms and administrative documents
+commence|v5|bắt đầu|begin an activity or process
+spree|n5|đợt làm gì liên tục, quá mức|a short period of unrestrained activity
+embark|v5|bắt tay vào|begin a significant undertaking
+colossal|a6|khổng lồ|extremely large
+peddle|v6|rao bán, bán lẻ|sell goods, often illicitly
+excursion|n5|chuyến đi ngắn có mục đích|a short trip with a particular purpose
+luminous|a6|phát sáng|giving off light
+procure|v6|kiếm, mua được thứ cần thiết|obtain something, often with effort
+nightfall|n5|lúc trời tối|the time when darkness begins
+copious|a6|rất nhiều|available in large quantities
+droplet|n5|giọt nhỏ|a very small drop of liquid
+painless|a4|dễ dàng, không mấy phiền phức|involving little difficulty or discomfort
+burden|n4|gánh nặng|a duty or problem that is hard to carry
+controlled buy|s5|vụ mua hàng có giám sát để điều tra|a purchase arranged and monitored by investigators
+go undercover|s5|đi nằm vùng|assume a false identity to investigate secretly
+dread|n5|nỗi lo sợ sâu sắc|strong fear about what may happen
+banter|n5|lời đối đáp đùa vui|playful, teasing conversation
+blossom|v5|nảy nở, phát triển tốt đẹp|develop and become stronger
+ammunition|n5|đạn dược|bullets and other supplies for firing weapons
+rifle|n4|súng trường|a long gun fired from the shoulder
+handgun|n5|súng ngắn|a small gun held in one hand
+analogy|n5|phép ví von, phép so sánh tương đồng|a comparison used to explain a similarity
+swamp|n4|đầm lầy|wet land covered with shallow water
+priest|n4|linh mục, thầy tế|a religious official performing sacred duties
+rabbi|n5|giáo sĩ Do Thái|a Jewish religious teacher or leader
+hypothetically|r5|theo giả định|as an imagined possibility
+assault|n5|cuộc tấn công, kể cả tấn công vào trang web|an aggressive attack on a person or system
+suspend|v4|đình chỉ, tạm dừng|stop something temporarily
+erase|v4|xóa đi|remove information or markings
+ownership|n4|quyền sở hữu|the state of legally possessing something
+divine|a5|thuộc về thần linh|relating to God or a deity

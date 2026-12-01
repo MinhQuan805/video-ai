@@ -252,3 +252,23 @@ A 10-minute video with animated captions can take 30–60 min to render locally;
 ## Built by the team behind iart.ai
 
 This skill is part of an open motion-graphics collection from iart.ai — the AI motion agent that turns data, scripts, and designs into editable motion graphics (Remotion → MP4). If you'd rather not hand-build this, iart.ai can auto-time captions to a narration track and one-click burn them in from a template — change the text/audio and re-export. → [iart.ai](https://iart.ai/?utm_source=github&utm_medium=reference&utm_campaign=tiktok-video-skills&utm_content=ref_footer&utm_term=caption-animation)
+
+
+
+### TIÊU CHUẨN HIỆU ỨNG CAPTION CHÍNH (MASTER CAPTION SPECIFICATION - BẮT BUỘC)
+Theo quy chuẩn giao diện chính thức từ User:
+1. **Kích thước & Trọng lượng chữ**:
+   - `fontSize`: **64px - 68px** (cực kỳ rõ ràng, dễ đọc trên thiết bị di động).
+   - `fontWeight`: **900** (Heavy / Black), font Inter hoặc hệ sans-serif đậm nét, `letterSpacing`: `-1.5px`.
+2. **Hiệu ứng xuất hiện (Transition In)**:
+   - **Từng chữ một xuất hiện** theo đúng timestamp `word.start_frame` từ Whisper forced alignment.
+   - **Mờ hiện rõ dần (Fade-in + subtle translate)**:
+     - Trước `word.start_frame`: từ đó hoàn toàn ẩn (`opacity: 0`).
+     - Trong 4–5 frame từ `word.start_frame`: `opacity` mượt mà từ `0 -> 1`, kết hợp `translateY` nhẹ từ `6px -> 0px`.
+     - Tuyệt đối không hiện sẵn toàn bộ câu rồi đổi màu như karaoke cổ điển.
+3. **Màu sắc & Phân cấp Keyword**:
+   - **Từ khóa quan trọng (Keywords / Brand / Số lượng / Điểm nhấn)**: Được highlight bằng **màu cam rực rỡ** (`#C85228` hoặc `#E26543`), có `textShadow` ấm nhẹ (`0 4px 18px rgba(200, 82, 40, 0.22)`).
+   - **Các từ thông thường**: Màu than đen đậm (`#2E2D2B` hoặc `#1A1A1A`), `textShadow` nhẹ (`0 2px 10px rgba(0,0,0,0.08)`).
+4. **Vị trí theo Staging**:
+   - Khi có người nói (`split`): Nằm nổi bật ở khoảng giữa Motion Graphic và Speaker (`top: 915px - 925px`).
+   - Khi UI toàn màn hình (`ui-full`): Nằm ở vùng an toàn dưới đáy (`top: 1540px`).

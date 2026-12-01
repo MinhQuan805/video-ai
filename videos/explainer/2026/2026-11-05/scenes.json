@@ -1,0 +1,111 @@
+{
+  "projectId": "tech-explainer-2026-11-5",
+  "title": "Nhân bản bất kỳ ứng dụng nào với Claude Code & Replica",
+  "visual_system": "tech-explainer",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 1417,
+  "scenes": [
+    {
+      "id": "scene-1",
+      "name": "Scene1_AppCloningSubscriptions",
+      "startFrame": 0,
+      "endFrame": 180,
+      "durationInFrames": 180,
+      "layout": "split-50-50",
+      "caption": "Giờ đây bạn đã có thể nhân bản bất kỳ ứng dụng nào bằng Claude Code, chấm dứt hoàn toàn cảnh phải chi tiền thuê bao hàng tháng.",
+      "activeWord": "nhân bản"
+    },
+    {
+      "id": "scene-2",
+      "name": "Scene2_ReplicaRepoReveal",
+      "startFrame": 180,
+      "endFrame": 305,
+      "durationInFrames": 125,
+      "layout": "split-50-50",
+      "caption": "Công cụ này có tên là Replica, không chỉ là một kho mã nguồn dịch ngược thông thường,",
+      "activeWord": "Replica"
+    },
+    {
+      "id": "scene-3",
+      "name": "Scene3_ElevenSkillsGrid",
+      "startFrame": 305,
+      "endFrame": 490,
+      "durationInFrames": 185,
+      "layout": "split-50-50",
+      "caption": "mà là bộ sưu tập 11 kỹ năng giúp bạn xây dựng phiên bản tốt hơn của bất kỳ app trả phí nào, hoàn toàn miễn phí.",
+      "activeWord": "11 kỹ năng"
+    },
+    {
+      "id": "scene-4",
+      "name": "Scene4_ClaudeInstallTarget",
+      "startFrame": 490,
+      "endFrame": 590,
+      "durationInFrames": 100,
+      "layout": "split-50-50",
+      "caption": "Bạn chỉ cần cài đặt vào Claude Code rồi trỏ nó tới ứng dụng mục tiêu.",
+      "activeWord": "cài đặt"
+    },
+    {
+      "id": "scene-5",
+      "name": "Scene5_MapScreensArchitecture",
+      "startFrame": 590,
+      "endFrame": 665,
+      "durationInFrames": 75,
+      "layout": "split-50-50",
+      "caption": "Đầu tiên, nó sẽ vẽ lại toàn bộ màn hình và tính năng.",
+      "activeWord": "vẽ lại"
+    },
+    {
+      "id": "scene-6",
+      "name": "Scene6_ReviewMiningFixes",
+      "startFrame": 665,
+      "endFrame": 865,
+      "durationInFrames": 200,
+      "layout": "split-50-50",
+      "caption": "Sau đó, nó tự đọc các đánh giá trên App Store, Google Play và cả Reddit để biết người dùng không thích điểm nào mà khắc phục.",
+      "activeWord": "đánh giá"
+    },
+    {
+      "id": "scene-7",
+      "name": "Scene7_RebuildingScreenByScreen",
+      "startFrame": 865,
+      "endFrame": 1040,
+      "durationInFrames": 175,
+      "layout": "ui-full",
+      "caption": "Tiếp theo, hệ thống bắt đầu dựng lại từng màn hình một, vừa tái tạo vừa tối ưu giải quyết tận gốc các vấn đề đó.",
+      "activeWord": "dựng lại"
+    },
+    {
+      "id": "scene-8",
+      "name": "Scene8_BackendAndTestingSuites",
+      "startFrame": 1040,
+      "endFrame": 1195,
+      "durationInFrames": 155,
+      "layout": "split-50-50",
+      "caption": "Thêm vào đó, nó còn thiết lập phần backend và kiểm thử mọi luồng hoạt động để sạch bóng lỗi.",
+      "activeWord": "backend"
+    },
+    {
+      "id": "scene-9",
+      "name": "Scene9_BrandAndPackaging",
+      "startFrame": 1195,
+      "endFrame": 1320,
+      "durationInFrames": 125,
+      "layout": "split-50-50",
+      "caption": "Cuối cùng, công cụ sẽ tự tạo bộ nhận diện thương hiệu riêng và đóng gói hoàn chỉnh,",
+      "activeWord": "thương hiệu riêng"
+    },
+    {
+      "id": "scene-10",
+      "name": "Scene10_OutroConclusion",
+      "startFrame": 1320,
+      "endFrame": 1417,
+      "durationInFrames": 97,
+      "layout": "split-50-50",
+      "caption": "mang đến cho bạn một ứng dụng tốt hơn và mang đậm dấu ấn của riêng mình.",
+      "activeWord": "dấu ấn"
+    }
+  ]
+}

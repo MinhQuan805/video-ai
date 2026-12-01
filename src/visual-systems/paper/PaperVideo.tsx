@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile } from "remotion";
-import scenesData from "../../../videos/vox/darwin/scenes.json";
+import scenesData from "../../../videos/vox/2026/2026-10-24/scenes.json";
 import { BigNumberScene } from "./BigNumberScene";
 import { ComparisonScene } from "./ComparisonScene";
 import { StepListScene } from "./StepListScene";

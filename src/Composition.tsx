@@ -1,6 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
-import { getActiveVideo } from "./videos/registry";
+import { getActiveVideo } from "../videos/registry";
 
 /**
  * VideoComponent - Bộ điều phối video toàn cục.

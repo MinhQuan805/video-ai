@@ -4,10 +4,15 @@ from pathlib import Path
 from pipeline.project import ROOT, data_hash, read_json, write_json
 
 
-def scaffold(project: Path, timeline: dict):
+def scaffold(project: Path, timeline: dict, visual_system: str = "paper"):
     destination = project / "edit/scenes.json"
     if destination.exists():
         return read_json(destination)
+
+    # Determine visual system from argument or project config
+    config = read_json(project / "project.json") if (project / "project.json").exists() else {}
+    chosen_system = config.get("visualSystem", visual_system)
+
     scenes = [{"id": f"scene-{i:03}", "startMs": a["startMs"], "endMs": a["endMs"], "anchorIds": [a["id"]],
                "coverage": "graphic", "status": "draft", "visualRationale": "", "primaryAction": "", "componentPath": "",
                "interactionIds": []} for i, a in enumerate(timeline["anchors"])]
@@ -15,14 +20,38 @@ def scaffold(project: Path, timeline: dict):
     for i, scene in enumerate(scenes):
         scene["startMs"] = 0 if i == 0 else scenes[i - 1]["endMs"]
         scene["endMs"] = timeline["durationMs"] if i == len(scenes) - 1 else timeline["anchors"][i + 1]["startMs"]
-    result = {"schemaVersion": 1, "status": "NEEDS_AUTHORING", "timelineHash": data_hash(timeline), "visualSystem": "paper", "scenes": scenes}
+    result = {"schemaVersion": 1, "status": "NEEDS_AUTHORING", "timelineHash": data_hash(timeline), "visualSystem": chosen_system, "scenes": scenes}
     write_json(destination, result)
+
+    # Trigger system-specific planning helpers
+    if chosen_system == "broll-curated":
+        from pipeline.creative.broll_matcher import build_broll_plan
+        from pipeline.creative.reference_sourcer import build_reference_plan
+        build_broll_plan(project, timeline)
+        build_reference_plan(project, timeline)
+    elif chosen_system == "talking-head-curated":
+        from pipeline.creative.reference_sourcer import build_reference_plan
+        build_reference_plan(project, timeline)
+
     brief = project / "edit/creative-brief.md"
     if not brief.exists():
-        brief.write_text("# Creative brief\n\nStatus: NEEDS_AUTHORING\n\n"
-                         "Paper continuation: #FAF8F5 / #1A1816 / #C6532A; Fraunces + Inter.\n"
-                         "Agent: choose the takeaway, visual rationale, primary actions and any new actor design from this raw.\n"
-                         "Use source-linked cues and the runtime; do not repeat every sentence as a static card.\n", encoding="utf-8")
+        if chosen_system == "talking-head-curated":
+            brief.write_text("# Creative brief: Talking Head Curated\n\nStatus: READY\n\n"
+                             "- Subject: Speaker on camera.\n"
+                             "- Motion Graphics: Lower-chest safe area (y: 1080-1560) only.\n"
+                             "- Style: Frosted glass pill tags, avatar thumbnails, checkmark/star badges, clean serif/sans typography.\n"
+                             "- Philosophy: Minimal, elegant, never occlude the speaker's face; illustrate key takeaways selectively.\n", encoding="utf-8")
+        elif chosen_system == "broll-curated":
+            brief.write_text("# Creative brief: B-Roll Curated\n\nStatus: READY\n\n"
+                             "- Background: Multi-camera dynamic B-roll rhythm (2.5s - 5s per shot, changing angles).\n"
+                             "- Motion Graphics: Center Float Cards for key references/mockups/diagrams with soft drop shadows.\n"
+                             "- Captions: Clean white text with subtle word fade-in, vibrant yellow (#FFE135) for key terms.\n"
+                             "- Automation: Auto-matched from user B-roll assets based on voice transcript semantics.\n", encoding="utf-8")
+        else:
+            brief.write_text("# Creative brief\n\nStatus: NEEDS_AUTHORING\n\n"
+                             "Paper continuation: #FAF8F5 / #1A1816 / #C6532A; Fraunces + Inter.\n"
+                             "Agent: choose the takeaway, visual rationale, primary actions and any new actor design from this raw.\n"
+                             "Use source-linked cues and the runtime; do not repeat every sentence as a static card.\n", encoding="utf-8")
     return result
 
 

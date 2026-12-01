@@ -14,6 +14,7 @@ from pipeline.audio.transcribe_raw import transcribe, measure_audio
 from pipeline.timing.build_timeline import build
 from pipeline.timing.resolve_motion import resolve
 from pipeline.creative.planning import scaffold, history_candidates, remember_candidates
+from pipeline.creative.synthesize import synthesize
 from pipeline.qa.prepare_checks import static_qa, fingerprint_project
 from pipeline.packaging.approval_packet import packet
 
@@ -28,6 +29,11 @@ def main(argv=None) -> int:
     prepare = sub.add_parser('prepare')
     prepare.add_argument('--project', required=True); prepare.add_argument('--model')
     prepare.add_argument('--allow-model-download', action='store_true')
+    prepare.add_argument('--visual-system', choices=['paper', 'talking-head-curated', 'broll-curated'], default='paper')
+    prepare.add_argument('--auto-synthesize', action='store_true', help='Automatically synthesize scenes with motion library components')
+    syn = sub.add_parser('synthesize')
+    syn.add_argument('--project', required=True)
+    syn.add_argument('--force', action='store_true')
     qa = sub.add_parser('qa'); qa.add_argument('--project', required=True); qa.add_argument('--typecheck', action='store_true')
     status = sub.add_parser('status'); status.add_argument('--project', required=True)
     args = parser.parse_args(argv)
@@ -46,11 +52,13 @@ def main(argv=None) -> int:
                 transcribe(project, args.model, args.allow_model_download)
                 timeline = build(project)
                 resolve(project, timeline)
-                plan = scaffold(project, timeline)
+                plan = scaffold(project, timeline, args.visual_system)
                 measure_audio(project)
                 public_path = mount(project)
                 matches = history_candidates(project, plan['scenes'])
                 write_json(project / 'analysis/design-history-check.json', matches)
+                if getattr(args, 'auto_synthesize', False):
+                    synthesize(project)
                 config = read_json(project / 'project.json')
                 config['state'] = 'NEEDS_CREATIVE_WORK' if plan.get('status') != 'authored' else 'IMPLEMENTED'
                 write_json(project / 'project.json', config)
@@ -58,6 +66,9 @@ def main(argv=None) -> int:
                     'Read script.md, timing.txt and edit/scenes.json; author the brief and scene plan using the skills.',
                     'Build project-local scene components using src/motion and src/interactions; write interaction specs when used.',
                     'Run qa --typecheck and fix failures until READY_FOR_APPROVAL. Do not stop at this scaffold or render.']}
+            elif args.command == 'synthesize':
+                syn_result = synthesize(project, getattr(args, 'force', False))
+                result = {'state': 'IMPLEMENTED', 'project': str(project), 'synthesize': syn_result}
             elif args.command == 'qa':
                 checked = static_qa(project, args.typecheck)
                 result = packet(project, checked)

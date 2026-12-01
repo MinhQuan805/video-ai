@@ -1,0 +1,1579 @@
+[
+  {
+    "id": "seg_01",
+    "text": "Giờ đây, bạn có thể nhân bản bất kỳ ứng dụng nào bằng Cloud Code, chấm dứt hoàn toàn cảnh phải chi tiền thuê bao hoàn thoảng.",
+    "start": 0.0,
+    "end": 5.86,
+    "startFrame": 0,
+    "endFrame": 176,
+    "words": [
+      {
+        "word": "Giờ",
+        "start": 0.0,
+        "end": 0.16,
+        "startFrame": 0,
+        "endFrame": 5
+      },
+      {
+        "word": "đây,",
+        "start": 0.16,
+        "end": 0.5,
+        "startFrame": 5,
+        "endFrame": 15
+      },
+      {
+        "word": "bạn",
+        "start": 0.6,
+        "end": 0.66,
+        "startFrame": 18,
+        "endFrame": 20
+      },
+      {
+        "word": "có",
+        "start": 0.66,
+        "end": 0.82,
+        "startFrame": 20,
+        "endFrame": 25
+      },
+      {
+        "word": "thể",
+        "start": 0.82,
+        "end": 0.98,
+        "startFrame": 25,
+        "endFrame": 29
+      },
+      {
+        "word": "nhân",
+        "start": 0.98,
+        "end": 1.18,
+        "startFrame": 29,
+        "endFrame": 35
+      },
+      {
+        "word": "bản",
+        "start": 1.18,
+        "end": 1.32,
+        "startFrame": 35,
+        "endFrame": 40
+      },
+      {
+        "word": "bất",
+        "start": 1.32,
+        "end": 1.58,
+        "startFrame": 40,
+        "endFrame": 47
+      },
+      {
+        "word": "kỳ",
+        "start": 1.58,
+        "end": 1.66,
+        "startFrame": 47,
+        "endFrame": 50
+      },
+      {
+        "word": "ứng",
+        "start": 1.66,
+        "end": 1.84,
+        "startFrame": 50,
+        "endFrame": 55
+      },
+      {
+        "word": "dụng",
+        "start": 1.84,
+        "end": 1.94,
+        "startFrame": 55,
+        "endFrame": 58
+      },
+      {
+        "word": "nào",
+        "start": 1.94,
+        "end": 2.18,
+        "startFrame": 58,
+        "endFrame": 65
+      },
+      {
+        "word": "bằng",
+        "start": 2.18,
+        "end": 2.36,
+        "startFrame": 65,
+        "endFrame": 71
+      },
+      {
+        "word": "Cloud",
+        "start": 2.36,
+        "end": 2.62,
+        "startFrame": 71,
+        "endFrame": 79
+      },
+      {
+        "word": "Code,",
+        "start": 2.62,
+        "end": 3.04,
+        "startFrame": 79,
+        "endFrame": 91
+      },
+      {
+        "word": "chấm",
+        "start": 3.22,
+        "end": 3.36,
+        "startFrame": 97,
+        "endFrame": 101
+      },
+      {
+        "word": "dứt",
+        "start": 3.36,
+        "end": 3.52,
+        "startFrame": 101,
+        "endFrame": 106
+      },
+      {
+        "word": "hoàn",
+        "start": 3.52,
+        "end": 3.78,
+        "startFrame": 106,
+        "endFrame": 113
+      },
+      {
+        "word": "toàn",
+        "start": 3.78,
+        "end": 3.94,
+        "startFrame": 113,
+        "endFrame": 118
+      },
+      {
+        "word": "cảnh",
+        "start": 3.94,
+        "end": 4.22,
+        "startFrame": 118,
+        "endFrame": 127
+      },
+      {
+        "word": "phải",
+        "start": 4.22,
+        "end": 4.46,
+        "startFrame": 127,
+        "endFrame": 134
+      },
+      {
+        "word": "chi",
+        "start": 4.46,
+        "end": 4.66,
+        "startFrame": 134,
+        "endFrame": 140
+      },
+      {
+        "word": "tiền",
+        "start": 4.66,
+        "end": 4.84,
+        "startFrame": 140,
+        "endFrame": 145
+      },
+      {
+        "word": "theo",
+        "start": 4.84,
+        "end": 5.0,
+        "startFrame": 145,
+        "endFrame": 150
+      },
+      {
+        "word": "bao",
+        "start": 5.0,
+        "end": 5.14,
+        "startFrame": 150,
+        "endFrame": 154
+      },
+      {
+        "word": "hoàn",
+        "start": 5.14,
+        "end": 5.44,
+        "startFrame": 154,
+        "endFrame": 163
+      },
+      {
+        "word": "thoảng.",
+        "start": 5.44,
+        "end": 5.86,
+        "startFrame": 163,
+        "endFrame": 176
+      }
+    ]
+  },
+  {
+    "id": "seg_02",
+    "text": "Cống cụ này có tên là Replica, không chỉ là một kho mạng nguồn dịch ngược thông thường,",
+    "start": 6.0,
+    "end": 10.02,
+    "startFrame": 180,
+    "endFrame": 301,
+    "words": [
+      {
+        "word": "Cống",
+        "start": 6.0,
+        "end": 6.1,
+        "startFrame": 180,
+        "endFrame": 183
+      },
+      {
+        "word": "cụ",
+        "start": 6.1,
+        "end": 6.24,
+        "startFrame": 183,
+        "endFrame": 187
+      },
+      {
+        "word": "này",
+        "start": 6.24,
+        "end": 6.4,
+        "startFrame": 187,
+        "endFrame": 192
+      },
+      {
+        "word": "có",
+        "start": 6.4,
+        "end": 6.56,
+        "startFrame": 192,
+        "endFrame": 197
+      },
+      {
+        "word": "tên",
+        "start": 6.56,
+        "end": 6.72,
+        "startFrame": 197,
+        "endFrame": 202
+      },
+      {
+        "word": "là",
+        "start": 6.72,
+        "end": 6.98,
+        "startFrame": 202,
+        "endFrame": 209
+      },
+      {
+        "word": "Replica,",
+        "start": 6.98,
+        "end": 7.7,
+        "startFrame": 209,
+        "endFrame": 231
+      },
+      {
+        "word": "không",
+        "start": 7.9,
+        "end": 8.0,
+        "startFrame": 237,
+        "endFrame": 240
+      },
+      {
+        "word": "chỉ",
+        "start": 8.0,
+        "end": 8.18,
+        "startFrame": 240,
+        "endFrame": 245
+      },
+      {
+        "word": "là",
+        "start": 8.18,
+        "end": 8.34,
+        "startFrame": 245,
+        "endFrame": 250
+      },
+      {
+        "word": "một",
+        "start": 8.34,
+        "end": 8.46,
+        "startFrame": 250,
+        "endFrame": 254
+      },
+      {
+        "word": "kho",
+        "start": 8.46,
+        "end": 8.66,
+        "startFrame": 254,
+        "endFrame": 260
+      },
+      {
+        "word": "mạng",
+        "start": 8.66,
+        "end": 8.88,
+        "startFrame": 260,
+        "endFrame": 266
+      },
+      {
+        "word": "nguồn",
+        "start": 8.88,
+        "end": 9.1,
+        "startFrame": 266,
+        "endFrame": 273
+      },
+      {
+        "word": "dịch",
+        "start": 9.1,
+        "end": 9.24,
+        "startFrame": 273,
+        "endFrame": 277
+      },
+      {
+        "word": "ngược",
+        "start": 9.24,
+        "end": 9.46,
+        "startFrame": 277,
+        "endFrame": 284
+      },
+      {
+        "word": "thông",
+        "start": 9.46,
+        "end": 9.74,
+        "startFrame": 284,
+        "endFrame": 292
+      },
+      {
+        "word": "thường,",
+        "start": 9.74,
+        "end": 10.02,
+        "startFrame": 292,
+        "endFrame": 301
+      }
+    ]
+  },
+  {
+    "id": "seg_03",
+    "text": "mà là bộ xưu tập 11 kỹ năng giúp bạn xây dựng phi mạng tốt hơn của bất kỳ app trả phí nào và hoàn toàn miễn phí.",
+    "start": 10.18,
+    "end": 16.14,
+    "startFrame": 305,
+    "endFrame": 484,
+    "words": [
+      {
+        "word": "mà",
+        "start": 10.18,
+        "end": 10.24,
+        "startFrame": 305,
+        "endFrame": 307
+      },
+      {
+        "word": "là",
+        "start": 10.24,
+        "end": 10.42,
+        "startFrame": 307,
+        "endFrame": 313
+      },
+      {
+        "word": "bộ",
+        "start": 10.42,
+        "end": 10.62,
+        "startFrame": 313,
+        "endFrame": 319
+      },
+      {
+        "word": "xưu",
+        "start": 10.62,
+        "end": 10.86,
+        "startFrame": 319,
+        "endFrame": 326
+      },
+      {
+        "word": "tập",
+        "start": 10.86,
+        "end": 10.96,
+        "startFrame": 326,
+        "endFrame": 329
+      },
+      {
+        "word": "11",
+        "start": 10.96,
+        "end": 11.32,
+        "startFrame": 329,
+        "endFrame": 340
+      },
+      {
+        "word": "kỹ",
+        "start": 11.32,
+        "end": 11.58,
+        "startFrame": 340,
+        "endFrame": 347
+      },
+      {
+        "word": "năng",
+        "start": 11.58,
+        "end": 11.66,
+        "startFrame": 347,
+        "endFrame": 350
+      },
+      {
+        "word": "giúp",
+        "start": 11.66,
+        "end": 11.84,
+        "startFrame": 350,
+        "endFrame": 355
+      },
+      {
+        "word": "bạn",
+        "start": 11.84,
+        "end": 12.06,
+        "startFrame": 355,
+        "endFrame": 362
+      },
+      {
+        "word": "xây",
+        "start": 12.06,
+        "end": 12.38,
+        "startFrame": 362,
+        "endFrame": 371
+      },
+      {
+        "word": "dựng",
+        "start": 12.38,
+        "end": 12.42,
+        "startFrame": 371,
+        "endFrame": 373
+      },
+      {
+        "word": "phi",
+        "start": 12.42,
+        "end": 12.7,
+        "startFrame": 373,
+        "endFrame": 381
+      },
+      {
+        "word": "mạng",
+        "start": 12.7,
+        "end": 12.84,
+        "startFrame": 381,
+        "endFrame": 385
+      },
+      {
+        "word": "tốt",
+        "start": 12.84,
+        "end": 13.06,
+        "startFrame": 385,
+        "endFrame": 392
+      },
+      {
+        "word": "hơn",
+        "start": 13.06,
+        "end": 13.24,
+        "startFrame": 392,
+        "endFrame": 397
+      },
+      {
+        "word": "của",
+        "start": 13.24,
+        "end": 13.44,
+        "startFrame": 397,
+        "endFrame": 403
+      },
+      {
+        "word": "bất",
+        "start": 13.44,
+        "end": 13.68,
+        "startFrame": 403,
+        "endFrame": 410
+      },
+      {
+        "word": "kỳ",
+        "start": 13.68,
+        "end": 13.72,
+        "startFrame": 410,
+        "endFrame": 412
+      },
+      {
+        "word": "app",
+        "start": 13.72,
+        "end": 13.98,
+        "startFrame": 412,
+        "endFrame": 419
+      },
+      {
+        "word": "trả",
+        "start": 13.98,
+        "end": 14.16,
+        "startFrame": 419,
+        "endFrame": 425
+      },
+      {
+        "word": "phí",
+        "start": 14.16,
+        "end": 14.32,
+        "startFrame": 425,
+        "endFrame": 430
+      },
+      {
+        "word": "nào",
+        "start": 14.32,
+        "end": 14.74,
+        "startFrame": 430,
+        "endFrame": 442
+      },
+      {
+        "word": "và",
+        "start": 14.74,
+        "end": 15.08,
+        "startFrame": 442,
+        "endFrame": 452
+      },
+      {
+        "word": "hoàn",
+        "start": 15.08,
+        "end": 15.32,
+        "startFrame": 452,
+        "endFrame": 460
+      },
+      {
+        "word": "toàn",
+        "start": 15.32,
+        "end": 15.46,
+        "startFrame": 460,
+        "endFrame": 464
+      },
+      {
+        "word": "miễn",
+        "start": 15.46,
+        "end": 15.74,
+        "startFrame": 464,
+        "endFrame": 472
+      },
+      {
+        "word": "phí.",
+        "start": 15.74,
+        "end": 16.14,
+        "startFrame": 472,
+        "endFrame": 484
+      }
+    ]
+  },
+  {
+    "id": "seg_04",
+    "text": "Bạn chỉ cần cài đặt vào Cloud Code, rồi chọn nó tới ứng dụng mục tiêu.",
+    "start": 16.36,
+    "end": 19.54,
+    "startFrame": 491,
+    "endFrame": 586,
+    "words": [
+      {
+        "word": "Bạn",
+        "start": 16.36,
+        "end": 16.5,
+        "startFrame": 491,
+        "endFrame": 495
+      },
+      {
+        "word": "chỉ",
+        "start": 16.5,
+        "end": 16.72,
+        "startFrame": 495,
+        "endFrame": 502
+      },
+      {
+        "word": "cần",
+        "start": 16.72,
+        "end": 16.88,
+        "startFrame": 502,
+        "endFrame": 506
+      },
+      {
+        "word": "cài",
+        "start": 16.88,
+        "end": 17.04,
+        "startFrame": 506,
+        "endFrame": 511
+      },
+      {
+        "word": "đặt",
+        "start": 17.04,
+        "end": 17.16,
+        "startFrame": 511,
+        "endFrame": 515
+      },
+      {
+        "word": "vào",
+        "start": 17.16,
+        "end": 17.34,
+        "startFrame": 515,
+        "endFrame": 520
+      },
+      {
+        "word": "Cloud",
+        "start": 17.34,
+        "end": 17.66,
+        "startFrame": 520,
+        "endFrame": 530
+      },
+      {
+        "word": "Code,",
+        "start": 17.66,
+        "end": 17.9,
+        "startFrame": 530,
+        "endFrame": 537
+      },
+      {
+        "word": "rồi",
+        "start": 18.12,
+        "end": 18.24,
+        "startFrame": 544,
+        "endFrame": 547
+      },
+      {
+        "word": "chọn",
+        "start": 18.24,
+        "end": 18.4,
+        "startFrame": 547,
+        "endFrame": 552
+      },
+      {
+        "word": "nó",
+        "start": 18.4,
+        "end": 18.58,
+        "startFrame": 552,
+        "endFrame": 557
+      },
+      {
+        "word": "tới",
+        "start": 18.58,
+        "end": 18.72,
+        "startFrame": 557,
+        "endFrame": 562
+      },
+      {
+        "word": "ứng",
+        "start": 18.72,
+        "end": 18.92,
+        "startFrame": 562,
+        "endFrame": 568
+      },
+      {
+        "word": "dụng",
+        "start": 18.92,
+        "end": 18.94,
+        "startFrame": 568,
+        "endFrame": 568
+      },
+      {
+        "word": "mục",
+        "start": 18.94,
+        "end": 19.22,
+        "startFrame": 568,
+        "endFrame": 577
+      },
+      {
+        "word": "tiêu.",
+        "start": 19.22,
+        "end": 19.54,
+        "startFrame": 577,
+        "endFrame": 586
+      }
+    ]
+  },
+  {
+    "id": "seg_05",
+    "text": "Đầu tiên, nó sẽ vẽ lại toàn bộ màn hình và tính năng.",
+    "start": 19.7,
+    "end": 22.18,
+    "startFrame": 591,
+    "endFrame": 665,
+    "words": [
+      {
+        "word": "Đầu",
+        "start": 19.7,
+        "end": 19.86,
+        "startFrame": 591,
+        "endFrame": 596
+      },
+      {
+        "word": "tiên,",
+        "start": 19.86,
+        "end": 20.2,
+        "startFrame": 596,
+        "endFrame": 606
+      },
+      {
+        "word": "nó",
+        "start": 20.26,
+        "end": 20.38,
+        "startFrame": 608,
+        "endFrame": 611
+      },
+      {
+        "word": "sẽ",
+        "start": 20.38,
+        "end": 20.58,
+        "startFrame": 611,
+        "endFrame": 617
+      },
+      {
+        "word": "vẽ",
+        "start": 20.58,
+        "end": 20.68,
+        "startFrame": 617,
+        "endFrame": 620
+      },
+      {
+        "word": "lại",
+        "start": 20.68,
+        "end": 20.86,
+        "startFrame": 620,
+        "endFrame": 626
+      },
+      {
+        "word": "toàn",
+        "start": 20.86,
+        "end": 21.06,
+        "startFrame": 626,
+        "endFrame": 632
+      },
+      {
+        "word": "bộ",
+        "start": 21.06,
+        "end": 21.24,
+        "startFrame": 632,
+        "endFrame": 637
+      },
+      {
+        "word": "màn",
+        "start": 21.24,
+        "end": 21.48,
+        "startFrame": 637,
+        "endFrame": 644
+      },
+      {
+        "word": "hình",
+        "start": 21.48,
+        "end": 21.58,
+        "startFrame": 644,
+        "endFrame": 647
+      },
+      {
+        "word": "và",
+        "start": 21.58,
+        "end": 21.74,
+        "startFrame": 647,
+        "endFrame": 652
+      },
+      {
+        "word": "tính",
+        "start": 21.74,
+        "end": 21.92,
+        "startFrame": 652,
+        "endFrame": 658
+      },
+      {
+        "word": "năng.",
+        "start": 21.92,
+        "end": 22.18,
+        "startFrame": 658,
+        "endFrame": 665
+      }
+    ]
+  },
+  {
+    "id": "seg_06",
+    "text": "Sau đó, nó tự đọc đọc các đinh giá trên App Store, Google Play và Reddit để biết người dùng không thích điểm nào mà khắc phục.",
+    "start": 22.18,
+    "end": 28.66,
+    "startFrame": 665,
+    "endFrame": 860,
+    "words": [
+      {
+        "word": "Sau",
+        "start": 22.18,
+        "end": 22.44,
+        "startFrame": 665,
+        "endFrame": 673
+      },
+      {
+        "word": "đó,",
+        "start": 22.44,
+        "end": 22.72,
+        "startFrame": 673,
+        "endFrame": 682
+      },
+      {
+        "word": "nó",
+        "start": 22.92,
+        "end": 22.96,
+        "startFrame": 688,
+        "endFrame": 689
+      },
+      {
+        "word": "tự",
+        "start": 22.96,
+        "end": 23.14,
+        "startFrame": 689,
+        "endFrame": 694
+      },
+      {
+        "word": "đọc",
+        "start": 23.14,
+        "end": 23.32,
+        "startFrame": 694,
+        "endFrame": 700
+      },
+      {
+        "word": "đọc",
+        "start": 23.32,
+        "end": 23.52,
+        "startFrame": 700,
+        "endFrame": 706
+      },
+      {
+        "word": "các",
+        "start": 23.52,
+        "end": 23.66,
+        "startFrame": 706,
+        "endFrame": 710
+      },
+      {
+        "word": "đinh",
+        "start": 23.66,
+        "end": 23.88,
+        "startFrame": 710,
+        "endFrame": 716
+      },
+      {
+        "word": "giá",
+        "start": 23.88,
+        "end": 24.02,
+        "startFrame": 716,
+        "endFrame": 721
+      },
+      {
+        "word": "trên",
+        "start": 24.02,
+        "end": 24.18,
+        "startFrame": 721,
+        "endFrame": 725
+      },
+      {
+        "word": "App",
+        "start": 24.18,
+        "end": 24.4,
+        "startFrame": 725,
+        "endFrame": 732
+      },
+      {
+        "word": "Store,",
+        "start": 24.4,
+        "end": 24.72,
+        "startFrame": 732,
+        "endFrame": 742
+      },
+      {
+        "word": "Google",
+        "start": 25.0,
+        "end": 25.14,
+        "startFrame": 750,
+        "endFrame": 754
+      },
+      {
+        "word": "Play",
+        "start": 25.14,
+        "end": 25.42,
+        "startFrame": 754,
+        "endFrame": 763
+      },
+      {
+        "word": "và",
+        "start": 25.42,
+        "end": 25.6,
+        "startFrame": 763,
+        "endFrame": 768
+      },
+      {
+        "word": "Reddit",
+        "start": 25.6,
+        "end": 26.16,
+        "startFrame": 768,
+        "endFrame": 785
+      },
+      {
+        "word": "để",
+        "start": 26.16,
+        "end": 26.32,
+        "startFrame": 785,
+        "endFrame": 790
+      },
+      {
+        "word": "biết",
+        "start": 26.32,
+        "end": 26.54,
+        "startFrame": 790,
+        "endFrame": 796
+      },
+      {
+        "word": "người",
+        "start": 26.54,
+        "end": 26.82,
+        "startFrame": 796,
+        "endFrame": 805
+      },
+      {
+        "word": "dùng",
+        "start": 26.82,
+        "end": 27.02,
+        "startFrame": 805,
+        "endFrame": 811
+      },
+      {
+        "word": "không",
+        "start": 27.02,
+        "end": 27.28,
+        "startFrame": 811,
+        "endFrame": 818
+      },
+      {
+        "word": "thích",
+        "start": 27.28,
+        "end": 27.4,
+        "startFrame": 818,
+        "endFrame": 822
+      },
+      {
+        "word": "điểm",
+        "start": 27.4,
+        "end": 27.64,
+        "startFrame": 822,
+        "endFrame": 829
+      },
+      {
+        "word": "nào",
+        "start": 27.64,
+        "end": 27.98,
+        "startFrame": 829,
+        "endFrame": 839
+      },
+      {
+        "word": "mà",
+        "start": 27.98,
+        "end": 28.22,
+        "startFrame": 839,
+        "endFrame": 847
+      },
+      {
+        "word": "khắc",
+        "start": 28.22,
+        "end": 28.42,
+        "startFrame": 847,
+        "endFrame": 853
+      },
+      {
+        "word": "phục.",
+        "start": 28.42,
+        "end": 28.66,
+        "startFrame": 853,
+        "endFrame": 860
+      }
+    ]
+  },
+  {
+    "id": "seg_07",
+    "text": "Tiếp theo, hệ thống bắt đầu dừng lại từng màn hình một, vừa tải tạo, vừa tối ưu giải quyết tận gốc các vấn đề đó.",
+    "start": 28.78,
+    "end": 34.58,
+    "startFrame": 863,
+    "endFrame": 1037,
+    "words": [
+      {
+        "word": "Tiếp",
+        "start": 28.78,
+        "end": 28.94,
+        "startFrame": 863,
+        "endFrame": 868
+      },
+      {
+        "word": "theo,",
+        "start": 28.94,
+        "end": 29.14,
+        "startFrame": 868,
+        "endFrame": 874
+      },
+      {
+        "word": "hệ",
+        "start": 29.42,
+        "end": 29.5,
+        "startFrame": 883,
+        "endFrame": 885
+      },
+      {
+        "word": "thống",
+        "start": 29.5,
+        "end": 29.6,
+        "startFrame": 885,
+        "endFrame": 888
+      },
+      {
+        "word": "bắt",
+        "start": 29.6,
+        "end": 29.86,
+        "startFrame": 888,
+        "endFrame": 896
+      },
+      {
+        "word": "đầu",
+        "start": 29.86,
+        "end": 30.0,
+        "startFrame": 896,
+        "endFrame": 900
+      },
+      {
+        "word": "dừng",
+        "start": 30.0,
+        "end": 30.18,
+        "startFrame": 900,
+        "endFrame": 905
+      },
+      {
+        "word": "lại",
+        "start": 30.18,
+        "end": 30.36,
+        "startFrame": 905,
+        "endFrame": 911
+      },
+      {
+        "word": "từng",
+        "start": 30.36,
+        "end": 30.64,
+        "startFrame": 911,
+        "endFrame": 919
+      },
+      {
+        "word": "màn",
+        "start": 30.64,
+        "end": 30.76,
+        "startFrame": 919,
+        "endFrame": 923
+      },
+      {
+        "word": "hình",
+        "start": 30.76,
+        "end": 30.96,
+        "startFrame": 923,
+        "endFrame": 929
+      },
+      {
+        "word": "một,",
+        "start": 30.96,
+        "end": 31.38,
+        "startFrame": 929,
+        "endFrame": 941
+      },
+      {
+        "word": "vừa",
+        "start": 31.56,
+        "end": 31.68,
+        "startFrame": 947,
+        "endFrame": 950
+      },
+      {
+        "word": "tải",
+        "start": 31.68,
+        "end": 31.9,
+        "startFrame": 950,
+        "endFrame": 957
+      },
+      {
+        "word": "tạo,",
+        "start": 31.9,
+        "end": 32.12,
+        "startFrame": 957,
+        "endFrame": 964
+      },
+      {
+        "word": "vừa",
+        "start": 32.26,
+        "end": 32.38,
+        "startFrame": 968,
+        "endFrame": 971
+      },
+      {
+        "word": "tối",
+        "start": 32.38,
+        "end": 32.6,
+        "startFrame": 971,
+        "endFrame": 978
+      },
+      {
+        "word": "ưu",
+        "start": 32.6,
+        "end": 32.8,
+        "startFrame": 978,
+        "endFrame": 984
+      },
+      {
+        "word": "giải",
+        "start": 32.8,
+        "end": 32.98,
+        "startFrame": 984,
+        "endFrame": 989
+      },
+      {
+        "word": "quyết",
+        "start": 32.98,
+        "end": 33.16,
+        "startFrame": 989,
+        "endFrame": 995
+      },
+      {
+        "word": "tận",
+        "start": 33.16,
+        "end": 33.38,
+        "startFrame": 995,
+        "endFrame": 1001
+      },
+      {
+        "word": "gốc",
+        "start": 33.38,
+        "end": 33.62,
+        "startFrame": 1001,
+        "endFrame": 1009
+      },
+      {
+        "word": "các",
+        "start": 33.62,
+        "end": 33.82,
+        "startFrame": 1009,
+        "endFrame": 1015
+      },
+      {
+        "word": "vấn",
+        "start": 33.82,
+        "end": 34.1,
+        "startFrame": 1015,
+        "endFrame": 1023
+      },
+      {
+        "word": "đề",
+        "start": 34.1,
+        "end": 34.2,
+        "startFrame": 1023,
+        "endFrame": 1026
+      },
+      {
+        "word": "đó.",
+        "start": 34.2,
+        "end": 34.58,
+        "startFrame": 1026,
+        "endFrame": 1037
+      }
+    ]
+  },
+  {
+    "id": "seg_08",
+    "text": "Thêm vào đó, nó còn thiết lập phân back-in và kiểm thử mọi luồng hoạt động để sạch bóng lỗi.",
+    "start": 34.76,
+    "end": 39.48,
+    "startFrame": 1043,
+    "endFrame": 1184,
+    "words": [
+      {
+        "word": "Thêm",
+        "start": 34.76,
+        "end": 34.92,
+        "startFrame": 1043,
+        "endFrame": 1048
+      },
+      {
+        "word": "vào",
+        "start": 34.92,
+        "end": 35.08,
+        "startFrame": 1048,
+        "endFrame": 1052
+      },
+      {
+        "word": "đó,",
+        "start": 35.08,
+        "end": 35.3,
+        "startFrame": 1052,
+        "endFrame": 1059
+      },
+      {
+        "word": "nó",
+        "start": 35.42,
+        "end": 35.54,
+        "startFrame": 1063,
+        "endFrame": 1066
+      },
+      {
+        "word": "còn",
+        "start": 35.54,
+        "end": 35.74,
+        "startFrame": 1066,
+        "endFrame": 1072
+      },
+      {
+        "word": "thiết",
+        "start": 35.74,
+        "end": 35.92,
+        "startFrame": 1072,
+        "endFrame": 1078
+      },
+      {
+        "word": "lập",
+        "start": 35.92,
+        "end": 36.08,
+        "startFrame": 1078,
+        "endFrame": 1082
+      },
+      {
+        "word": "phân",
+        "start": 36.08,
+        "end": 36.28,
+        "startFrame": 1082,
+        "endFrame": 1088
+      },
+      {
+        "word": "back",
+        "start": 36.28,
+        "end": 36.54,
+        "startFrame": 1088,
+        "endFrame": 1096
+      },
+      {
+        "word": "-in",
+        "start": 36.54,
+        "end": 36.7,
+        "startFrame": 1096,
+        "endFrame": 1101
+      },
+      {
+        "word": "và",
+        "start": 36.7,
+        "end": 36.92,
+        "startFrame": 1101,
+        "endFrame": 1108
+      },
+      {
+        "word": "kiểm",
+        "start": 36.92,
+        "end": 37.18,
+        "startFrame": 1108,
+        "endFrame": 1115
+      },
+      {
+        "word": "thử",
+        "start": 37.18,
+        "end": 37.36,
+        "startFrame": 1115,
+        "endFrame": 1121
+      },
+      {
+        "word": "mọi",
+        "start": 37.36,
+        "end": 37.6,
+        "startFrame": 1121,
+        "endFrame": 1128
+      },
+      {
+        "word": "luồng",
+        "start": 37.6,
+        "end": 37.78,
+        "startFrame": 1128,
+        "endFrame": 1133
+      },
+      {
+        "word": "hoạt",
+        "start": 37.78,
+        "end": 37.98,
+        "startFrame": 1133,
+        "endFrame": 1139
+      },
+      {
+        "word": "động",
+        "start": 37.98,
+        "end": 38.18,
+        "startFrame": 1139,
+        "endFrame": 1145
+      },
+      {
+        "word": "để",
+        "start": 38.18,
+        "end": 38.74,
+        "startFrame": 1145,
+        "endFrame": 1162
+      },
+      {
+        "word": "sạch",
+        "start": 38.74,
+        "end": 39.02,
+        "startFrame": 1162,
+        "endFrame": 1171
+      },
+      {
+        "word": "bóng",
+        "start": 39.02,
+        "end": 39.28,
+        "startFrame": 1171,
+        "endFrame": 1178
+      },
+      {
+        "word": "lỗi.",
+        "start": 39.28,
+        "end": 39.48,
+        "startFrame": 1178,
+        "endFrame": 1184
+      }
+    ]
+  },
+  {
+    "id": "seg_09",
+    "text": "Cuối cùng, công cụ sẽ tự tạo bộ nhân diện thương hiệu riêng và đóng gó hành chỉnh,",
+    "start": 40.1,
+    "end": 43.98,
+    "startFrame": 1203,
+    "endFrame": 1319,
+    "words": [
+      {
+        "word": "Cuối",
+        "start": 40.1,
+        "end": 40.3,
+        "startFrame": 1203,
+        "endFrame": 1209
+      },
+      {
+        "word": "cùng,",
+        "start": 40.3,
+        "end": 40.54,
+        "startFrame": 1209,
+        "endFrame": 1216
+      },
+      {
+        "word": "công",
+        "start": 40.62,
+        "end": 40.72,
+        "startFrame": 1219,
+        "endFrame": 1222
+      },
+      {
+        "word": "cụ",
+        "start": 40.72,
+        "end": 40.88,
+        "startFrame": 1222,
+        "endFrame": 1226
+      },
+      {
+        "word": "sẽ",
+        "start": 40.88,
+        "end": 41.08,
+        "startFrame": 1226,
+        "endFrame": 1232
+      },
+      {
+        "word": "tự",
+        "start": 41.08,
+        "end": 41.26,
+        "startFrame": 1232,
+        "endFrame": 1238
+      },
+      {
+        "word": "tạo",
+        "start": 41.26,
+        "end": 41.42,
+        "startFrame": 1238,
+        "endFrame": 1243
+      },
+      {
+        "word": "bộ",
+        "start": 41.42,
+        "end": 41.62,
+        "startFrame": 1243,
+        "endFrame": 1249
+      },
+      {
+        "word": "nhân",
+        "start": 41.62,
+        "end": 41.8,
+        "startFrame": 1249,
+        "endFrame": 1254
+      },
+      {
+        "word": "diện",
+        "start": 41.8,
+        "end": 42.0,
+        "startFrame": 1254,
+        "endFrame": 1260
+      },
+      {
+        "word": "thương",
+        "start": 42.0,
+        "end": 42.16,
+        "startFrame": 1260,
+        "endFrame": 1265
+      },
+      {
+        "word": "hiệu",
+        "start": 42.16,
+        "end": 42.36,
+        "startFrame": 1265,
+        "endFrame": 1271
+      },
+      {
+        "word": "riêng",
+        "start": 42.36,
+        "end": 42.76,
+        "startFrame": 1271,
+        "endFrame": 1283
+      },
+      {
+        "word": "và",
+        "start": 42.76,
+        "end": 42.94,
+        "startFrame": 1283,
+        "endFrame": 1288
+      },
+      {
+        "word": "đóng",
+        "start": 42.94,
+        "end": 43.16,
+        "startFrame": 1288,
+        "endFrame": 1295
+      },
+      {
+        "word": "gó",
+        "start": 43.16,
+        "end": 43.28,
+        "startFrame": 1295,
+        "endFrame": 1298
+      },
+      {
+        "word": "hành",
+        "start": 43.28,
+        "end": 43.56,
+        "startFrame": 1298,
+        "endFrame": 1307
+      },
+      {
+        "word": "chỉnh,",
+        "start": 43.56,
+        "end": 43.98,
+        "startFrame": 1307,
+        "endFrame": 1319
+      }
+    ]
+  },
+  {
+    "id": "seg_10",
+    "text": "mang đến cho bạn một ứng dụng tốt hơn và mang đậm dấu ấn của riêng mình.",
+    "start": 44.06,
+    "end": 47.06,
+    "startFrame": 1322,
+    "endFrame": 1412,
+    "words": [
+      {
+        "word": "mang",
+        "start": 44.06,
+        "end": 44.14,
+        "startFrame": 1322,
+        "endFrame": 1324
+      },
+      {
+        "word": "đến",
+        "start": 44.14,
+        "end": 44.28,
+        "startFrame": 1324,
+        "endFrame": 1328
+      },
+      {
+        "word": "cho",
+        "start": 44.28,
+        "end": 44.42,
+        "startFrame": 1328,
+        "endFrame": 1333
+      },
+      {
+        "word": "bạn",
+        "start": 44.42,
+        "end": 44.54,
+        "startFrame": 1333,
+        "endFrame": 1336
+      },
+      {
+        "word": "một",
+        "start": 44.54,
+        "end": 44.7,
+        "startFrame": 1336,
+        "endFrame": 1341
+      },
+      {
+        "word": "ứng",
+        "start": 44.7,
+        "end": 44.88,
+        "startFrame": 1341,
+        "endFrame": 1346
+      },
+      {
+        "word": "dụng",
+        "start": 44.88,
+        "end": 45.12,
+        "startFrame": 1346,
+        "endFrame": 1354
+      },
+      {
+        "word": "tốt",
+        "start": 45.12,
+        "end": 45.24,
+        "startFrame": 1354,
+        "endFrame": 1357
+      },
+      {
+        "word": "hơn",
+        "start": 45.24,
+        "end": 45.54,
+        "startFrame": 1357,
+        "endFrame": 1366
+      },
+      {
+        "word": "và",
+        "start": 45.54,
+        "end": 45.84,
+        "startFrame": 1366,
+        "endFrame": 1375
+      },
+      {
+        "word": "mang",
+        "start": 45.84,
+        "end": 46.04,
+        "startFrame": 1375,
+        "endFrame": 1381
+      },
+      {
+        "word": "đậm",
+        "start": 46.04,
+        "end": 46.28,
+        "startFrame": 1381,
+        "endFrame": 1388
+      },
+      {
+        "word": "dấu",
+        "start": 46.28,
+        "end": 46.38,
+        "startFrame": 1388,
+        "endFrame": 1391
+      },
+      {
+        "word": "ấn",
+        "start": 46.38,
+        "end": 46.54,
+        "startFrame": 1391,
+        "endFrame": 1396
+      },
+      {
+        "word": "của",
+        "start": 46.54,
+        "end": 46.72,
+        "startFrame": 1396,
+        "endFrame": 1402
+      },
+      {
+        "word": "riêng",
+        "start": 46.72,
+        "end": 46.92,
+        "startFrame": 1402,
+        "endFrame": 1408
+      },
+      {
+        "word": "mình.",
+        "start": 46.92,
+        "end": 47.06,
+        "startFrame": 1408,
+        "endFrame": 1412
+      }
+    ]
+  }
+]

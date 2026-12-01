@@ -1,6 +1,6 @@
 import path from "path";
 import fs from "fs";
-import { bundle } from "@remotion/bundler";
+import { bundle } from "../render/bundle.mjs";
 import { renderStill, selectComposition } from "@remotion/renderer";
 import { fileURLToPath } from "url";
 

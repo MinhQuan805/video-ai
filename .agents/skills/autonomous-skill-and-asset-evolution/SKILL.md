@@ -30,6 +30,10 @@ fallback hợp lệ và thiếu đầu vào đó thật sự chặn video.
 
 ## Quy trình mặc định
 
+0. **Rà soát ảnh tham chiếu & input người dùng (Mandatory Reference Audit)**:
+   - Trước khi tạo bất kỳ component nào, kiểm tra toàn bộ ảnh chụp màn hình, ảnh reference, và hướng dẫn thiết kế được đính kèm hoặc nhắc tới trong chat/project.
+   - Bắt buộc dùng `read_file` mở ảnh để phân tích: màu sắc, hiệu ứng viền LED, cấu trúc layout, kiểu nút, bố cục card.
+   - Cấm thiết kế dạng "AI slop" chung chung khi đã có hình ảnh mẫu từ người dùng.
 1. Giữ đúng một video trong `videos/<video-name>/`; tuân thủ giới hạn file của `AGENTS.md`.
 2. Từ `script.md`, `timing.txt`, `scenes.json`, lập danh sách tối thiểu gồm: fact cần kiểm chứng,
    asset cần lấy, screenshot/recording cần tạo, dependency còn thiếu và output dự kiến.
